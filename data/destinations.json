@@ -1,7 +1,7 @@
 {
   "source": "https://api.submitlist.io/catalog/destinations",
-  "synced_on": "2026-11-23",
-  "count": 3512,
+  "synced_on": "2026-11-30",
+  "count": 3519,
   "destinations": [
     {
       "slug": "10015-product-finder",
@@ -22884,6 +22884,25 @@
       ]
     },
     {
+      "slug": "github-1381140201",
+      "name": "townie/awesome-os-llm",
+      "type": "github",
+      "website_url": "https://github.com/townie/awesome-os-llm",
+      "submission_url": null,
+      "logo_url": null,
+      "description": "Curated open-source LLMs, runtimes, evals, and use cases",
+      "audience": null,
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
+      ]
+    },
+    {
       "slug": "github-138216510",
       "name": "cristobalcl/awesome-startup-stack",
       "type": "github",
@@ -28881,6 +28900,25 @@
       ]
     },
     {
+      "slug": "github-237837832",
+      "name": "antdimot/awesome-lowcode",
+      "type": "github",
+      "website_url": "https://github.com/antdimot/awesome-lowcode",
+      "submission_url": null,
+      "logo_url": null,
+      "description": "A collection of Awesome low-code development platform (LCDP).",
+      "audience": null,
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
+      ]
+    },
+    {
       "slug": "github-237896619",
       "name": "eric-erki/awesome-lightning-network",
       "type": "github",
@@ -28974,6 +29012,25 @@
       "categories": [
         "design",
         "developer-tools"
+      ]
+    },
+    {
+      "slug": "github-240697853",
+      "name": "inchei/awesome-kindle",
+      "type": "github",
+      "website_url": "https://github.com/inchei/awesome-kindle",
+      "submission_url": null,
+      "logo_url": null,
+      "description": "😎 A collection for awesome reposities that helps with Amazon Kindle.",
+      "audience": null,
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
       ]
     },
     {
@@ -29453,6 +29510,25 @@
       "monthly_traffic": null,
       "categories": [
         "developer-tools"
+      ]
+    },
+    {
+      "slug": "github-255347464",
+      "name": "szenergy/awesome-lidar",
+      "type": "github",
+      "website_url": "https://github.com/szenergy/awesome-lidar",
+      "submission_url": "https://github.com/szenergy/awesome-lidar/blob/ddf11968586135be88d4b0311e904400144a4861/contributing.md",
+      "logo_url": null,
+      "description": "😎 Awesome LIDAR list. The list includes LIDAR manufacturers, datasets, point cloud-processing algorithms, point cloud frameworks and simulators.",
+      "audience": null,
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
       ]
     },
     {
@@ -37714,6 +37790,25 @@
       ]
     },
     {
+      "slug": "github-536685066",
+      "name": "methanoliver/awesome-renpy",
+      "type": "github",
+      "website_url": "https://github.com/methanoliver/awesome-renpy",
+      "submission_url": null,
+      "logo_url": null,
+      "description": "A curated list of awesome goodies for RenPy visual novel engine. Inspired by the numerous awesome-lists everywhere.",
+      "audience": null,
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
+      ]
+    },
+    {
       "slug": "github-536933993",
       "name": "wiseaidev/awesome-fastapi",
       "type": "github",
@@ -43576,6 +43671,25 @@
       ]
     },
     {
+      "slug": "github-818041379",
+      "name": "0xPlaygrounds/awesome-rig",
+      "type": "github",
+      "website_url": "https://github.com/0xPlaygrounds/awesome-rig",
+      "submission_url": null,
+      "logo_url": null,
+      "description": "Examples and use cases for building LLM-Powered apps with Rig",
+      "audience": null,
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
+      ]
+    },
+    {
       "slug": "github-81868904",
       "name": "mislavcimpersak/awesome-dev-fun",
       "type": "github",
@@ -43782,6 +43896,25 @@
       "monthly_traffic": null,
       "categories": [
         "developer-tools"
+      ]
+    },
+    {
+      "slug": "github-83001364",
+      "name": "denji/awesome-http-benchmark",
+      "type": "github",
+      "website_url": "https://github.com/denji/awesome-http-benchmark",
+      "submission_url": null,
+      "logo_url": null,
+      "description": "HTTP(S) benchmark tools, testing/debugging, & restAPI (RESTful)",
+      "audience": null,
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
       ]
     },
     {
