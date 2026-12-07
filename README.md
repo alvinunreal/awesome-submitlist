@@ -4,12 +4,12 @@
 
 <h1 align="center">awesome-submitlist</h1>
 
-<p align="center"><b>3519 places to submit your startup.</b><br>Directories, launch sites, newsletters, communities, subreddits, marketplaces, and the press pages that mention products. With the numbers attached.</p>
+<p align="center"><b>3525 places to submit your startup.</b><br>Directories, launch sites, newsletters, communities, subreddits, marketplaces, and the press pages that mention products. With the numbers attached.</p>
 
 <p align="center">
   <a href="https://awesome.re"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome"></a>
-  <a href="https://submitlist.io/catalog"><img src="https://img.shields.io/badge/destinations-3519-6864e5?style=flat-square" alt="3519 destinations"></a>
-  <a href="#how-this-list-is-built"><img src="https://img.shields.io/badge/synced-2026--11--30-6864e5?style=flat-square" alt="synced 2026-11-30"></a>
+  <a href="https://submitlist.io/catalog"><img src="https://img.shields.io/badge/destinations-3525-6864e5?style=flat-square" alt="3525 destinations"></a>
+  <a href="#how-this-list-is-built"><img src="https://img.shields.io/badge/synced-2026--12--07-6864e5?style=flat-square" alt="synced 2026-12-07"></a>
   <a href="#contributing"><img src="https://img.shields.io/badge/PRs-welcome-1f8a4c?style=flat-square" alt="PRs welcome"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC0%201.0-8b8b8b?style=flat-square" alt="CC0 1.0 license"></a>
 </p>
@@ -20,19 +20,19 @@
 
 You built the thing. Now where do you post it? Every list that answers this question is either five years stale, padded with dead domains, or a lead magnet for an agency. This one is none of those. It is generated from the live [Submitlist catalog](https://submitlist.io/catalog), where each site was opened by a person, checked for whether it still takes submissions, and tagged with the four numbers that decide if it is worth your afternoon: Ahrefs Domain Rating, monthly organic traffic, what it costs, and whether the backlink is dofollow.
 
-Dead sites get archived and vanish from here on the next weekly sync. Right now 141 of the 3519 destinations have a Domain Rating of 80 or higher, 237 are free, and 196 give you a dofollow link. The pigeon keeps count.
+Dead sites get archived and vanish from here on the next weekly sync. Right now 141 of the 3525 destinations have a Domain Rating of 80 or higher, 241 are free, and 202 give you a dofollow link. The pigeon keeps count.
 
 ## Contents
 
 <img src="assets/pigeon-wave.svg" alt="" width="170" align="right">
 
-- [Directories](#directories) <sub>122</sub>
+- [Directories](#directories) <sub>126</sub>
 - [Product launch sites](#product-launch-sites) <sub>13</sub>
 - [Newsletters](#newsletters) <sub>37</sub>
 - [Communities](#communities) <sub>25</sub>
 - [Subreddits](#subreddits) <sub>1605</sub>
 - [Marketplaces](#marketplaces) <sub>70</sub>
-- [Citations](#citations) <sub>74</sub>
+- [Citations](#citations) <sub>76</sub>
 
 - [How to read an entry](#how-to-read-an-entry)
 - [How this list is built](#how-this-list-is-built)
@@ -52,7 +52,7 @@ Sections are sorted by DR, subreddits by members, newsletters by readers. A miss
 
 ## <a name="directories"></a><a href="https://submitlist.io/catalog?type=directory"><img src="assets/type-directory.svg" width="30" alt=""></a> Directories
 
-<sub>122 entries · [filter and sort these on submitlist.io](https://submitlist.io/catalog?type=directory)</sub>
+<sub>126 entries · [filter and sort these on submitlist.io](https://submitlist.io/catalog?type=directory)</sub>
 
 The classic move. Fill a form, wait for an editor, get a listing and usually a link. The top of this list is Trustpilot and the BBB territory, where a listing is a trust signal more than a traffic source. Further down are the maker directories that still send real visitors.
 
@@ -132,6 +132,8 @@ The classic move. Fill a form, wait for an editor, get a listing and usually a l
   Global directory of technology agencies and service companies searchable by location, service, industry, team size, hourly rate, and client focus.
 - <a href="https://theresanaiforthat.com/launch/"><img src="https://theresanaiforthat.com/apple-touch-icon.png" width="16" height="16" alt=""></a> **[There's An AI For That](https://theresanaiforthat.com/launch/)** `DR 77` `1M visits/mo` `Paid` `Dofollow`<br>
   The largest AI tools directory, tracking AI tools, models, and news in real time for millions of monthly visitors.
+- <a href="https://context7.com/add-library"><img src="https://context7.com/favicon.ico" width="16" height="16" alt=""></a> **[Context7](https://context7.com/add-library)** `DR 76` `154K visits/mo` `Free` `Dofollow`<br>
+  Context7 indexes technical documentation so AI coding agents can retrieve current library and API references.
 - <a href="https://e27.co/startup/create/profile/"><img src="https://www.google.com/s2/favicons?domain=e27.co&sz=64" width="16" height="16" alt=""></a> **[e27](https://e27.co/startup/create/profile/)** `DR 76` `22K visits/mo` `Free` `Dofollow`<br>
   e27 connects the Asian startup ecosystem through startup and investor profiles, news, events, contributor content, and networking tools.
 - <a href="https://alternative.me/how-to/submit-software/"><img src="https://www.google.com/s2/favicons?domain=alternative.me&sz=64" width="16" height="16" alt=""></a> **[Alternative.me](https://alternative.me/how-to/submit-software/)** `DR 75` `107K visits/mo` `Free` `Dofollow`<br>
@@ -174,6 +176,8 @@ The classic move. Fill a form, wait for an editor, get a listing and usually a l
   AI Directories maintains a curated catalog of AI tools and directories, and offers a service for submitting tools to external directories.
 - <a href="https://ecomm.design/submit/"><img src="https://www.google.com/s2/favicons?domain=ecomm.design&sz=64" width="16" height="16" alt=""></a> **[Ecomm Design](https://ecomm.design/submit/)** `DR 71` `51K visits/mo` `Free` `Dofollow`<br>
   Ecomm Design is a curated gallery of ecommerce website designs organized by vertical, platform, UX practice, and technology stack.
+- <a href="https://www.linkcentre.com/addurl/"><img src="https://www.google.com/s2/favicons?domain=linkcentre.com&sz=64" width="16" height="16" alt=""></a> **[Link Centre](https://www.linkcentre.com/addurl/)** `DR 71` `22K visits/mo` `Free` `Dofollow`<br>
+  Link Centre is a long-running general internet directory and search engine that lists websites and businesses across human-reviewed categories.
 - <a href="https://trustmrr.com/dashboard"><img src="https://www.google.com/s2/favicons?domain=trustmrr.com&sz=64" width="16" height="16" alt=""></a> **[TrustMRR](https://trustmrr.com/dashboard)** `DR 71` `11K visits/mo` `Free` `Dofollow`<br>
   TrustMRR is a verified startup-revenue database and acquisition marketplace for SaaS, apps, and digital businesses.
 - <a href="https://futuretools.io/submit-a-tool"><img src="https://www.google.com/s2/favicons?domain=futuretools.io&sz=64" width="16" height="16" alt=""></a> **[Future Tools](https://futuretools.io/submit-a-tool)** `DR 69` `62K visits/mo` `Free` `Nofollow`<br>
@@ -216,6 +220,8 @@ The classic move. Fill a form, wait for an editor, get a listing and usually a l
   Aitoolnet is a large AI tools directory and search engine that catalogs tens of thousands of curated AI tools by use case and category.
 - <a href="https://aitoptools.com/claim-your-tool/"><img src="https://www.google.com/s2/favicons?domain=aitoptools.com&sz=64" width="16" height="16" alt=""></a> **[AITopTools](https://aitoptools.com/claim-your-tool/)** `DR 54` `27K visits/mo` `Paid` `Nofollow`<br>
   AITopTools is an AI-tools directory with curated tool listings, categories, new tools, and user reviews.
+- <a href="https://www.bizmaker.org/join"><img src="https://www.bizmaker.org/images/favicon.png" width="16" height="16" alt=""></a> **[BizMaker](https://www.bizmaker.org/join)** `DR 54` `9.1K visits/mo` `Free` `Dofollow`<br>
+  Business directory with public member profiles, including listings in Software & Internet.
 - <a href="https://www.ezilon.com/general_url_submission.htm"><img src="https://www.google.com/s2/favicons?domain=ezilon.com&sz=64" width="16" height="16" alt=""></a> **[Ezilon](https://www.ezilon.com/general_url_submission.htm)** `DR 54` `32K visits/mo` `Paid` `Dofollow`<br>
   Ezilon is a human-reviewed regional web directory with Europe-wide business, software, internet-service, education, and government categories.
 - <a href="https://10015.io/product-finder/submit"><img src="https://www.google.com/s2/favicons?domain=10015.io&sz=64" width="16" height="16" alt=""></a> **[10015 Product Finder](https://10015.io/product-finder/submit)** `DR 53` `50K visits/mo` `Free`<br>
@@ -274,6 +280,8 @@ The classic move. Fill a form, wait for an editor, get a listing and usually a l
   AI and SEO tool directory for discovering software, comparing use cases, and browsing free tools for small-business marketing workflows.
 - <a href="https://findmyaitool.com/submit-tool"><img src="https://www.google.com/s2/favicons?domain=findmyaitool.com&sz=64" width="16" height="16" alt=""></a> **[Find My AI tool](https://findmyaitool.com/submit-tool)** `DR 37` `12K visits/mo` `Paid` `Dofollow`<br>
   Find My AI tool is a directory of more than 2,500 AI tools, GPTs, and agents organized by category, industry, and pricing model.
+- <a href="https://www.obsidianstats.com/about"><img src="https://www.obsidianstats.com/favicon-64.png" width="16" height="16" alt=""></a> **[Obsidian Stats](https://www.obsidianstats.com/about)** `DR 36` `22K visits/mo` `Free` `Dofollow`<br>
+  Independent index of Obsidian community plugins with release history, downloads, and links to plugin repositories.
 - <a href="https://aitoolsexplorer.com/submit-ai-tool/"><img src="https://aitoolsexplorer.com/wp-content/uploads/2026/05/AITE-Logo-v2-blue.svg" width="16" height="16" alt=""></a> **[AI Tools Explorer](https://aitoolsexplorer.com/submit-ai-tool/)** `DR 35` `3.6K visits/mo` `Paid` `Nofollow`<br>
   Curated AI-tool directory with human-written lifetime profile pages, category and feature filters, pricing information, target audiences, integrations, models, and editorial completeness scores.
 - <a href="https://aiparabellum.com/submit-your-ai-tool/"><img src="https://www.google.com/s2/favicons?domain=aiparabellum.com&sz=64" width="16" height="16" alt=""></a> **[AI Parabellum](https://aiparabellum.com/submit-your-ai-tool/)** `DR 34` `1.2K visits/mo` `Paid` `Dofollow`<br>
@@ -3850,7 +3858,7 @@ App, extension, and plugin stores. Listing here is distribution, not PR. Reviews
 
 ## <a name="citations"></a><a href="https://submitlist.io/catalog?type=citation"><img src="assets/type-citation.svg" width="30" alt=""></a> Citations
 
-<sub>74 entries · [filter and sort these on submitlist.io](https://submitlist.io/catalog?type=citation)</sub>
+<sub>76 entries · [filter and sort these on submitlist.io](https://submitlist.io/catalog?type=citation)</sub>
 
 Places that do not run a directory but mention products inside articles, rankings, and profiles. Nobody accepts a submission here. You earn the mention, and the second line of each entry says what that takes.
 
@@ -4076,6 +4084,12 @@ Places that do not run a directory but mention products inside articles, ranking
 - <a href="https://howbrandsarebuilt.com/submit/"><img src="https://www.google.com/s2/favicons?domain=howbrandsarebuilt.com&sz=64" width="16" height="16" alt=""></a> **[How Brands Are Built](https://howbrandsarebuilt.com/submit/)** `DR 47` `3K visits/mo` `Free`<br>
   How Brands Are Built is a branding blog and podcast about brand strategy, naming, architecture, messaging, and visual identity.<br>
   <sub>How to get in: Submissions must be original content directly or closely related to building brands; the publication typically rejects social-media marketing, influencer marketing, personal-branding, and SEO topics.</sub>
+- <a href="https://www.oldergeeks.com/contact.html"><img src="https://www.oldergeeks.com/flavicon.ico" width="16" height="16" alt=""></a> **[OlderGeeks](https://www.oldergeeks.com/contact.html)** `DR 43` `37K visits/mo`<br>
+  Editorial directory of downloadable software, including freeware and open-source desktop applications.<br>
+  <sub>How to get in: Pitch an actual downloadable release with a supported operating system. OlderGeeks selects the software it lists.</sub>
+- <a href="https://www.forpressrelease.com/post-news"><img src="https://www.forpressrelease.com/apple-touch-icon.png" width="16" height="16" alt=""></a> **[ForPressRelease](https://www.forpressrelease.com/post-news)** `2.8K visits/mo`<br>
+  Press release publisher and distribution service for company announcements.<br>
+  <sub>How to get in: Submit an original, relevant announcement that follows the publisher's editorial and content terms. The publisher can decline releases.</sub>
 
 <p align="right"><a href="#contents">back to contents ↑</a></p>
 
@@ -4102,4 +4116,4 @@ Do not send pull requests that edit `README.md` directly. It is generated, and t
 
 [CC0 1.0](LICENSE). The list is public domain. Domain Rating figures are provided by Ahrefs under their [Domain Rating license](http://ahrefs.com/legal/domain-rating-license).
 
-<p align="center"><sub>Maintained by <a href="https://github.com/alvinunreal">Alvin</a> · Built from <a href="https://submitlist.io/catalog">submitlist.io/catalog</a> · Last synced 2026-11-30</sub></p>
+<p align="center"><sub>Maintained by <a href="https://github.com/alvinunreal">Alvin</a> · Built from <a href="https://submitlist.io/catalog">submitlist.io/catalog</a> · Last synced 2026-12-07</sub></p>

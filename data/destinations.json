@@ -1,7 +1,7 @@
 {
   "source": "https://api.submitlist.io/catalog/destinations",
-  "synced_on": "2026-11-30",
-  "count": 3519,
+  "synced_on": "2026-12-07",
+  "count": 3525,
   "destinations": [
     {
       "slug": "10015-product-finder",
@@ -6887,6 +6887,26 @@
       }
     },
     {
+      "slug": "bizmaker",
+      "name": "BizMaker",
+      "type": "directory",
+      "website_url": "https://www.bizmaker.org/",
+      "submission_url": "https://www.bizmaker.org/join",
+      "logo_url": "https://www.bizmaker.org/images/favicon.png",
+      "description": "Business directory with public member profiles, including listings in Software & Internet.",
+      "audience": "Owners of a business or product that fits one of the directory's categories.",
+      "eligibility": "A real business that can be described accurately in an appropriate directory category.",
+      "pricing": "free",
+      "pricing_note": "The Join page offers free membership and links to a free account creation form.",
+      "link_type": "dofollow",
+      "domain_rating": 54,
+      "monthly_traffic": 9100,
+      "categories": [
+        "business",
+        "software"
+      ]
+    },
+    {
       "slug": "blackboxai",
       "name": "r/BlackboxAI_",
       "type": "subreddit",
@@ -9766,6 +9786,26 @@
       "domain_rating": 81,
       "monthly_traffic": 138700,
       "categories": [
+        "developer-tools"
+      ]
+    },
+    {
+      "slug": "context7",
+      "name": "Context7",
+      "type": "directory",
+      "website_url": "https://context7.com/",
+      "submission_url": "https://context7.com/add-library",
+      "logo_url": "https://context7.com/favicon.ico",
+      "description": "Context7 indexes technical documentation so AI coding agents can retrieve current library and API references.",
+      "audience": "Maintainers of developer libraries, APIs, SDKs, and tools with public technical documentation.",
+      "eligibility": "Use a public documentation source, such as a public repository or a reachable llms.txt or llms-full.txt URL.",
+      "pricing": "free",
+      "pricing_note": "Indexing public documentation is included on the free plan.",
+      "link_type": "dofollow",
+      "domain_rating": 76,
+      "monthly_traffic": 154000,
+      "categories": [
+        "ai",
         "developer-tools"
       ]
     },
@@ -15203,6 +15243,26 @@
       ]
     },
     {
+      "slug": "forpressrelease",
+      "name": "ForPressRelease",
+      "type": "citation",
+      "website_url": "https://www.forpressrelease.com/",
+      "submission_url": "https://www.forpressrelease.com/post-news",
+      "logo_url": "https://www.forpressrelease.com/apple-touch-icon.png",
+      "description": "Press release publisher and distribution service for company announcements.",
+      "audience": "Businesses with a newsworthy launch or announcement and a press contact.",
+      "eligibility": "Submit an original, relevant announcement that follows the publisher's editorial and content terms. The publisher can decline releases.",
+      "pricing": "unknown",
+      "pricing_note": "The terms refer to free posting, and the site offers paid writing and distribution. Current self-serve posting fees are unconfirmed.",
+      "link_type": "dofollow",
+      "domain_rating": null,
+      "monthly_traffic": 2800,
+      "categories": [
+        "business",
+        "marketing"
+      ]
+    },
+    {
       "slug": "fortinet",
       "name": "r/fortinet",
       "type": "subreddit",
@@ -20427,7 +20487,7 @@
       "slug": "github-1190778303",
       "name": "alvinreal/awesome-opensource-ai",
       "type": "github",
-      "website_url": "https://github.com/alvinreal/awesome-opensource-ai",
+      "website_url": "https://github.com/tonyzedginidze/awesome-opensource-ai",
       "submission_url": null,
       "logo_url": null,
       "description": "Curated list of the best truly open-source AI projects, models, tools, and infrastructure. Daily updated.",
@@ -26574,7 +26634,7 @@
       "slug": "github-21563040",
       "name": "mrsinguyen/awesome-drupal",
       "type": "github",
-      "website_url": "https://github.com/mrsinguyen/awesome-drupal",
+      "website_url": "https://github.com/tiensixyz/awesome-drupal",
       "submission_url": null,
       "logo_url": null,
       "description": "A curated list of amazingly awesome Drupal open source, resources and shiny things.",
@@ -32356,6 +32416,25 @@
       ]
     },
     {
+      "slug": "github-355956968",
+      "name": "pawelborkar/awesome-repos",
+      "type": "github",
+      "website_url": "https://github.com/pawelborkar/awesome-repos",
+      "submission_url": "https://github.com/pawelborkar/awesome-repos/blob/f153d5b2c3fb4f5aff651c0b823f2b74cd474903/CONTRIBUTING.md",
+      "logo_url": null,
+      "description": "A curated list of GitHub Repositories full of FREE Resources.",
+      "audience": null,
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
+      ]
+    },
+    {
       "slug": "github-356686425",
       "name": "newca12/awesome-rust-formalized-reasoning",
       "type": "github",
@@ -33115,25 +33194,6 @@
       "monthly_traffic": null,
       "categories": [
         "design",
-        "developer-tools"
-      ]
-    },
-    {
-      "slug": "github-380640530",
-      "name": "jryans/awesome-matrix",
-      "type": "github",
-      "website_url": "https://github.com/jryans/awesome-matrix",
-      "submission_url": "https://github.com/jryans/awesome-matrix/blob/f606190adce84d05e69728baf4dcb8436629a363/CONTRIBUTING.md",
-      "logo_url": null,
-      "description": "A curated list of things related to the Matrix ecosystem, including software, research, etc.",
-      "audience": "Software creators whose projects match the scope of jryans/awesome-matrix.",
-      "eligibility": null,
-      "pricing": "unknown",
-      "pricing_note": null,
-      "link_type": "unknown",
-      "domain_rating": null,
-      "monthly_traffic": null,
-      "categories": [
         "developer-tools"
       ]
     },
@@ -53821,6 +53881,25 @@
       }
     },
     {
+      "slug": "link-centre",
+      "name": "Link Centre",
+      "type": "directory",
+      "website_url": "https://www.linkcentre.com/",
+      "submission_url": "https://www.linkcentre.com/addurl/",
+      "logo_url": "https://www.google.com/s2/favicons?domain=linkcentre.com&sz=64",
+      "description": "Link Centre is a long-running general internet directory and search engine that lists websites and businesses across human-reviewed categories.",
+      "audience": "Owners of quality, family-friendly websites and businesses seeking a human-reviewed directory listing.",
+      "eligibility": "Sites must be quality, family-friendly websites that pass human review; spam and junk sites are not accepted, and a relevant category is recommended.",
+      "pricing": "free",
+      "pricing_note": "A free account can submit a directory listing for editorial review. Paid memberships offer same-day review.",
+      "link_type": "dofollow",
+      "domain_rating": 71,
+      "monthly_traffic": 22100,
+      "categories": [
+        "business"
+      ]
+    },
+    {
       "slug": "linkedin",
       "name": "r/linkedin",
       "type": "subreddit",
@@ -58187,6 +58266,26 @@
       ]
     },
     {
+      "slug": "obsidian-stats",
+      "name": "Obsidian Stats",
+      "type": "directory",
+      "website_url": "https://www.obsidianstats.com/",
+      "submission_url": "https://www.obsidianstats.com/about",
+      "logo_url": "https://www.obsidianstats.com/favicon-64.png",
+      "description": "Independent index of Obsidian community plugins with release history, downloads, and links to plugin repositories.",
+      "audience": "Developers who publish plugins for Obsidian.",
+      "eligibility": "A real Obsidian plugin in the public community list, with a reachable GitHub repository. The maintainer accepts suggestions for missing plugins.",
+      "pricing": "free",
+      "pricing_note": "The index uses the public community list and accepts missing-plugin suggestions by email. Its About page lists no submission fee.",
+      "link_type": "dofollow",
+      "domain_rating": 36,
+      "monthly_traffic": 21700,
+      "categories": [
+        "developer-tools",
+        "productivity"
+      ]
+    },
+    {
       "slug": "obsidianmd",
       "name": "r/ObsidianMD",
       "type": "subreddit",
@@ -58297,6 +58396,25 @@
         "promotion_mode": "unknown",
         "rules_url": "https://www.reddit.com/r/Office365/about/rules"
       }
+    },
+    {
+      "slug": "oldergeeks",
+      "name": "OlderGeeks",
+      "type": "citation",
+      "website_url": "https://www.oldergeeks.com/",
+      "submission_url": "https://www.oldergeeks.com/contact.html",
+      "logo_url": "https://www.oldergeeks.com/flavicon.ico",
+      "description": "Editorial directory of downloadable software, including freeware and open-source desktop applications.",
+      "audience": "Developers of useful desktop freeware and open-source software with a public download.",
+      "eligibility": "Pitch an actual downloadable release with a supported operating system. OlderGeeks selects the software it lists.",
+      "pricing": "unknown",
+      "pricing_note": "Downloads are free to users. The site does not publish a fee or a self-serve form for developer submissions.",
+      "link_type": "dofollow",
+      "domain_rating": 43,
+      "monthly_traffic": 36800,
+      "categories": [
+        "software"
+      ]
     },
     {
       "slug": "oldtech",
