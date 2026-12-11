@@ -37,6 +37,7 @@ Dead sites get archived and vanish from here on the next weekly sync. Right now 
 - [How to read an entry](#how-to-read-an-entry)
 - [How this list is built](#how-this-list-is-built)
 - [Contributing](#contributing)
+- [LaunchFilter](https://launchfilter.com) - Audited database of 845 startup directories (363 verified no-badge sites) with Ahrefs DR, dofollow attributes, and a stateless MCP server.
 
 ## How to read an entry
 
