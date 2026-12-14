@@ -1,7 +1,7 @@
 {
   "source": "https://api.submitlist.io/catalog/destinations",
-  "synced_on": "2026-12-07",
-  "count": 3525,
+  "synced_on": "2026-12-14",
+  "count": 3538,
   "destinations": [
     {
       "slug": "10015-product-finder",
@@ -21778,6 +21778,25 @@
       ]
     },
     {
+      "slug": "github-1262229488",
+      "name": "mycr0ft/awesome-sysml",
+      "type": "github",
+      "website_url": "https://github.com/mycr0ft/awesome-sysml",
+      "submission_url": "https://github.com/mycr0ft/awesome-sysml/blob/7989ab94ad5bc5bad0535a4b07c9a2a6cfa64408/contributing.md",
+      "logo_url": null,
+      "description": "A curated list of SysML v2 language tools, implementations, samples, syntax highlighters, editors, commercial tools, and containerized applications.   ",
+      "audience": null,
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
+      ]
+    },
+    {
       "slug": "github-12633247",
       "name": "noahbuscher/inspire",
       "type": "github",
@@ -22091,7 +22110,7 @@
       "name": "cloudfloo/awesome-digital-nomads",
       "type": "github",
       "website_url": "https://github.com/cloudfloo/awesome-digital-nomads",
-      "submission_url": "https://github.com/cloudfloo/awesome-digital-nomads/blob/ea355f11f3865aa7bc05f76f4a42ec5749b301f9/contributing.md",
+      "submission_url": "https://github.com/cloudfloo/awesome-digital-nomads/blob/62d3ba87f5fc48906535a3609dfe85180ddd5699/contributing.md",
       "logo_url": null,
       "description": "Curated, actively maintained list of tools and resources for digital nomads — finance & FIRE, visas, insurance, eSIMs, communities. Weekly link checks, PRs actually get merged.",
       "audience": null,
@@ -22227,7 +22246,7 @@
       "slug": "github-131012870",
       "name": "brycejohnston/awesome-agriculture",
       "type": "github",
-      "website_url": "https://github.com/brycejohnston/awesome-agriculture",
+      "website_url": "https://github.com/growingdatafoundation/awesome-agriculture",
       "submission_url": "https://github.com/brycejohnston/awesome-agriculture/blob/592ed8bc11f4f6cdb3e325a7f51b0d728aea7e56/contributing.md",
       "logo_url": null,
       "description": "Open source technology for agriculture, farming, and gardening",
@@ -22809,6 +22828,25 @@
       ]
     },
     {
+      "slug": "github-1375286981",
+      "name": "fatwang2/awesome-jev",
+      "type": "github",
+      "website_url": "https://github.com/fatwang2/awesome-jev",
+      "submission_url": null,
+      "logo_url": null,
+      "description": "A source-backed Jev project directory with a reusable Jev-only GitHub review workflow.",
+      "audience": null,
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
+      ]
+    },
+    {
       "slug": "github-1375482713",
       "name": "logicrw/awesome-jev-projects",
       "type": "github",
@@ -22944,6 +22982,25 @@
       ]
     },
     {
+      "slug": "github-1378028922",
+      "name": "punk2898/awesome-jev-verified",
+      "type": "github",
+      "website_url": "https://github.com/punk2898/awesome-jev-verified",
+      "submission_url": "https://github.com/punk2898/awesome-jev-verified/blob/df84c78c67297ab29f3de615a6abf3e71a94b85c/CONTRIBUTING.md",
+      "logo_url": null,
+      "description": "A curated list of open-source Jev projects where every entry links to the line of code that calls Jev, and every performance number comes from an independent 2,390-question benchmark.",
+      "audience": null,
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
+      ]
+    },
+    {
       "slug": "github-1381140201",
       "name": "townie/awesome-os-llm",
       "type": "github",
@@ -23018,6 +23075,25 @@
       "monthly_traffic": null,
       "categories": [
         "developer-tools"
+      ]
+    },
+    {
+      "slug": "github-1398940093",
+      "name": "dakotac1994/Awesome-rust",
+      "type": "github",
+      "website_url": "https://github.com/dakotac1994/Awesome-rust",
+      "submission_url": "https://github.com/dakotac1994/Awesome-rust/blob/59c445c6e12bdeb66669db2c0ff5c5e1a542a362/CONTRIBUTING.md",
+      "logo_url": null,
+      "description": "Awesome list of the Rust ecosystem: web frameworks, async runtimes, databases, CLI/TUI, GUI, game engines, WebAssembly, embedded, testing, cryptography and build tooling, with machine-readable data.",
+      "audience": null,
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
       ]
     },
     {
@@ -23134,6 +23210,25 @@
       "categories": [
         "business",
         "startup"
+      ]
+    },
+    {
+      "slug": "github-1440552115",
+      "name": "glincker/awesome-selfhosted-ai",
+      "type": "github",
+      "website_url": "https://github.com/glincker/awesome-selfhosted-ai",
+      "submission_url": "https://github.com/glincker/awesome-selfhosted-ai/blob/38d855459b61938ebd1335dc2a92cb7df1b0dacd/CONTRIBUTING.md",
+      "logo_url": null,
+      "description": "Curated list of self-hosted open-source AI: local LLMs, chat UIs, agents, MCP servers, RAG, speech and image generation. Health-checked weekly, dead projects removed automatically.",
+      "audience": null,
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
       ]
     },
     {
@@ -24244,25 +24339,6 @@
       "monthly_traffic": null,
       "categories": [
         "developer-tools"
-      ]
-    },
-    {
-      "slug": "github-158815265",
-      "name": "notlmn/awesome-icons",
-      "type": "github",
-      "website_url": "https://github.com/notlmn/awesome-icons",
-      "submission_url": "https://github.com/notlmn/awesome-icons/blob/ada49832602b1109aa2441598d3740a44d80e001/contributing.md",
-      "logo_url": null,
-      "description": "A curated list of awesome downloadable SVG/PNG/Font icon projects",
-      "audience": "Software creators whose projects match the scope of notlmn/awesome-icons.",
-      "eligibility": null,
-      "pricing": "unknown",
-      "pricing_note": null,
-      "link_type": "unknown",
-      "domain_rating": null,
-      "monthly_traffic": null,
-      "categories": [
-        "design"
       ]
     },
     {
@@ -30667,6 +30743,25 @@
       ]
     },
     {
+      "slug": "github-288394937",
+      "name": "pAulseperformance/awesome-pinescript",
+      "type": "github",
+      "website_url": "https://github.com/pAulseperformance/awesome-pinescript",
+      "submission_url": "https://github.com/pAulseperformance/awesome-pinescript/blob/686ad5f399eeeca0a85b9fd48b5e5c4220de8550/.github/CONTRIBUTING.md",
+      "logo_url": null,
+      "description": "A Comprehensive Collection of Everything Related to Tradingview Pine Script. ",
+      "audience": null,
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
+      ]
+    },
+    {
       "slug": "github-289191277",
       "name": "vitejs/awesome-vite",
       "type": "github",
@@ -31576,7 +31671,7 @@
       "slug": "github-326230683",
       "name": "deverte/awesome-science",
       "type": "github",
-      "website_url": "https://github.com/deverte/awesome-science",
+      "website_url": "https://github.com/4shepelin/awesome-science",
       "submission_url": null,
       "logo_url": null,
       "description": "A currated list of awesome scientific software, libraries and services.",
@@ -35796,6 +35891,82 @@
       ]
     },
     {
+      "slug": "github-454124729",
+      "name": "Correia-jpv/fucking-awesome-eslint",
+      "type": "github",
+      "website_url": "https://github.com/Correia-jpv/fucking-awesome-eslint",
+      "submission_url": null,
+      "logo_url": null,
+      "description": "A list of awesome ESLint plugins, configs, etc. With repository stars⭐ and forks🍴",
+      "audience": null,
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
+      ]
+    },
+    {
+      "slug": "github-454359919",
+      "name": "Correia-jpv/fucking-awesome-swift",
+      "type": "github",
+      "website_url": "https://github.com/Correia-jpv/fucking-awesome-swift",
+      "submission_url": "https://github.com/Correia-jpv/fucking-awesome-swift/blob/c18cbf89da283178c038b39f7eb402e0b144b9ec/.github/CONTRIBUTING.md",
+      "logo_url": null,
+      "description": "A collaborative list of awesome Swift libraries and resources. Feel free to contribute! With repository stars⭐ and forks🍴",
+      "audience": null,
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
+      ]
+    },
+    {
+      "slug": "github-454364081",
+      "name": "Correia-jpv/fucking-awesome-java",
+      "type": "github",
+      "website_url": "https://github.com/Correia-jpv/fucking-awesome-java",
+      "submission_url": "https://github.com/Correia-jpv/fucking-awesome-java/blob/46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0/CONTRIBUTING.md",
+      "logo_url": null,
+      "description": "A curated list of awesome frameworks, libraries and software for the Java programming language. With repository stars⭐ and forks🍴",
+      "audience": null,
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
+      ]
+    },
+    {
+      "slug": "github-454376461",
+      "name": "Correia-jpv/fucking-awesome-wpo",
+      "type": "github",
+      "website_url": "https://github.com/Correia-jpv/fucking-awesome-wpo",
+      "submission_url": "https://github.com/Correia-jpv/fucking-awesome-wpo/blob/a998e2cd51eba94efbe0d4431ed1e69438337e20/contributing.md",
+      "logo_url": null,
+      "description": "📝 A curated list of Web Performance Optimization. Everyone can contribute here! With repository stars⭐ and forks🍴",
+      "audience": null,
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
+      ]
+    },
+    {
       "slug": "github-454472302",
       "name": "Data-Centric-AI-Community/awesome-data-centric-ai",
       "type": "github",
@@ -37256,25 +37427,6 @@
       ]
     },
     {
-      "slug": "github-50847517",
-      "name": "mcxiaoke/awesome-kotlin",
-      "type": "github",
-      "website_url": "https://github.com/mcxiaoke/awesome-kotlin",
-      "submission_url": null,
-      "logo_url": null,
-      "description": "A curated list of awesome Kotlin frameworks, libraries, documents and other resources",
-      "audience": "Software creators whose projects match the scope of mcxiaoke/awesome-kotlin.",
-      "eligibility": null,
-      "pricing": "unknown",
-      "pricing_note": null,
-      "link_type": "unknown",
-      "domain_rating": null,
-      "monthly_traffic": null,
-      "categories": [
-        "developer-tools"
-      ]
-    },
-    {
       "slug": "github-510422302",
       "name": "stackdev19/awsome-dotnet",
       "type": "github",
@@ -37406,6 +37558,44 @@
       "monthly_traffic": null,
       "categories": [
         "developer-tools"
+      ]
+    },
+    {
+      "slug": "github-517292489",
+      "name": "Correia-jpv/fucking-awesome-macOS",
+      "type": "github",
+      "website_url": "https://github.com/Correia-jpv/fucking-awesome-macOS",
+      "submission_url": null,
+      "logo_url": null,
+      "description": " A curated list of awesome applications, softwares, tools and shiny things for macOS. With up-to-date repository stars⭐ and forks🍴",
+      "audience": null,
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
+      ]
+    },
+    {
+      "slug": "github-517293075",
+      "name": "Correia-jpv/fucking-awesome-cli-apps",
+      "type": "github",
+      "website_url": "https://github.com/Correia-jpv/fucking-awesome-cli-apps",
+      "submission_url": "https://github.com/Correia-jpv/fucking-awesome-cli-apps/blob/1f85964177eefd08469005b0c47d09c7c729cfd6/contributing.md",
+      "logo_url": null,
+      "description": "🖥 📊 🕹 🛠 A curated list of command line apps. With up-to-date repository stars⭐ and forks🍴",
+      "audience": null,
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
       ]
     },
     {
@@ -37943,6 +38133,25 @@
       "monthly_traffic": null,
       "categories": [
         "developer-tools"
+      ]
+    },
+    {
+      "slug": "github-53864797",
+      "name": "ad-si/awesome-music-production",
+      "type": "github",
+      "website_url": "https://github.com/ad-si/awesome-music-production",
+      "submission_url": "https://github.com/ad-si/awesome-music-production/blob/24db42097fa28777db1ea3f82455e11e8d812689/contributing.md",
+      "logo_url": null,
+      "description": "A curated list of software, services, and resources to create and distribute music",
+      "audience": null,
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
       ]
     },
     {
@@ -44857,6 +45066,25 @@
       ]
     },
     {
+      "slug": "github-883031799",
+      "name": "ilsilfverskiold/Awesome-LLM-Resources-List",
+      "type": "github",
+      "website_url": "https://github.com/ilsilfverskiold/Awesome-LLM-Resources-List",
+      "submission_url": null,
+      "logo_url": null,
+      "description": "A Curated Collection of resources for applied AI engineering (work in progress).",
+      "audience": null,
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
+      ]
+    },
+    {
       "slug": "github-883710693",
       "name": "awesome-puppet-org/awesome-puppet",
       "type": "github",
@@ -46147,6 +46375,25 @@
       "monthly_traffic": null,
       "categories": [
         "developer-tools"
+      ]
+    },
+    {
+      "slug": "github-943686184",
+      "name": "steel-dev/awesome-web-agents",
+      "type": "github",
+      "website_url": "https://github.com/steel-dev/awesome-web-agents",
+      "submission_url": null,
+      "logo_url": null,
+      "description": "🔥 A list of tools, frameworks, and resources for building AI web agents",
+      "audience": null,
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
       ]
     },
     {
