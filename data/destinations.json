@@ -1,7 +1,7 @@
 {
   "source": "https://api.submitlist.io/catalog/destinations",
-  "synced_on": "2026-12-14",
-  "count": 3538,
+  "synced_on": "2026-12-21",
+  "count": 3545,
   "destinations": [
     {
       "slug": "10015-product-finder",
@@ -17758,6 +17758,25 @@
       ]
     },
     {
+      "slug": "github-1050491731",
+      "name": "aaronkao/awesome-pinecone",
+      "type": "github",
+      "website_url": "https://github.com/aaronkao/awesome-pinecone",
+      "submission_url": "https://github.com/aaronkao/awesome-pinecone/blob/80fd740c693ebfd1e608ca7eabe3cb0ce84d2b89/CONTRIBUTING.md",
+      "logo_url": null,
+      "description": "A curated list of awesome Pinecone resources, libraries, tools and applications",
+      "audience": null,
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
+      ]
+    },
+    {
       "slug": "github-1054570946",
       "name": "tysoncung/awesome-devops-tools",
       "type": "github",
@@ -23075,25 +23094,6 @@
       "monthly_traffic": null,
       "categories": [
         "developer-tools"
-      ]
-    },
-    {
-      "slug": "github-1398940093",
-      "name": "dakotac1994/Awesome-rust",
-      "type": "github",
-      "website_url": "https://github.com/dakotac1994/Awesome-rust",
-      "submission_url": "https://github.com/dakotac1994/Awesome-rust/blob/59c445c6e12bdeb66669db2c0ff5c5e1a542a362/CONTRIBUTING.md",
-      "logo_url": null,
-      "description": "Awesome list of the Rust ecosystem: web frameworks, async runtimes, databases, CLI/TUI, GUI, game engines, WebAssembly, embedded, testing, cryptography and build tooling, with machine-readable data.",
-      "audience": null,
-      "eligibility": null,
-      "pricing": "unknown",
-      "pricing_note": null,
-      "link_type": "unknown",
-      "domain_rating": null,
-      "monthly_traffic": null,
-      "categories": [
-        "software"
       ]
     },
     {
@@ -29917,6 +29917,25 @@
       ]
     },
     {
+      "slug": "github-26535167",
+      "name": "ad-si/awesome-sheet-music",
+      "type": "github",
+      "website_url": "https://github.com/ad-si/awesome-sheet-music",
+      "submission_url": "https://github.com/ad-si/awesome-sheet-music/blob/02c37592289401b2cb7e226d5ce200350b7ae2c7/CONTRIBUTING.md",
+      "logo_url": null,
+      "description": "A curated list of awesome sheet music software, libraries and resources.",
+      "audience": null,
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
+      ]
+    },
+    {
       "slug": "github-265593537",
       "name": "inSilecoBlogLegacy/awesome-ecodata",
       "type": "github",
@@ -34097,6 +34116,25 @@
       ]
     },
     {
+      "slug": "github-40622418",
+      "name": "uhub/awesome-scala",
+      "type": "github",
+      "website_url": "https://github.com/uhub/awesome-scala",
+      "submission_url": null,
+      "logo_url": null,
+      "description": "A curated list of awesome Scala frameworks, libraries and software.",
+      "audience": null,
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
+      ]
+    },
+    {
       "slug": "github-40622605",
       "name": "uhub/awesome-haskell",
       "type": "github",
@@ -36083,6 +36121,25 @@
       ]
     },
     {
+      "slug": "github-456133063",
+      "name": "Correia-jpv/fucking-awesome-vue",
+      "type": "github",
+      "website_url": "https://github.com/Correia-jpv/fucking-awesome-vue",
+      "submission_url": null,
+      "logo_url": null,
+      "description": "🎉 A curated list of awesome things related to Vue.js. With repository stars⭐ and forks🍴",
+      "audience": null,
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
+      ]
+    },
+    {
       "slug": "github-456139853",
       "name": "Correia-jpv/fucking-awesome-machine-learning",
       "type": "github",
@@ -37073,6 +37130,25 @@
       "logo_url": null,
       "description": "Curated list of LaTeX awesomeness",
       "audience": "Software creators whose projects match the scope of egeerardyn/awesome-LaTeX.",
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
+      ]
+    },
+    {
+      "slug": "github-49201610",
+      "name": "ad-si/awesome-3d-printing",
+      "type": "github",
+      "website_url": "https://github.com/ad-si/awesome-3d-printing",
+      "submission_url": null,
+      "logo_url": null,
+      "description": "A curated list of awesome 3D printing resources",
+      "audience": null,
       "eligibility": null,
       "pricing": "unknown",
       "pricing_note": null,
@@ -38453,6 +38529,25 @@
       "logo_url": null,
       "description": "An extensive list of \"awesome\" lists to help you find resources and starting points on every topic.",
       "audience": "Software creators whose projects match the scope of 0ex/more-awesome.",
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
+      ]
+    },
+    {
+      "slug": "github-55387399",
+      "name": "rothgar/awesome-tmux",
+      "type": "github",
+      "website_url": "https://github.com/rothgar/awesome-tmux",
+      "submission_url": null,
+      "logo_url": null,
+      "description": "A list of awesome resources for tmux",
+      "audience": null,
       "eligibility": null,
       "pricing": "unknown",
       "pricing_note": null,
@@ -39967,6 +40062,25 @@
       "logo_url": null,
       "description": "A curated list of awesome DICOM resources and libraries.",
       "audience": "Software creators whose projects match the scope of open-dicom/awesome-dicom.",
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
+      ]
+    },
+    {
+      "slug": "github-615801730",
+      "name": "FatemehTarashi/awesome-algebraic-statistics",
+      "type": "github",
+      "website_url": "https://github.com/FatemehTarashi/awesome-algebraic-statistics",
+      "submission_url": null,
+      "logo_url": null,
+      "description": "A curated list of Algebraic Statistics tools and resources.",
+      "audience": null,
       "eligibility": null,
       "pricing": "unknown",
       "pricing_note": null,
@@ -41936,6 +42050,25 @@
       "logo_url": null,
       "description": "Awesome Defold",
       "audience": "Software creators whose projects match the scope of astrochili/awesome-defold.",
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
+      ]
+    },
+    {
+      "slug": "github-694001291",
+      "name": "moonbitlang/awesome-moonbit",
+      "type": "github",
+      "website_url": "https://github.com/moonbitlang/awesome-moonbit",
+      "submission_url": null,
+      "logo_url": null,
+      "description": "A curated collection of awesome MoonBit tools, frameworks, libraries and articles.",
+      "audience": null,
       "eligibility": null,
       "pricing": "unknown",
       "pricing_note": null,
