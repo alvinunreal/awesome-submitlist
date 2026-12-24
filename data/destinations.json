@@ -1,7 +1,7 @@
 {
   "source": "https://api.submitlist.io/catalog/destinations",
   "synced_on": "2026-12-24",
-  "count": 3551,
+  "count": 3552,
   "destinations": [
     {
       "slug": "10015-product-finder",
@@ -70878,6 +70878,30 @@
       "categories": [
         "business",
         "saas"
+      ]
+    },
+    {
+      "slug": "trustopensourcealternative",
+      "name": "TrustOpenSourceAlternative",
+      "type": "directory",
+      "website_url": "https://trustopensourcealternative.com",
+      "submission_url": "https://trustopensourcealternative.com/submit",
+      "logo_url": "https://trustopensourcealternative.com/brand/logo-mark.svg",
+      "description": "Verification-first directory of open-source alternatives. Every repo gets a manual license, paywall, and maintenance check plus an embeddable live SVG README Trust Seal.",
+      "audience": "Developers, self-hosters, and teams evaluating real open-source replacements for paid SaaS tools.",
+      "eligibility": "Open-source alternatives to commercial software with a public GitHub, GitLab, or Codeberg repository.",
+      "pricing": "free",
+      "pricing_note": "100% free manual audit, listing, and live SVG README badge. No paid fast-track.",
+      "link_type": "dofollow",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "ai",
+        "developer-tools",
+        "indie",
+        "productivity",
+        "saas",
+        "software"
       ]
     },
     {

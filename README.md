@@ -4,11 +4,11 @@
 
 <h1 align="center">awesome-submitlist</h1>
 
-<p align="center"><b>3551 places to submit your startup.</b><br>Directories, launch sites, newsletters, communities, subreddits, marketplaces, and the press pages that mention products. With the numbers attached.</p>
+<p align="center"><b>3552 places to submit your startup.</b><br>Directories, launch sites, newsletters, communities, subreddits, marketplaces, and the press pages that mention products. With the numbers attached.</p>
 
 <p align="center">
   <a href="https://awesome.re"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome"></a>
-  <a href="https://submitlist.io/catalog"><img src="https://img.shields.io/badge/destinations-3551-6864e5?style=flat-square" alt="3551 destinations"></a>
+  <a href="https://submitlist.io/catalog"><img src="https://img.shields.io/badge/destinations-3552-6864e5?style=flat-square" alt="3552 destinations"></a>
   <a href="#how-this-list-is-built"><img src="https://img.shields.io/badge/synced-2026--12--24-6864e5?style=flat-square" alt="synced 2026-12-24"></a>
   <a href="#contributing"><img src="https://img.shields.io/badge/PRs-welcome-1f8a4c?style=flat-square" alt="PRs welcome"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC0%201.0-8b8b8b?style=flat-square" alt="CC0 1.0 license"></a>
@@ -20,7 +20,7 @@
 
 You built the thing. Now where do you post it? Every list that answers this question is either five years stale, padded with dead domains, or a lead magnet for an agency. This one is none of those. It is generated from the live [Submitlist catalog](https://submitlist.io/catalog), where each site was opened by a person, checked for whether it still takes submissions, and tagged with the four numbers that decide if it is worth your afternoon: Ahrefs Domain Rating, monthly organic traffic, what it costs, and whether the backlink is dofollow.
 
-Dead sites get archived and vanish from here on the next weekly sync. Right now 141 of the 3551 destinations have a Domain Rating of 80 or higher, 240 are free, and 202 give you a dofollow link. The pigeon keeps count.
+Dead sites get archived and vanish from here on the next weekly sync. Right now 141 of the 3552 destinations have a Domain Rating of 80 or higher, 241 are free, and 203 give you a dofollow link. The pigeon keeps count.
 
 > **Built an open-source alternative to paid software?**
 >
@@ -38,7 +38,7 @@ Dead sites get archived and vanish from here on the next weekly sync. Right now 
 
 <img src="assets/pigeon-wave.svg" alt="" width="170" align="right">
 
-- [Directories](#directories) <sub>126</sub>
+- [Directories](#directories) <sub>127</sub>
 - [Product launch sites](#product-launch-sites) <sub>13</sub>
 - [Newsletters](#newsletters) <sub>37</sub>
 - [Communities](#communities) <sub>25</sub>
@@ -64,7 +64,7 @@ Sections are sorted by DR, subreddits by members, newsletters by readers. A miss
 
 ## <a name="directories"></a><a href="https://submitlist.io/catalog?type=directory"><img src="assets/type-directory.svg" width="30" alt=""></a> Directories
 
-<sub>126 entries · [filter and sort these on submitlist.io](https://submitlist.io/catalog?type=directory)</sub>
+<sub>127 entries · [filter and sort these on submitlist.io](https://submitlist.io/catalog?type=directory)</sub>
 
 The classic move. Fill a form, wait for an editor, get a listing and usually a link. The top of this list is Trustpilot and the BBB territory, where a listing is a trust signal more than a traffic source. Further down are the maker directories that still send real visitors.
 
@@ -320,6 +320,8 @@ The classic move. Fill a form, wait for an editor, get a listing and usually a l
   AI tools directory with thousands of categorized product pages, discovery collections, browser-extension listings, and featured placements.
 - <a href="https://www.brouseai.com/submission/ai"><img src="https://www.google.com/s2/favicons?domain=brouseai.com&sz=64" width="16" height="16" alt=""></a> **[BroUseAI](https://www.brouseai.com/submission/ai)** `DR 10` `38K visits/mo` `Free` `Dofollow`<br>
   AI tool directory for discovering categorized products, featured tools, new releases, pricing models, use cases, and AI terminology.
+- <a href="https://trustopensourcealternative.com/submit"><img src="https://trustopensourcealternative.com/brand/logo-mark.svg" width="16" height="16" alt=""></a> **[TrustOpenSourceAlternative](https://trustopensourcealternative.com/submit)** `Free` `Dofollow`<br>
+  Verification-first directory of open-source alternatives. Every repo gets a manual license, paywall, and maintenance check plus an embeddable live SVG README Trust Seal.
 
 <p align="right"><a href="#contents">back to contents ↑</a></p>
 
