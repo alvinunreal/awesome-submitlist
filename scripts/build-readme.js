@@ -277,12 +277,18 @@ function renderReadme(destinations, syncedOn) {
 </p>
 
 <p align="center">
-  <b><a href="${SITE_URL}">submitlist.io</a></b> · <a href="${CATALOG_PAGE}">Browse the catalog</a> · <b><a href="${SUBMIT_PAGE}">Submit your site (free)</a></b> · <a href="${SITE_URL}/guides">Guides</a>
+  <b><a href="${SITE_URL}">submitlist.io</a></b> · <a href="${CATALOG_PAGE}">Browse the catalog</a> · <b><a href="${SUBMIT_PAGE}">Submit your site (free)</a></b> · <a href="${SITE_URL}/guides">Guides</a> · <b><a href="https://trustopensourcealternative.com/submit">Open-Source Trust Audit</a></b>
 </p>
 
 You built the thing. Now where do you post it? Every list that answers this question is either five years stale, padded with dead domains, or a lead magnet for an agency. This one is none of those. It is generated from the live [Submitlist catalog](${CATALOG_PAGE}), where each site was opened by a person, checked for whether it still takes submissions, and tagged with the four numbers that decide if it is worth your afternoon: Ahrefs Domain Rating, monthly organic traffic, what it costs, and whether the backlink is dofollow.
 
 Dead sites get archived and vanish from here on the next weekly sync. Right now ${highAuthority} of the ${total} destinations have a Domain Rating of 80 or higher, ${free} are free, and ${dofollow} give you a dofollow link. The pigeon keeps count.
+
+> **Built an open-source alternative to paid software?**
+>
+> Get a **free manual license, paywall, and maintenance audit**, a permanent listing, and an embeddable live GitHub README Trust Seal on **[TrustOpenSourceAlternative.com](https://trustopensourcealternative.com)** — zero fees, zero pay-to-play: **[Submit your repo →](https://trustopensourcealternative.com/submit)**
+>
+> <a href="https://trustopensourcealternative.com/submit"><picture><source media="(prefers-color-scheme: dark)" srcset="https://trustopensourcealternative.com/badge/opencode-dark.svg"><img src="https://trustopensourcealternative.com/badge/opencode.svg" alt="Trust Audited Open Source README Badge" width="292" height="66"></picture></a>
 
 > **Own a directory, launch site, marketplace, newsletter, or community?**
 >
