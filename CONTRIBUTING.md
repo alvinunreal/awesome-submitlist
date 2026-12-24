@@ -4,9 +4,9 @@ Thanks for helping keep this list useful.
 
 ## Suggesting a destination
 
-Open an issue with the *Suggest a destination* template, or send a catalog
-request from the [Submitlist contact page](https://submitlist.io/contact). Either way the
-site goes through the same review before it appears here:
+The fastest way to get a site added (with priority review) is **[submitlist.io/submit](https://submitlist.io/submit)** — listing is 100% free, and sites that add a **Submitlist.io** badge (*Verified on*, *Find us on*, or *Submit via*) are reviewed first.
+
+You can also open an issue with the *Suggest a destination* template here. Either way the site goes through the same review before it appears in the catalog and syncs to this README:
 
 1. Someone opens the site and confirms it still accepts submissions.
 2. Eligibility rules, pricing, and the exact submission URL are recorded.

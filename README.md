@@ -4,23 +4,29 @@
 
 <h1 align="center">awesome-submitlist</h1>
 
-<p align="center"><b>3545 places to submit your startup.</b><br>Directories, launch sites, newsletters, communities, subreddits, marketplaces, and the press pages that mention products. With the numbers attached.</p>
+<p align="center"><b>3551 places to submit your startup.</b><br>Directories, launch sites, newsletters, communities, subreddits, marketplaces, and the press pages that mention products. With the numbers attached.</p>
 
 <p align="center">
   <a href="https://awesome.re"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome"></a>
-  <a href="https://submitlist.io/catalog"><img src="https://img.shields.io/badge/destinations-3545-6864e5?style=flat-square" alt="3545 destinations"></a>
-  <a href="#how-this-list-is-built"><img src="https://img.shields.io/badge/synced-2026--12--21-6864e5?style=flat-square" alt="synced 2026-12-21"></a>
+  <a href="https://submitlist.io/catalog"><img src="https://img.shields.io/badge/destinations-3551-6864e5?style=flat-square" alt="3551 destinations"></a>
+  <a href="#how-this-list-is-built"><img src="https://img.shields.io/badge/synced-2026--12--24-6864e5?style=flat-square" alt="synced 2026-12-24"></a>
   <a href="#contributing"><img src="https://img.shields.io/badge/PRs-welcome-1f8a4c?style=flat-square" alt="PRs welcome"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC0%201.0-8b8b8b?style=flat-square" alt="CC0 1.0 license"></a>
 </p>
 
 <p align="center">
-  <b><a href="https://submitlist.io">submitlist.io</a></b> · <a href="https://submitlist.io/catalog">Browse the catalog</a> · <a href="https://submitlist.io/guides">Guides</a> · <a href="#contributing">Suggest a site</a>
+  <b><a href="https://submitlist.io">submitlist.io</a></b> · <a href="https://submitlist.io/catalog">Browse the catalog</a> · <b><a href="https://submitlist.io/submit">Submit your site (free)</a></b> · <a href="https://submitlist.io/guides">Guides</a>
 </p>
 
 You built the thing. Now where do you post it? Every list that answers this question is either five years stale, padded with dead domains, or a lead magnet for an agency. This one is none of those. It is generated from the live [Submitlist catalog](https://submitlist.io/catalog), where each site was opened by a person, checked for whether it still takes submissions, and tagged with the four numbers that decide if it is worth your afternoon: Ahrefs Domain Rating, monthly organic traffic, what it costs, and whether the backlink is dofollow.
 
-Dead sites get archived and vanish from here on the next weekly sync. Right now 141 of the 3545 destinations have a Domain Rating of 80 or higher, 241 are free, and 202 give you a dofollow link. The pigeon keeps count.
+Dead sites get archived and vanish from here on the next weekly sync. Right now 141 of the 3551 destinations have a Domain Rating of 80 or higher, 240 are free, and 202 give you a dofollow link. The pigeon keeps count.
+
+> **Own a directory, launch site, marketplace, newsletter, or community?**
+>
+> Get listed on [Submitlist.io](https://submitlist.io) and synced into this repo for **free**. Add a **Submitlist.io** badge to your site and submit your URL in 30 seconds for priority review: **[submitlist.io/submit →](https://submitlist.io/submit)**
+>
+> <a href="https://submitlist.io/submit"><picture><source media="(prefers-color-scheme: dark)" srcset="https://submitlist.io/badges/verified-dark.svg"><img src="https://submitlist.io/badges/verified-light.svg" alt="Verified on Submitlist.io" width="232" height="54"></picture></a>
 
 ## Contents
 
@@ -92,13 +98,13 @@ The classic move. Fill a form, wait for an editor, get a listing and usually a l
   GeekWire maintains a startup database and ranking for eligible Pacific Northwest technology startups.
 - <a href="https://www.goodfirms.co/get-listed"><img src="https://www.google.com/s2/favicons?domain=goodfirms.co&sz=64" width="16" height="16" alt=""></a> **[GoodFirms](https://www.goodfirms.co/get-listed)** `DR 86` `174K visits/mo` `Free` `Nofollow`<br>
   GoodFirms is a B2B directory for software vendors and service companies with verified profiles, reviews, and category rankings.
-- <a href="https://publishing-center.softonic.com/home"><img src="https://www.google.com/s2/favicons?domain=softonic.com&sz=64" width="16" height="16" alt=""></a> **[Softonic](https://publishing-center.softonic.com/home)** `DR 86` `53M visits/mo` `Free` `Nofollow`<br>
+- <a href="https://developers.softonic.com/"><img src="https://www.google.com/s2/favicons?domain=softonic.com&sz=64" width="16" height="16" alt=""></a> **[Softonic](https://developers.softonic.com/)** `DR 86` `53M visits/mo` `Free` `Nofollow`<br>
   Softonic is a software discovery and distribution catalog where developers can publish or manage application listings.
 - <a href="https://www.softpedia.com/user/submit.shtml"><img src="https://www.google.com/s2/favicons?domain=softpedia.com&sz=64" width="16" height="16" alt=""></a> **[Softpedia](https://www.softpedia.com/user/submit.shtml)** `DR 86` `3.6M visits/mo` `Free` `Dofollow`<br>
   Softpedia is a software download library where developers submit product listings for editorial selection and publication.
 - <a href="https://getapp.com"><img src="https://www.google.com/s2/favicons?domain=getapp.com&sz=64" width="16" height="16" alt=""></a> **[GetApp](https://getapp.com)** `DR 85` `60K visits/mo` `Free` `Nofollow`<br>
   GetApp is a business software discovery platform with product profiles, reviews, and comparisons across software categories.
-- <a href="https://solutions.trustradius.com/"><img src="https://www.google.com/s2/favicons?domain=trustradius.com&sz=64" width="16" height="16" alt=""></a> **[TrustRadius](https://solutions.trustradius.com/)** `DR 84` `60K visits/mo` `Free` `Dofollow`<br>
+- <a href="https://hginsights.com/solutions-use-case/voice-of-the-customer-generation-and-activation/"><img src="https://www.google.com/s2/favicons?domain=trustradius.com&sz=64" width="16" height="16" alt=""></a> **[TrustRadius](https://hginsights.com/solutions-use-case/voice-of-the-customer-generation-and-activation/)** `DR 84` `60K visits/mo` `Free` `Dofollow`<br>
   B2B technology review and buyer-intelligence platform where software vendors build product presence and customer-review programs.
 - <a href="https://www.f6s.com/"><img src="https://www.google.com/s2/favicons?domain=f6s.com&sz=64" width="16" height="16" alt=""></a> **[F6S](https://www.f6s.com/)** `DR 83` `1.1M visits/mo` `Free` `Dofollow`<br>
   F6S is a global startup platform where founders create company profiles and access funding programs, accelerators, software perks, and jobs.
@@ -230,7 +236,7 @@ The classic move. Fill a form, wait for an editor, get a listing and usually a l
   Affiliate-program discovery directory with categorized program profiles, commission details, reviews, ratings, networks, software, and submission options for program owners.
 - <a href="https://saasaitools.com/submit-listing-2/"><img src="https://www.google.com/s2/favicons?domain=saasaitools.com&sz=64" width="16" height="16" alt=""></a> **[Saas AI Tools](https://saasaitools.com/submit-listing-2/)** `DR 53` `3.5K visits/mo` `Free` `Dofollow`<br>
   Saas AI Tools is a directory of generative AI and SaaS tools with daily AI news for founders and builders.
-- <a href="https://slpads.framer.website/contact"><img src="https://saaslandingpage.com/wp-content/themes/saaslandingpage/dist/images/apple-touch-icon.png" width="16" height="16" alt=""></a> **[SaaS Landing Page](https://slpads.framer.website/contact)** `DR 53` `30K visits/mo` `Paid` `Nofollow`<br>
+- <a href="https://slpads.framer.website/"><img src="https://saaslandingpage.com/wp-content/themes/saaslandingpage/dist/images/apple-touch-icon.png" width="16" height="16" alt=""></a> **[SaaS Landing Page](https://slpads.framer.website/)** `DR 53` `30K visits/mo` `Paid` `Nofollow`<br>
   Curated gallery of SaaS landing pages, product pages, pricing pages, onboarding screens, and other interface examples for design inspiration.
 - <a href="https://aitoolsdirectory.com/submit-tool"><img src="https://www.google.com/s2/favicons?domain=aitoolsdirectory.com&sz=64" width="16" height="16" alt=""></a> **[AI Tools Directory](https://aitoolsdirectory.com/submit-tool)** `DR 52` `26K visits/mo` `Free` `Nofollow`<br>
   AI Tools Directory is a curated directory of AI software and tools for entrepreneurs, creators, and innovators.
@@ -272,8 +278,8 @@ The classic move. Fill a form, wait for an editor, get a listing and usually a l
   BestofAI is a curated AI-tools directory with more than 15,000 products across more than 100 categories.
 - <a href="https://www.dark.design/auth/login"><img src="https://www.dark.design/favicon.avif" width="16" height="16" alt=""></a> **[Dark](https://www.dark.design/auth/login)** `DR 42` `1.7K visits/mo` `Free` `Dofollow`<br>
   Curated dark-website design gallery organized across agency, AI, culture, personal, software, web3, and other visual categories.
-- <a href="https://tailkits.com/submit-product/"><img src="https://tailkits.com/favicon.png" width="16" height="16" alt=""></a> **[Tailkits](https://tailkits.com/submit-product/)** `DR 42` `10K visits/mo` `Free` `Nofollow`<br>
-  Curated Tailwind CSS marketplace and directory covering templates, UI kits, components, tools, generators, and production-ready design resources.
+- <a href="https://tailkits.com/submit/"><img src="https://tailkits.com/favicon.png" width="16" height="16" alt=""></a> **[Tailkits](https://tailkits.com/submit/)** `DR 42` `10K visits/mo` `Paid` `Nofollow`<br>
+  A developer product directory featuring templates, components, tools and other resources.
 - <a href="https://www.darkmodedesign.com/"><img src="https://www.google.com/s2/favicons?domain=darkmodedesign.com&sz=64" width="16" height="16" alt=""></a> **[Dark Mode Design](https://www.darkmodedesign.com/)** `DR 40` `1.3K visits/mo` `Free` `Dofollow`<br>
   Curated gallery of dark-mode websites and interface inspiration spanning product, portfolio, agency, ecommerce, editorial, and application design.
 - <a href="https://www.llmrelevance.com/submit"><img src="https://www.llmrelevance.com/favicon/android-chrome-192x192.png" width="16" height="16" alt=""></a> **[LLM Relevance](https://www.llmrelevance.com/submit)** `DR 38` `1K visits/mo` `Free` `Dofollow`<br>
@@ -3985,7 +3991,7 @@ Places that do not run a directory but mention products inside articles, ranking
 - <a href="https://tech.co/contact"><img src="https://www.google.com/s2/favicons?domain=tech.co&sz=64" width="16" height="16" alt=""></a> **[Tech.co](https://tech.co/contact)** `DR 82` `30K visits/mo` `Free`<br>
   Tech.co publishes technology solutions, software reviews, buying guides, and business advice for professionals and companies.<br>
   <sub>How to get in: Press materials must be relevant to Tech.co's business technology, software, SaaS, reviews, or buying-guide coverage; editorial acceptance is not guaranteed.</sub>
-- <a href="https://www.hotfrog.com/add"><img src="https://www.google.com/s2/favicons?domain=hotfrog.com&sz=64" width="16" height="16" alt=""></a> **[Hotfrog](https://www.hotfrog.com/add)** `DR 81` `9.5K visits/mo` `Free`<br>
+- <a href="https://www.hotfrog.com/admin/add"><img src="https://www.google.com/s2/favicons?domain=hotfrog.com&sz=64" width="16" height="16" alt=""></a> **[Hotfrog](https://www.hotfrog.com/admin/add)** `DR 81` `9.5K visits/mo` `Free`<br>
   Hotfrog is a global local-business directory where businesses create profiles to promote their products and services.<br>
   <sub>How to get in: A business must provide its company name, location or map pin, and profile details, then verify ownership; a purely digital product without a local business presence is not eligible.</sub>
 - <a href="https://inc42.com/startup-submission/"><img src="https://www.google.com/s2/favicons?domain=inc42.com&sz=64" width="16" height="16" alt=""></a> **[Inc42](https://inc42.com/startup-submission/)** `DR 81` `64K visits/mo` `Free`<br>
@@ -4107,8 +4113,10 @@ If you want more than a list, the app does the boring half: one launch kit holdi
 
 Know a directory, launch site, newsletter, community, subreddit, or marketplace that is missing? Two ways in:
 
-1. **Suggest it in the app.** The [contact page](https://submitlist.io/contact) has a "Request a site for the catalog" form. It takes a URL and a note, and the request lands in the same review queue as everything else.
-2. **Open an issue here** using the *Suggest a destination* template. Include the submission URL and, if you know it, the price and whether links are dofollow.
+1. **Submit it on [submitlist.io/submit](https://submitlist.io/submit) (recommended — priority review).** Listing is 100% free. Grab a *Verified on* / *Find us on* / *Submit via* **Submitlist.io** badge, drop it on your site, and send us your URL in 30 seconds. No account or GitHub issue needed.
+2. **Open an issue here** using the *Suggest a destination* template. Include the submission URL and, if you added a Submitlist.io badge, the page where it lives.
+
+Once verified and published to the Submitlist catalog, your site appears here automatically on the next weekly sync.
 
 Do not send pull requests that edit `README.md` directly. It is generated, and the next sync would overwrite your change. Fixes to the build script, the assets, or the docs are welcome as PRs. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -4116,4 +4124,4 @@ Do not send pull requests that edit `README.md` directly. It is generated, and t
 
 [CC0 1.0](LICENSE). The list is public domain. Domain Rating figures are provided by Ahrefs under their [Domain Rating license](http://ahrefs.com/legal/domain-rating-license).
 
-<p align="center"><sub>Maintained by <a href="https://github.com/alvinunreal">Alvin</a> · Built from <a href="https://submitlist.io/catalog">submitlist.io/catalog</a> · Last synced 2026-12-21</sub></p>
+<p align="center"><sub>Maintained by <a href="https://github.com/alvinunreal">Alvin</a> · Built from <a href="https://submitlist.io/catalog">submitlist.io/catalog</a> · Last synced 2026-12-24</sub></p>

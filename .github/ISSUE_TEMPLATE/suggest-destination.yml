@@ -3,14 +3,24 @@ description: Propose a directory, launch site, newsletter, community, subreddit,
 title: "Add: <site name>"
 labels: ["suggestion"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        **Own this site and want priority review?** Listing is 100% free — grab a **Submitlist.io** badge and submit directly in 30 seconds at **[submitlist.io/submit](https://submitlist.io/submit)** (no GitHub issue needed).
   - type: input
     id: url
     attributes:
-      label: Submission URL
-      description: The page where a maker actually submits (not the homepage).
+      label: Website / Submission URL
+      description: Your site URL or the page where makers submit.
       placeholder: https://example.com/submit
     validations:
       required: true
+  - type: input
+    id: badge_url
+    attributes:
+      label: Page with the Submitlist.io badge (optional — for priority review)
+      description: Grab a badge at https://submitlist.io/submit and link the page where you placed it (leave blank if in your homepage footer).
+      placeholder: https://example.com
   - type: dropdown
     id: type
     attributes:

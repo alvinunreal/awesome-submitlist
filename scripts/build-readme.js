@@ -6,6 +6,7 @@ import { writeFile, readFile } from "node:fs/promises";
 const CATALOG_URL = "https://api.submitlist.io/catalog/destinations";
 const SITE_URL = "https://submitlist.io";
 const CATALOG_PAGE = `${SITE_URL}/catalog`;
+const SUBMIT_PAGE = `${SITE_URL}/submit`;
 
 const SECTIONS = [
   {
@@ -276,12 +277,18 @@ function renderReadme(destinations, syncedOn) {
 </p>
 
 <p align="center">
-  <b><a href="${SITE_URL}">submitlist.io</a></b> · <a href="${CATALOG_PAGE}">Browse the catalog</a> · <a href="${SITE_URL}/guides">Guides</a> · <a href="#contributing">Suggest a site</a>
+  <b><a href="${SITE_URL}">submitlist.io</a></b> · <a href="${CATALOG_PAGE}">Browse the catalog</a> · <b><a href="${SUBMIT_PAGE}">Submit your site (free)</a></b> · <a href="${SITE_URL}/guides">Guides</a>
 </p>
 
 You built the thing. Now where do you post it? Every list that answers this question is either five years stale, padded with dead domains, or a lead magnet for an agency. This one is none of those. It is generated from the live [Submitlist catalog](${CATALOG_PAGE}), where each site was opened by a person, checked for whether it still takes submissions, and tagged with the four numbers that decide if it is worth your afternoon: Ahrefs Domain Rating, monthly organic traffic, what it costs, and whether the backlink is dofollow.
 
 Dead sites get archived and vanish from here on the next weekly sync. Right now ${highAuthority} of the ${total} destinations have a Domain Rating of 80 or higher, ${free} are free, and ${dofollow} give you a dofollow link. The pigeon keeps count.
+
+> **Own a directory, launch site, marketplace, newsletter, or community?**
+>
+> Get listed on [Submitlist.io](${SITE_URL}) and synced into this repo for **free**. Add a **Submitlist.io** badge to your site and submit your URL in 30 seconds for priority review: **[submitlist.io/submit →](${SUBMIT_PAGE})**
+>
+> <a href="${SUBMIT_PAGE}"><picture><source media="(prefers-color-scheme: dark)" srcset="${SITE_URL}/badges/verified-dark.svg"><img src="${SITE_URL}/badges/verified-light.svg" alt="Verified on Submitlist.io" width="232" height="54"></picture></a>
 
 ## Contents
 
@@ -321,8 +328,10 @@ If you want more than a list, the app does the boring half: one launch kit holdi
 
 Know a directory, launch site, newsletter, community, subreddit, or marketplace that is missing? Two ways in:
 
-1. **Suggest it in the app.** The [contact page](${SITE_URL}/contact) has a "Request a site for the catalog" form. It takes a URL and a note, and the request lands in the same review queue as everything else.
-2. **Open an issue here** using the *Suggest a destination* template. Include the submission URL and, if you know it, the price and whether links are dofollow.
+1. **Submit it on [submitlist.io/submit](${SUBMIT_PAGE}) (recommended — priority review).** Listing is 100% free. Grab a *Verified on* / *Find us on* / *Submit via* **Submitlist.io** badge, drop it on your site, and send us your URL in 30 seconds. No account or GitHub issue needed.
+2. **Open an issue here** using the *Suggest a destination* template. Include the submission URL and, if you added a Submitlist.io badge, the page where it lives.
+
+Once verified and published to the Submitlist catalog, your site appears here automatically on the next weekly sync.
 
 Do not send pull requests that edit \`README.md\` directly. It is generated, and the next sync would overwrite your change. Fixes to the build script, the assets, or the docs are welcome as PRs. See [CONTRIBUTING.md](CONTRIBUTING.md).
 

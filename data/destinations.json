@@ -1,7 +1,7 @@
 {
   "source": "https://api.submitlist.io/catalog/destinations",
-  "synced_on": "2026-12-21",
-  "count": 3545,
+  "synced_on": "2026-12-24",
+  "count": 3551,
   "destinations": [
     {
       "slug": "10015-product-finder",
@@ -1353,7 +1353,7 @@
       "audience": "Founders of functional AI-powered software seeking a manually reviewed paid directory listing.",
       "eligibility": "Tools need a working URL and must be functional AI software; NSFW, gambling, malware, illegal-use, scraped, spam, broken, placeholder, and AI-directory listings are rejected.",
       "pricing": "paid",
-      "pricing_note": "Basic costs $39 one time and Featured costs $89 one time; the site states it refunds a tool that fails manual review.",
+      "pricing_note": "Basic costs $70 one time and Featured costs $140 one time; the site states it refunds a tool that fails review.",
       "link_type": "dofollow",
       "domain_rating": 34,
       "monthly_traffic": 1200,
@@ -1395,7 +1395,7 @@
       "logo_url": "https://www.google.com/s2/favicons?domain=aitoolsdirectory.com&sz=64",
       "description": "AI Tools Directory is a curated directory of AI software and tools for entrepreneurs, creators, and innovators.",
       "audience": "Makers of AI tools and software seeking reviewed directory discovery.",
-      "eligibility": "Submissions must be AI tools or software and are reviewed before inclusion.",
+      "eligibility": "AI tools and software for end users are manually reviewed; adult or NSFW products, AI girlfriend products, cryptocurrency-related products and face-swapping tools are excluded. Products must display transparent pricing and cannot have a waiting list.",
       "pricing": "free",
       "pricing_note": "Submission is free; the site describes itself as a free resource without subscription fees, while featured or premium placement options may exist.",
       "link_type": "nofollow",
@@ -7986,7 +7986,7 @@
       "slug": "cb-insights-company-profiles",
       "name": "CB Insights Company Profiles",
       "type": "citation",
-      "website_url": "https://www.cbinsights.com/company/",
+      "website_url": "https://www.cbinsights.com/cbi-company-profile/",
       "submission_url": "https://www.cbinsights.com/what-we-offer/technology-vendors/tech-vendor-faqs/",
       "logo_url": "https://www.google.com/s2/favicons?domain=cbinsights.com&sz=64",
       "description": "Technology company profiles on CB Insights.",
@@ -18777,6 +18777,25 @@
       ]
     },
     {
+      "slug": "github-1113881736",
+      "name": "WagnerAgent/awesome-mcp-servers-devops",
+      "type": "github",
+      "website_url": "https://github.com/WagnerAgent/awesome-mcp-servers-devops",
+      "submission_url": "https://github.com/WagnerAgent/awesome-mcp-servers-devops/blob/f982deedfe4f7103242e84a6a3727b304411b426/CONTRIBUTING.md",
+      "logo_url": null,
+      "description": "A curated, DevOps-focused list of Model Context Protocol (MCP) servers—covering source control, IaC, Kubernetes, CI/CD, cloud, observability, security, and collaboration—with a bias toward maintained, production-ready integrations.",
+      "audience": null,
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
+      ]
+    },
+    {
       "slug": "github-111399581",
       "name": "ansible-community/awesome-ansible",
       "type": "github",
@@ -21099,6 +21118,44 @@
       "monthly_traffic": null,
       "categories": [
         "developer-tools"
+      ]
+    },
+    {
+      "slug": "github-1213840674",
+      "name": "backblaze-labs/awesome-ml-data-pipelines",
+      "type": "github",
+      "website_url": "https://github.com/backblaze-labs/awesome-ml-data-pipelines",
+      "submission_url": "https://github.com/backblaze-labs/awesome-ml-data-pipelines/blob/c38e227077d310b3fd60e0f62944e87e401b0647/CONTRIBUTING.md",
+      "logo_url": null,
+      "description": "A curated list of ML data pipeline tools: dataset versioning, labeling, feature stores, workflow orchestration, data loaders, and storage infrastructure for training and inference.",
+      "audience": null,
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
+      ]
+    },
+    {
+      "slug": "github-1213854690",
+      "name": "backblaze-labs/awesome-agent-infrastructure",
+      "type": "github",
+      "website_url": "https://github.com/backblaze-labs/awesome-agent-infrastructure",
+      "submission_url": "https://github.com/backblaze-labs/awesome-agent-infrastructure/blob/bbbbdec40db58ddc0f5f7373f92ac98764bc7469/CONTRIBUTING.md",
+      "logo_url": null,
+      "description": "A curated list of AI agent infrastructure: memory stores, vector databases, execution sandboxes, MCP servers, tool registries, observability, and evaluation tools for building and running autonomous agents.",
+      "audience": null,
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
       ]
     },
     {
@@ -31589,6 +31646,25 @@
       ]
     },
     {
+      "slug": "github-324749860",
+      "name": "amrzv/awesome-colab-notebooks",
+      "type": "github",
+      "website_url": "https://github.com/amrzv/awesome-colab-notebooks",
+      "submission_url": null,
+      "logo_url": null,
+      "description": "Collection of google colaboratory notebooks for fast and easy experiments",
+      "audience": null,
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
+      ]
+    },
+    {
       "slug": "github-324752070",
       "name": "hodovani/awesome-javascript-data-science",
       "type": "github",
@@ -37713,6 +37789,25 @@
       ]
     },
     {
+      "slug": "github-521210646",
+      "name": "Correia-jpv/fucking-awesome-incident-response",
+      "type": "github",
+      "website_url": "https://github.com/Correia-jpv/fucking-awesome-incident-response",
+      "submission_url": "https://github.com/Correia-jpv/fucking-awesome-incident-response/blob/c5ee993e5cea1b2a3d6cad701de278d29e5428d6/contributing.md",
+      "logo_url": null,
+      "description": "A curated list of tools for incident response. With repository stars⭐ and forks🍴",
+      "audience": null,
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
+      ]
+    },
+    {
       "slug": "github-521610013",
       "name": "imq/awesome-projects",
       "type": "github",
@@ -43614,6 +43709,25 @@
       ]
     },
     {
+      "slug": "github-792146871",
+      "name": "EndoTheDev/Awesome-Ollama",
+      "type": "github",
+      "website_url": "https://github.com/EndoTheDev/Awesome-Ollama",
+      "submission_url": null,
+      "logo_url": null,
+      "description": "An opinionated list of awesome Ollama web and desktop uis, frameworks, libraries, software and resources.",
+      "audience": null,
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
+      ]
+    },
+    {
       "slug": "github-793910236",
       "name": "MrSmart0401/awesome-rust",
       "type": "github",
@@ -49478,7 +49592,7 @@
       "name": "Hotfrog",
       "type": "citation",
       "website_url": "https://www.hotfrog.com/",
-      "submission_url": "https://www.hotfrog.com/add",
+      "submission_url": "https://www.hotfrog.com/admin/add",
       "logo_url": "https://www.google.com/s2/favicons?domain=hotfrog.com&sz=64",
       "description": "Hotfrog is a global local-business directory where businesses create profiles to promote their products and services.",
       "audience": "Businesses with an operated physical location or service area that can create and verify a complete local business profile.",
@@ -64547,7 +64661,7 @@
       "name": "SaaS Landing Page",
       "type": "directory",
       "website_url": "https://saaslandingpage.com/",
-      "submission_url": "https://slpads.framer.website/contact",
+      "submission_url": "https://slpads.framer.website/",
       "logo_url": "https://saaslandingpage.com/wp-content/themes/saaslandingpage/dist/images/apple-touch-icon.png",
       "description": "Curated gallery of SaaS landing pages, product pages, pricing pages, onboarding screens, and other interface examples for design inspiration.",
       "audience": "SaaS products seeking visibility among designers, founders, and product teams researching polished landing-page and interface examples.",
@@ -67061,7 +67175,7 @@
       "name": "Softonic",
       "type": "directory",
       "website_url": "https://www.softonic.com",
-      "submission_url": "https://publishing-center.softonic.com/home",
+      "submission_url": "https://developers.softonic.com/",
       "logo_url": "https://www.google.com/s2/favicons?domain=softonic.com&sz=64",
       "description": "Softonic is a software discovery and distribution catalog where developers can publish or manage application listings.",
       "audience": "Developers with eligible desktop, mobile, web, extension, utility, or SaaS applications that meet Softonic's publication policies.",
@@ -68854,13 +68968,13 @@
       "name": "Tailkits",
       "type": "directory",
       "website_url": "https://tailkits.com/",
-      "submission_url": "https://tailkits.com/submit-product/",
+      "submission_url": "https://tailkits.com/submit/",
       "logo_url": "https://tailkits.com/favicon.png",
-      "description": "Curated Tailwind CSS marketplace and directory covering templates, UI kits, components, tools, generators, and production-ready design resources.",
-      "audience": "Creators of Tailwind CSS products seeking discovery among developers and designers actively researching Tailwind templates, components, and utilities.",
-      "eligibility": "Products must be built with Tailwind CSS, have a unique brand name, professional responsive design, production-ready code, and a working live demo. Unrelated tools, other CSS frameworks, keyword-stuffed names, and design-only assets are rejected.",
-      "pricing": "free",
-      "pricing_note": "Free submissions are reviewed within 14 business days. The Booster tier is currently $19, Partner placement $199, and a detailed review $499; rejected paid submissions are refunded.",
+      "description": "A developer product directory featuring templates, components, tools and other resources.",
+      "audience": "Creators of developer products seeking discovery among developers and designers.",
+      "eligibility": "Developer products are subject to editorial review.",
+      "pricing": "paid",
+      "pricing_note": "A permanent listing costs $29 once; sponsorship packages include the listing. Editorial review takes up to two business days, with a full refund if rejected.",
       "link_type": "nofollow",
       "domain_rating": 42,
       "monthly_traffic": 10300,
@@ -69906,7 +70020,7 @@
       "audience": "AI enthusiasts and professionals searching for AI tools by task",
       "eligibility": "AI tools, GPTs, and non-human AI influencers; all submissions go through manual staff review.",
       "pricing": "paid",
-      "pricing_note": "Basic directory listing costs a $49 one-time review fee; a $347 maximum-exposure package adds a newsletter feature.",
+      "pricing_note": "Basic directory listing costs a $49 one-time review fee; a $437 maximum-exposure package adds a newsletter feature. One indie maker is selected for a free listing from each monthly X submission thread.",
       "link_type": "dofollow",
       "domain_rating": 77,
       "monthly_traffic": 1000000,
@@ -70790,7 +70904,7 @@
       "name": "TrustRadius",
       "type": "directory",
       "website_url": "https://www.trustradius.com",
-      "submission_url": "https://solutions.trustradius.com/",
+      "submission_url": "https://hginsights.com/solutions-use-case/voice-of-the-customer-generation-and-activation/",
       "logo_url": "https://www.google.com/s2/favicons?domain=trustradius.com&sz=64",
       "description": "B2B technology review and buyer-intelligence platform where software vendors build product presence and customer-review programs.",
       "audience": "B2B software vendors seeking buyer discovery and business technology buyers researching products.",

@@ -1,5 +1,5 @@
 blank_issues_enabled: true
 contact_links:
-  - name: Request through the Submitlist app
-    url: https://submitlist.io/contact
-    about: The contact page has a "Request a site for the catalog" form. It lands in the same review queue.
+  - name: Submit your site on submitlist.io (Free · Priority review)
+    url: https://submitlist.io/submit
+    about: Own a directory, launch site, marketplace, or newsletter? Add a Submitlist.io badge and submit in 30 seconds for free priority review — no GitHub issue needed.
