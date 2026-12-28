@@ -1,7 +1,7 @@
 {
   "source": "https://api.submitlist.io/catalog/destinations",
-  "synced_on": "2026-12-24",
-  "count": 3552,
+  "synced_on": "2026-12-28",
+  "count": 3623,
   "destinations": [
     {
       "slug": "10015-product-finder",
@@ -437,6 +437,27 @@
       }
     },
     {
+      "slug": "aat-ee",
+      "name": "aat.ee",
+      "type": "product-launch-site",
+      "website_url": "https://www.aat.ee/",
+      "submission_url": "https://www.aat.ee/projects/submit",
+      "logo_url": "https://www.aat.ee/favicon.ico",
+      "description": "A daily product launch board with community voting, category pages and weekly and monthly winners.",
+      "audience": "Founders introducing AI tools, software and startups to other makers.",
+      "eligibility": "Submit a product for an available daily slot. A verified badge is optional for the basic queue.",
+      "pricing": "free",
+      "pricing_note": "Standard launches are free with a limited daily queue. A verified badge unlocks additional free spots. Paid packages offer faster placement and listings on other sites.",
+      "link_type": "unknown",
+      "domain_rating": 51,
+      "monthly_traffic": 5300,
+      "categories": [
+        "ai",
+        "saas",
+        "startup"
+      ]
+    },
+    {
       "slug": "abap",
       "name": "r/abap",
       "type": "subreddit",
@@ -665,6 +686,45 @@
         "promotion_mode": "direct_post",
         "rules_url": "https://www.reddit.com/r/Adblock/about/rules"
       }
+    },
+    {
+      "slug": "add-page",
+      "name": "add-page.com",
+      "type": "directory",
+      "website_url": "https://www.add-page.com/",
+      "submission_url": "https://www.add-page.com/siteadd/add_0_0.php",
+      "logo_url": "https://www.google.com/s2/favicons?domain=add-page.com&sz=64",
+      "description": "A general web directory with topical subcategories for business, software, internet services and other sites.",
+      "audience": "Owners of English-language websites seeking a listing under a specific subject.",
+      "eligibility": "The website must be in English. The directory excludes adult, gambling and violent content. A single site can appear in more than one subcategory.",
+      "pricing": "free",
+      "pricing_note": "Website submission is free and does not require an account.",
+      "link_type": "nofollow",
+      "domain_rating": 31,
+      "monthly_traffic": 525,
+      "categories": [
+        "business",
+        "software"
+      ]
+    },
+    {
+      "slug": "addonbiz",
+      "name": "AddonBiz",
+      "type": "directory",
+      "website_url": "https://www.addonbiz.com/",
+      "submission_url": "https://www.addonbiz.com/add-your-listing/",
+      "logo_url": "https://www.google.com/s2/favicons?domain=addonbiz.com&sz=64",
+      "description": "A local business directory with category and regional search, business profiles, contact information and customer reviews.",
+      "audience": "Business owners and service providers reaching customers looking for local services.",
+      "eligibility": "List a business under the appropriate region and service category. The form includes IT and computer services and a remote option.",
+      "pricing": "free",
+      "pricing_note": "The directory describes its standard business listing as free for the lifetime of the listing.",
+      "link_type": "nofollow",
+      "domain_rating": 60,
+      "monthly_traffic": 4600,
+      "categories": [
+        "business"
+      ]
     },
     {
       "slug": "addons4kodi",
@@ -1121,6 +1181,27 @@
       }
     },
     {
+      "slug": "agentic-skills",
+      "name": "AgenticSkills",
+      "type": "directory",
+      "website_url": "https://agenticskills.io/",
+      "submission_url": "https://agenticskills.io/submit",
+      "logo_url": "https://agenticskills.io/images/logo/favicon.svg",
+      "description": "A curated directory where developers discover agent skills, MCP servers and workflows for coding assistants and other AI agents.",
+      "audience": "Maintainers publishing reusable agent skills and MCP integrations for developers.",
+      "eligibility": "Submit a skill with a public GitHub repository or an MCP server with a repository or endpoint. The team checks source availability, format and security before selection.",
+      "pricing": "free",
+      "pricing_note": "Standard skill and MCP server listings are free. Featured placement is available by inquiry. The editors review submissions weekly.",
+      "link_type": "dofollow",
+      "domain_rating": 36,
+      "monthly_traffic": 216000,
+      "categories": [
+        "ai",
+        "developer-tools",
+        "software"
+      ]
+    },
+    {
       "slug": "agenticai",
       "name": "r/agenticAI",
       "type": "subreddit",
@@ -1142,6 +1223,29 @@
         "promotion_mode": "direct_post",
         "rules_url": "https://www.reddit.com/r/agenticAI/about/rules"
       }
+    },
+    {
+      "slug": "agentskb",
+      "name": "AgentsKB",
+      "type": "directory",
+      "website_url": "https://agentskb.com",
+      "submission_url": "https://agentskb.com/submit",
+      "logo_url": "https://agentskb.com/favicon.png",
+      "description": "Curated directory of SaaS, AI, and web tools featuring dedicated profile pages, category placement, and public JSON and llms.txt feeds.",
+      "audience": "Founders, marketers, and software buyers discovering web tools and AI products.",
+      "eligibility": "All legitimate SaaS, AI, and web tools; no adult, illegal, or gambling sites.",
+      "pricing": "free",
+      "pricing_note": "Free Community Listing ($0) with 30-day review queue or instant auto-publish with footer badge; optional $9 one-time Fast-Track Launch (early-bird pricing).",
+      "link_type": "nofollow",
+      "domain_rating": 21,
+      "monthly_traffic": 0,
+      "categories": [
+        "ai",
+        "indie",
+        "productivity",
+        "saas",
+        "software"
+      ]
     },
     {
       "slug": "agentsofai",
@@ -1190,6 +1294,27 @@
       }
     },
     {
+      "slug": "ai-agent-store",
+      "name": "AI Agent Store",
+      "type": "directory",
+      "website_url": "https://aiagentstore.ai/",
+      "submission_url": "https://aiagentstore.ai/new-agent",
+      "logo_url": "https://aiagentstore.ai/logo.svg",
+      "description": "A searchable directory of AI agents and frameworks with descriptions, use cases and links to individual agent pages.",
+      "audience": "AI developers reaching people evaluating agents for specific workflows.",
+      "eligibility": "Submit an AI agent with its own URL through the agent listing route. Starter kits have a separate form.",
+      "pricing": "unknown",
+      "pricing_note": "The agent listing form asks for sign-in before it discloses further terms. No listing fee is shown on the public step.",
+      "link_type": "unknown",
+      "domain_rating": 61,
+      "monthly_traffic": 24500,
+      "categories": [
+        "ai",
+        "developer-tools",
+        "software"
+      ]
+    },
+    {
       "slug": "ai-agents",
       "name": "r/AI_Agents",
       "type": "subreddit",
@@ -1236,6 +1361,68 @@
       }
     },
     {
+      "slug": "ai-bot-cn",
+      "name": "AI工具集 (AI-Bot.cn)",
+      "type": "directory",
+      "website_url": "https://ai-bot.cn/",
+      "submission_url": "https://ai-bot.cn/about-us/",
+      "logo_url": "https://ai-bot.cn/wp-content/uploads/2023/03/ai-bot-square-logo.png",
+      "description": "A Chinese-language directory of AI tools for writing, image and video creation, programming, office work and research.",
+      "audience": "AI product teams reaching Chinese-speaking users who browse tools by task.",
+      "eligibility": "The directory considers original AI products from China and abroad. It excludes simple wrappers, mirrors and low-quality websites.",
+      "pricing": "paid",
+      "pricing_note": "A permanent directory entry costs CNY 399. The separate CNY 99 option buys an introductory article in Latest AI Projects. The site quotes delivery within 48 hours after payment.",
+      "link_type": "nofollow",
+      "domain_rating": 72,
+      "monthly_traffic": 237000,
+      "categories": [
+        "ai",
+        "productivity",
+        "software"
+      ]
+    },
+    {
+      "slug": "ai-built-games",
+      "name": "AI Built Games",
+      "type": "directory",
+      "website_url": "https://aibuiltgames.com/",
+      "submission_url": "https://aibuiltgames.com/submit",
+      "logo_url": "https://aibuiltgames.com/apple-touch-icon.png",
+      "description": "A curated collection of AI-built games that people can play in a browser without downloading software.",
+      "audience": "Game developers sharing playable AI-assisted projects with browser game players.",
+      "eligibility": "The game must run in a browser. The form asks for confirmation that AI wrote at least 80% of the code and asks which tool you used.",
+      "pricing": "free",
+      "pricing_note": "Free review requires an ongoing linked badge on the game page. A $29 one-time option waives the badge and offers placement within 48 hours.",
+      "link_type": "dofollow",
+      "domain_rating": 44,
+      "monthly_traffic": 20600,
+      "categories": [
+        "ai",
+        "indie",
+        "software"
+      ]
+    },
+    {
+      "slug": "ai-chief",
+      "name": "AIChief",
+      "type": "directory",
+      "website_url": "https://aichief.com/",
+      "submission_url": "https://aichief.com/submit-ai-tool/",
+      "logo_url": "https://www.google.com/s2/favicons?domain=aichief.com&sz=64",
+      "description": "An AI tool discovery directory with hands-on testing and editorial reviews of submitted products.",
+      "audience": "AI product teams reaching people looking for reviewed software and tools.",
+      "eligibility": "Submit a functioning AI tool that editors can test. The directory screens products for safety and excludes adult tools.",
+      "pricing": "paid",
+      "pricing_note": "The free queue was sold out when checked. Available paid submissions started at $99 with priority review. A $149 tier offered additional promotion.",
+      "link_type": "unknown",
+      "domain_rating": 57,
+      "monthly_traffic": 4700,
+      "categories": [
+        "ai",
+        "software"
+      ]
+    },
+    {
       "slug": "ai-directories",
       "name": "AI Directories",
       "type": "directory",
@@ -1278,22 +1465,23 @@
       }
     },
     {
-      "slug": "ai-hunter",
-      "name": "AI-Hunter.io",
+      "slug": "ai-hubs",
+      "name": "AiHubs",
       "type": "directory",
-      "website_url": "https://ai-hunter.io/",
-      "submission_url": "https://ai-hunter.io/submit-a-tool/",
-      "logo_url": "https://ai-hunter.io/wp-content/uploads/2024/03/ai-hunter-favicon.png",
-      "description": "AI-tool discovery directory covering thousands of products across business, content, development, image, video, productivity, research, and other AI categories.",
-      "audience": "AI-product founders and developers seeking directory discovery among users browsing categorized artificial-intelligence tools.",
-      "eligibility": "The submission must be a functioning AI tool with a valid website. The free form requires an appropriate category, pricing classification, and original description rather than copied promotional text.",
+      "website_url": "https://aihubs.ai/",
+      "submission_url": "https://aihubs.ai/submit",
+      "logo_url": "https://aihubs.ai/apple-touch-icon.png",
+      "description": "An AI tool directory with individual product pages and collections for different tasks.",
+      "audience": "Software makers introducing AI products to people browsing tools for work and creative projects.",
+      "eligibility": "List an AI product through a signed-in account. Free listings require verification of the linked badge.",
       "pricing": "free",
-      "pricing_note": "The standard submission form is explicitly free; a separate paid fast-submission option promises review in under 24 hours.",
-      "link_type": "unknown",
-      "domain_rating": 20,
-      "monthly_traffic": 1400,
+      "pricing_note": "The free tier requires a badge that stays on your website and quotes review within 72 hours. The paid Pro plan removes the badge requirement.",
+      "link_type": "dofollow",
+      "domain_rating": 50,
+      "monthly_traffic": 578,
       "categories": [
-        "ai"
+        "ai",
+        "software"
       ]
     },
     {
@@ -1318,6 +1506,26 @@
         "promotion_mode": "promo_thread",
         "rules_url": "https://www.reddit.com/r/AI_India/about/rules"
       }
+    },
+    {
+      "slug": "ai-jet",
+      "name": "AI Jet",
+      "type": "directory",
+      "website_url": "https://aijet.cc/",
+      "submission_url": "https://aijet.cc/submit",
+      "logo_url": "https://aijet.cc/logo-192x192.png",
+      "description": "An AI tool directory with individual product pages that cover features, pricing, questions and alternatives.",
+      "audience": "AI software makers reaching people comparing tools for a specific task.",
+      "eligibility": "List an AI product with a public website. Free approval requires a verified badge on that site.",
+      "pricing": "free",
+      "pricing_note": "Free submissions require the AI Jet badge and can take up to 30 days. Pro costs $9.90 and publishes automatically after payment without badge verification.",
+      "link_type": "dofollow",
+      "domain_rating": 59,
+      "monthly_traffic": 809,
+      "categories": [
+        "ai",
+        "software"
+      ]
     },
     {
       "slug": "ai-operator",
@@ -1354,7 +1562,7 @@
       "eligibility": "Tools need a working URL and must be functional AI software; NSFW, gambling, malware, illegal-use, scraped, spam, broken, placeholder, and AI-directory listings are rejected.",
       "pricing": "paid",
       "pricing_note": "Basic costs $70 one time and Featured costs $140 one time; the site states it refunds a tool that fails review.",
-      "link_type": "dofollow",
+      "link_type": "nofollow",
       "domain_rating": 34,
       "monthly_traffic": 1200,
       "categories": [
@@ -1385,6 +1593,47 @@
         "promotion_mode": "mod_approval",
         "rules_url": "https://www.reddit.com/r/AI_Sales/about/rules"
       }
+    },
+    {
+      "slug": "ai-tools-capital",
+      "name": "AI Tools Capital",
+      "type": "product-launch-site",
+      "website_url": "https://aitoolscapital.com/",
+      "submission_url": "https://aitoolscapital.com/submit-tool/",
+      "logo_url": "https://aitoolscapital.com/favicon.png",
+      "description": "An AI directory and weekly launch competition. The three highest-voted tools receive a spot on the homepage.",
+      "audience": "AI and machine learning founders introducing a public product to early users.",
+      "eligibility": "The tool must be publicly accessible and focused on AI or machine learning. Duplicate submissions are ignored.",
+      "pricing": "free",
+      "pricing_note": "Standard review is free and usually takes 24 hours. Featured costs $49 and Premium costs $129. The weekly leaderboard is free to enter.",
+      "link_type": "dofollow",
+      "domain_rating": 28,
+      "monthly_traffic": 1300,
+      "categories": [
+        "ai",
+        "software",
+        "startup"
+      ]
+    },
+    {
+      "slug": "ai-tools-club",
+      "name": "AIToolsClub",
+      "type": "directory",
+      "website_url": "https://aitoolsclub.com/",
+      "submission_url": "https://aitoolsclub.com/submit/",
+      "logo_url": "https://aitoolsclub.com/favicon.svg",
+      "description": "An AI tool directory that compares product features and prices against vendor pages and accepts requests for corrections.",
+      "audience": "AI vendors reaching people comparing software and pricing options.",
+      "eligibility": "Suggest an AI tool or flag an error on an existing page. Editors check requests against the vendor website.",
+      "pricing": "unknown",
+      "pricing_note": "The public request form does not state a listing fee. It offers an editorial check of vendor information.",
+      "link_type": "nofollow",
+      "domain_rating": 36,
+      "monthly_traffic": 3800,
+      "categories": [
+        "ai",
+        "software"
+      ]
     },
     {
       "slug": "ai-tools-directory",
@@ -1426,26 +1675,6 @@
       ]
     },
     {
-      "slug": "ai-tools-inc",
-      "name": "AI Tools",
-      "type": "directory",
-      "website_url": "https://aitools.inc/",
-      "submission_url": "https://aitools.inc/submit",
-      "logo_url": "https://aitools.inc/icon-512.png",
-      "description": "AI-tool discovery directory organized by use case, task, job role, category, and pricing, with product profiles, educational material, and an associated AI-automation community.",
-      "audience": "AI-tool founders and marketers seeking discovery among automation builders, operators, and users comparing products for specific workflows.",
-      "eligibility": "Submissions must represent a functioning AI tool and provide enough accurate product information for review. Use the standard free form unless expedited publication is required.",
-      "pricing": "free",
-      "pricing_note": "A standard listing is free at $0 per month. An optional one-time $129 Fast Lane submission provides the expedited route shown on the official submission page.",
-      "link_type": "dofollow",
-      "domain_rating": 67,
-      "monthly_traffic": 23200,
-      "categories": [
-        "ai",
-        "productivity"
-      ]
-    },
-    {
       "slug": "ai-tools-land",
       "name": "r/AI_Tools_Land",
       "type": "subreddit",
@@ -1467,6 +1696,27 @@
         "promotion_mode": "unknown",
         "rules_url": "https://www.reddit.com/r/AI_Tools_Land/about/rules"
       }
+    },
+    {
+      "slug": "ai-tools-marketer",
+      "name": "AIToolsMarketer",
+      "type": "directory",
+      "website_url": "https://aitoolsmarketer.com/",
+      "submission_url": "https://aitoolsmarketer.com/submit/",
+      "logo_url": "https://aitoolsmarketer.com/apple-touch-icon.png",
+      "description": "An editorial directory for AI products that help marketers with their work.",
+      "audience": "AI marketing software teams reaching people looking for marketing tools.",
+      "eligibility": "Submit an AI tool for marketing. For the standard queue, put a badge or a text link on your site and provide its exact page URL.",
+      "pricing": "free",
+      "pricing_note": "Standard editorial review is free with a badge or text link. Selected tools can take three to four weeks to appear. Priority review is available by inquiry.",
+      "link_type": "nofollow",
+      "domain_rating": 53,
+      "monthly_traffic": 808,
+      "categories": [
+        "ai",
+        "marketing",
+        "software"
+      ]
     },
     {
       "slug": "ai-trading",
@@ -1492,6 +1742,26 @@
       }
     },
     {
+      "slug": "ai-trust-list",
+      "name": "AITrustList",
+      "type": "directory",
+      "website_url": "https://aitrustlist.com/",
+      "submission_url": "https://aitrustlist.com/submit",
+      "logo_url": "https://aitrustlist.com/icon-192.png",
+      "description": "An AI product directory with task categories, tool profiles and a separate section for recently launched products.",
+      "audience": "AI developers and software teams reaching people browsing tools by task.",
+      "eligibility": "Submit a working AI product for a website quality check. The directory excludes adult, gambling, violent and unlawful content.",
+      "pricing": "free",
+      "pricing_note": "Free Community requires a backlink badge and quotes a 7–30 day review queue. The one-time Fast-Track option quoted $29.70 at the time of review and removes the badge requirement.",
+      "link_type": "nofollow",
+      "domain_rating": 47,
+      "monthly_traffic": 3800,
+      "categories": [
+        "ai",
+        "software"
+      ]
+    },
+    {
       "slug": "ai-ugc-marketing",
       "name": "r/AI_UGC_Marketing",
       "type": "subreddit",
@@ -1513,6 +1783,26 @@
         "promotion_mode": "restricted",
         "rules_url": "https://www.reddit.com/r/AI_UGC_Marketing/about/rules"
       }
+    },
+    {
+      "slug": "ai-valley",
+      "name": "AI Valley",
+      "type": "directory",
+      "website_url": "https://aivalley.ai/",
+      "submission_url": "https://aivalley.ai/submit-tool/",
+      "logo_url": "https://aivalley.ai/wp-content/uploads/2023/05/cropped-qeqwe332323-192x192.png",
+      "description": "A directory of AI tools and prompts organized by task, with individual tool pages and user reviews.",
+      "audience": "AI developers reaching people browsing tools for creative, business and technical work.",
+      "eligibility": "Submit an AI tool with its own website through the tool form. The site also maintains a separate collection of prompts.",
+      "pricing": "unknown",
+      "pricing_note": "The public submission form does not state a listing price or review time.",
+      "link_type": "dofollow",
+      "domain_rating": 39,
+      "monthly_traffic": 10800,
+      "categories": [
+        "ai",
+        "software"
+      ]
     },
     {
       "slug": "ai-with-me",
@@ -1602,6 +1892,26 @@
         "promotion_mode": "unknown",
         "rules_url": "https://www.reddit.com/r/AIAGENTSNEWS/about/rules"
       }
+    },
+    {
+      "slug": "aiapps",
+      "name": "AIapps",
+      "type": "directory",
+      "website_url": "https://www.aiapps.com/",
+      "submission_url": "https://www.aiapps.com/submit/",
+      "logo_url": "https://www.aiapps.com/apple-touch-icon.png",
+      "description": "An AI software directory with product pages, editorial scores, user reviews and comparisons organized by task.",
+      "audience": "AI product teams reaching users comparing tools for a particular workflow.",
+      "eligibility": "Submit an AI tool with a working website. Paid submissions still undergo editorial and policy checks before publication.",
+      "pricing": "paid",
+      "pricing_note": "The Listed subscription starts at $4.99 per month or $39 per year. Plans renew automatically. Cancellation pauses the link. Rejected tools receive a refund within five business days.",
+      "link_type": "unknown",
+      "domain_rating": 46,
+      "monthly_traffic": 817,
+      "categories": [
+        "ai",
+        "software"
+      ]
     },
     {
       "slug": "aiarty",
@@ -2225,6 +2535,26 @@
       }
     },
     {
+      "slug": "ailib",
+      "name": "Ailib",
+      "type": "directory",
+      "website_url": "https://ailib.ru/en/",
+      "submission_url": "https://ailib.ru/en/add-ai/free/",
+      "logo_url": "https://ailib.ru/wp-content/uploads/2023/02/favicon.svg",
+      "description": "A Russian-language directory of AI tools and prompts with an English submission form and filters by task and access model.",
+      "audience": "AI developers introducing products to people browsing AI tools in Russian and English.",
+      "eligibility": "Submit an AI tool with a working website. Describe what it does and indicate the access options that apply.",
+      "pricing": "free",
+      "pricing_note": "Standard placement is free. The form offers an optional way to support the project after submission.",
+      "link_type": "nofollow",
+      "domain_rating": 31,
+      "monthly_traffic": 42900,
+      "categories": [
+        "ai",
+        "software"
+      ]
+    },
+    {
       "slug": "aimarketingworkflows",
       "name": "r/AIMarketingWorkflows",
       "type": "subreddit",
@@ -2453,6 +2783,26 @@
         "promotion_mode": "direct_post",
         "rules_url": "https://www.reddit.com/r/aipromptprogramming/about/rules"
       }
+    },
+    {
+      "slug": "aipure",
+      "name": "AIPURE",
+      "type": "directory",
+      "website_url": "https://aipure.ai/",
+      "submission_url": "https://aipure.ai/submit",
+      "logo_url": "https://aipure.ai/favicon.ico",
+      "description": "A multilingual AI product directory with editor-prepared introductions, rankings and tool discovery pages.",
+      "audience": "Makers of AI products looking for a listing that users can read in multiple languages.",
+      "eligibility": "Submit a genuine AI product that complies with the developer policy. Non-AI products and prohibited content are excluded.",
+      "pricing": "paid",
+      "pricing_note": "The submission form displayed a discounted $69.90 total against a regular $89.90 price. AIPURE offers a refund if the product is rejected.",
+      "link_type": "nofollow",
+      "domain_rating": 58,
+      "monthly_traffic": 30700,
+      "categories": [
+        "ai",
+        "software"
+      ]
     },
     {
       "slug": "airpods",
@@ -3085,6 +3435,30 @@
       ]
     },
     {
+      "slug": "aladyns",
+      "name": "Aladyns",
+      "type": "directory",
+      "website_url": "https://aladyns.com",
+      "submission_url": "https://aladyns.com/",
+      "logo_url": "https://www.google.com/s2/favicons?domain=aladyns.com&sz=64",
+      "description": "Curated directory of legal AI apps, B2B SaaS products, SEO automation, scraping, proxies, outreach, privacy, and indie growth tools.",
+      "audience": "Founders, marketers, growth engineers, and teams looking for technical SaaS and indie business tools.",
+      "eligibility": "100% legal AI, SaaS, SEO, scraping, privacy, Web3 analytics, and indie business tools; no gambling, adult, malware, hacking, or copyright infringement.",
+      "pricing": "free",
+      "pricing_note": "Standard Free listing (14-21 day editorial review queue); optional $49 one-time Priority Review and $149/mo Featured Listing.",
+      "link_type": "unknown",
+      "domain_rating": 31,
+      "monthly_traffic": 0,
+      "categories": [
+        "ai",
+        "business",
+        "developer-tools",
+        "indie",
+        "marketing",
+        "saas"
+      ]
+    },
+    {
       "slug": "albiononline",
       "name": "r/albiononline",
       "type": "subreddit",
@@ -3278,7 +3652,7 @@
       "eligibility": "Anyone with a user account can submit a software or product entry through the account dashboard.",
       "pricing": "free",
       "pricing_note": "Software submission is free with a user account.",
-      "link_type": "dofollow",
+      "link_type": "nofollow",
       "domain_rating": 75,
       "monthly_traffic": 106500,
       "categories": [
@@ -4629,6 +5003,27 @@
       }
     },
     {
+      "slug": "apprater",
+      "name": "AppRater",
+      "type": "directory",
+      "website_url": "https://apprater.net/",
+      "submission_url": "https://apprater.net/add",
+      "logo_url": "https://www.google.com/s2/favicons?domain=apprater.net&sz=64",
+      "description": "An independent app index with listings for the web, mobile and desktop. Makers can describe the product and share links for each supported platform.",
+      "audience": "Independent app developers with a working release or a public early-access page.",
+      "eligibility": "Submit an app with its own website or store page. Pre-launch apps can link to a waitlist. Each submission is reviewed before inclusion.",
+      "pricing": "free",
+      "pricing_note": "A standard listing is free. Paid promotion prioritizes review and adds homepage, newsletter and social exposure after approval.",
+      "link_type": "unknown",
+      "domain_rating": 53,
+      "monthly_traffic": 1400,
+      "categories": [
+        "indie",
+        "saas",
+        "software"
+      ]
+    },
+    {
       "slug": "apps",
       "name": "r/apps",
       "type": "subreddit",
@@ -5690,7 +6085,7 @@
       "eligibility": "Eligible submissions are startups and digital or technology products with the details, categories, and launch date required by the submission flow.",
       "pricing": "free",
       "pricing_note": "Free and no-follow tiers cost US$0; Premium costs US$29 and Premium Plus costs US$69, with stronger promotional and link benefits.",
-      "link_type": "dofollow",
+      "link_type": "nofollow",
       "domain_rating": 72,
       "monthly_traffic": 5300,
       "categories": [
@@ -5789,6 +6184,26 @@
         "promotion_mode": "direct_post",
         "rules_url": "https://www.reddit.com/r/automation/about/rules"
       }
+    },
+    {
+      "slug": "awesome-mcp-servers",
+      "name": "Awesome MCP Servers",
+      "type": "directory",
+      "website_url": "https://mcpservers.org/",
+      "submission_url": "https://mcpservers.org/submit",
+      "logo_url": "https://mcpservers.org/icon.png",
+      "description": "A categorized directory of Model Context Protocol servers, with entries for local tools and remotely hosted services.",
+      "audience": "MCP developers who want people building AI integrations to discover their servers.",
+      "eligibility": "Submit an MCP server with a repository, website or documentation link. An official registry name is optional.",
+      "pricing": "free",
+      "pricing_note": "Standard review is free and can take up to two weeks. The $39 one-time Premium review advertises a 24-hour turnaround and priority placement.",
+      "link_type": "unknown",
+      "domain_rating": 73,
+      "monthly_traffic": 358000,
+      "categories": [
+        "ai",
+        "developer-tools"
+      ]
     },
     {
       "slug": "aws",
@@ -6130,6 +6545,26 @@
         "promotion_mode": "unknown",
         "rules_url": "https://www.reddit.com/r/Backend/about/rules"
       }
+    },
+    {
+      "slug": "bai-tools",
+      "name": "BAI.tools",
+      "type": "directory",
+      "website_url": "https://bai.tools/",
+      "submission_url": "https://bai.tools/submit-ai-tools",
+      "logo_url": "https://www.google.com/s2/favicons?domain=bai.tools&sz=64",
+      "description": "A multilingual AI tools directory where visitors browse products and explore categories.",
+      "audience": "AI software makers who want their product included in a searchable tool directory.",
+      "eligibility": "Submit an AI tool with a public website. Free and featured listings use the same submission page.",
+      "pricing": "free",
+      "pricing_note": "A free lifetime listing requires no backlink and can take one to six months. Standard ($19.90) adds seven days of promotion. Pro ($29.90) adds 30 days.",
+      "link_type": "dofollow",
+      "domain_rating": 46,
+      "monthly_traffic": 3300,
+      "categories": [
+        "ai",
+        "software"
+      ]
     },
     {
       "slug": "bambulab",
@@ -6637,6 +7072,28 @@
       "monthly_traffic": 3500000,
       "categories": [
         "business"
+      ]
+    },
+    {
+      "slug": "better-launch",
+      "name": "Better Launch",
+      "type": "product-launch-site",
+      "website_url": "https://www.betterlaunch.co/",
+      "submission_url": "https://www.betterlaunch.co/submit",
+      "logo_url": "https://www.betterlaunch.co/img/logos/favicon.png",
+      "description": "A launch board with permanent product pages, screenshots, maker profiles, votes and feedback from other founders.",
+      "audience": "Founders and independent developers launching or relaunching software products.",
+      "eligibility": "Products at different stages can apply. The editorial team screens for useful products and accepts previously launched projects.",
+      "pricing": "free",
+      "pricing_note": "Free editorial listings launch on a Monday and stay online. One-time upgrades let makers select another day and buy featured placement. A badge is optional for a standard listing.",
+      "link_type": "dofollow",
+      "domain_rating": 71,
+      "monthly_traffic": 8200,
+      "categories": [
+        "indie",
+        "saas",
+        "software",
+        "startup"
       ]
     },
     {
@@ -7151,6 +7608,27 @@
       "categories": [
         "business",
         "startup"
+      ]
+    },
+    {
+      "slug": "botdirectory-ai",
+      "name": "Bot Directory",
+      "type": "directory",
+      "website_url": "https://botdirectory.ai/",
+      "submission_url": "https://botdirectory.ai/#contribute",
+      "logo_url": "https://botdirectory.ai/images/brand/apple-touch-icon.png",
+      "description": "A searchable open-source catalog of reusable prompts for AI agents and recurring workflows, organized by category and integration.",
+      "audience": "Agent builders sharing a reproducible bot setup with other developers and users.",
+      "eligibility": "Contribute a working bot prompt and the integrations it needs. This route is for a reusable workflow. A product URL alone is insufficient.",
+      "pricing": "unknown",
+      "pricing_note": "The public contribution guide describes a GitHub pull request and gives no listing price.",
+      "link_type": "unknown",
+      "domain_rating": 32,
+      "monthly_traffic": 10000,
+      "categories": [
+        "ai",
+        "developer-tools",
+        "productivity"
       ]
     },
     {
@@ -9525,7 +10003,7 @@
       "name": "Comparably",
       "type": "directory",
       "website_url": "https://www.comparably.com/",
-      "submission_url": "https://www.comparably.com/company-tools",
+      "submission_url": "https://www.comparably.com/employers",
       "logo_url": "https://www.google.com/s2/favicons?domain=comparably.com&sz=64",
       "description": "Employer and company-profile platform combining verified employee reviews, workplace-culture ratings, salary data, company Q&A, employer-brand tools, recruiting content, and awards.",
       "audience": "Employers and people teams managing a public employer brand, recruiting reputation, employee-review presence, and workplace-culture visibility.",
@@ -9537,6 +10015,27 @@
       "monthly_traffic": 149200,
       "categories": [
         "business"
+      ]
+    },
+    {
+      "slug": "comparecamp",
+      "name": "CompareCamp",
+      "type": "citation",
+      "website_url": "https://comparecamp.com/",
+      "submission_url": "https://comparecamp.com/request-a-review/",
+      "logo_url": "https://www.google.com/s2/favicons?domain=comparecamp.com&sz=64",
+      "description": "Business software reviews and comparisons organized by category, including CRM, project management and accounting.",
+      "audience": "Software vendors seeking editorial coverage for products used by business buyers.",
+      "eligibility": "Request consideration for a software product. Editors decide whether to cover the submission.",
+      "pricing": "unknown",
+      "pricing_note": "The review request form includes a monthly advertising budget field with a None option. CompareCamp does not state a review fee or guarantee publication.",
+      "link_type": "unknown",
+      "domain_rating": 72,
+      "monthly_traffic": 3100,
+      "categories": [
+        "business",
+        "saas",
+        "software"
       ]
     },
     {
@@ -10080,6 +10579,27 @@
         "promotion_mode": "restricted",
         "rules_url": "https://www.reddit.com/r/creativecoding/about/rules"
       }
+    },
+    {
+      "slug": "creator-tools-list",
+      "name": "CreatorToolsList",
+      "type": "directory",
+      "website_url": "https://creatortoolslist.com/",
+      "submission_url": "https://creatortoolslist.com/list-your-tool",
+      "logo_url": "https://www.google.com/s2/favicons?domain=creatortoolslist.com&sz=64",
+      "description": "A directory where streamers and content creators can discover and compare tools, bots, extensions and overlays by platform.",
+      "audience": "Software makers reaching streamers, video producers and other online creators.",
+      "eligibility": "List a tool for streamers or content creators from a signed-in account. Owners choose when to make the entry public.",
+      "pricing": "free",
+      "pricing_note": "There is no submission or approval fee. A listing can go live immediately if the owner switches on publication.",
+      "link_type": "unknown",
+      "domain_rating": 10,
+      "monthly_traffic": 795,
+      "categories": [
+        "design",
+        "social",
+        "software"
+      ]
     },
     {
       "slug": "creatorsai",
@@ -11671,6 +12191,28 @@
       }
     },
     {
+      "slug": "dessign",
+      "name": "DESSIGN",
+      "type": "directory",
+      "website_url": "https://dessign.net/",
+      "submission_url": "https://dessign.net/submit-tool/",
+      "logo_url": "https://www.google.com/s2/favicons?domain=dessign.net&sz=64",
+      "description": "A curated directory of AI and creative tools with category listings and optional editorial coverage.",
+      "audience": "AI product makers reaching designers, developers and creators looking for software.",
+      "eligibility": "DESSIGN accepts paid product submissions subject to editorial approval. Adult products are excluded.",
+      "pricing": "paid",
+      "pricing_note": "The $99 Featured listing includes a permanent profile with homepage and category exposure. Pro costs $399 once and adds a product article, newsletter coverage and social promotion.",
+      "link_type": "dofollow",
+      "domain_rating": 79,
+      "monthly_traffic": 10700,
+      "categories": [
+        "ai",
+        "design",
+        "developer-tools",
+        "software"
+      ]
+    },
+    {
       "slug": "destroymygame",
       "name": "r/DestroyMyGame",
       "type": "subreddit",
@@ -11734,6 +12276,30 @@
       "categories": [
         "community",
         "developer-tools"
+      ]
+    },
+    {
+      "slug": "dev-resources",
+      "name": "Dev Resources",
+      "type": "directory",
+      "website_url": "https://devresourc.es",
+      "submission_url": "https://devresourc.es/submit",
+      "logo_url": "https://devresourc.es/favicon-dr/android-chrome-192x192.png",
+      "description": "Collaborative directory of 1,250+ categorized tools and resources for developers, backed by the open-source marcelscruz/dev-resources repository and a 9k-subscriber newsletter.",
+      "audience": "Software engineers, web developers, and technical founders discovering programming tools, APIs, UI kits, hosting, and developer infrastructure.",
+      "eligibility": "Must be a live main product aimed at developers on a custom domain (no shared subdomains like vercel.app, netlify.app, or github.io, no waitlists/closed betas, no URL query parameters, and no low-effort projects). Free and paid products are accepted.",
+      "pricing": "paid",
+      "pricing_note": "Paid listing ($49) required to be listed on devresourc.es. Optional paid featured ads also available via /advertise.",
+      "link_type": "nofollow",
+      "domain_rating": 41,
+      "monthly_traffic": 5500,
+      "categories": [
+        "ai",
+        "design",
+        "developer-tools",
+        "indie",
+        "saas",
+        "software"
       ]
     },
     {
@@ -11909,7 +12475,7 @@
       "eligibility": "Eligible launches are developer tools, including open-source projects, APIs and SDKs, frameworks and libraries, IDEs, testing tools, and monitoring or performance tools; GitHub authentication supports genuine voting and comments.",
       "pricing": "free",
       "pricing_note": "Basic launches are free with limited weekly slots; paid or sponsor options are also available, with direct contact required for current details.",
-      "link_type": "dofollow",
+      "link_type": "nofollow",
       "domain_rating": 63,
       "monthly_traffic": 108441,
       "categories": [
@@ -12615,7 +13181,7 @@
       "eligibility": "Listings must be useful, high-quality startups, indie-hacker projects, SaaS products, or AI tools and are reviewed by the Dodo Payments team.",
       "pricing": "free",
       "pricing_note": "Listing submission is free and is subject to Dodo Payments team verification.",
-      "link_type": "dofollow",
+      "link_type": "nofollow",
       "domain_rating": 79,
       "monthly_traffic": 3600,
       "categories": [
@@ -12668,6 +13234,27 @@
       }
     },
     {
+      "slug": "domainrank-ai-directory",
+      "name": "DomainRank AI Directory",
+      "type": "directory",
+      "website_url": "https://domainrank.app/tools",
+      "submission_url": "https://domainrank.app/submit",
+      "logo_url": "https://domainrank.app/imgs/brand/logo-64.webp",
+      "description": "An AI tool directory with category pages, product profiles and traffic and authority metrics alongside the listings.",
+      "audience": "AI tool makers reaching people comparing software and researching competing products.",
+      "eligibility": "Submit only sites you are authorized to represent. The entire site must comply with the listing policy, including gated content. Adult material, gambling, scams and rights violations are excluded.",
+      "pricing": "free",
+      "pricing_note": "The free listing requires a verified badge that stays on your website. DomainRank checks it regularly and may unpublish the listing if it disappears. Paid Basic removes the badge requirement.",
+      "link_type": "dofollow",
+      "domain_rating": 70,
+      "monthly_traffic": 1700,
+      "categories": [
+        "ai",
+        "saas",
+        "software"
+      ]
+    },
+    {
       "slug": "domains",
       "name": "r/Domains",
       "type": "subreddit",
@@ -12690,6 +13277,27 @@
         "promotion_mode": "restricted",
         "rules_url": "https://www.reddit.com/r/Domains/about/rules"
       }
+    },
+    {
+      "slug": "domore-ai",
+      "name": "domore.ai",
+      "type": "directory",
+      "website_url": "https://domore.ai/tools",
+      "submission_url": "https://domore.ai/partners",
+      "logo_url": "https://domore.ai/apple-touch-icon.png",
+      "description": "A searchable AI product index with product profiles, workflow details, pricing and integrations for companies evaluating software.",
+      "audience": "AI product companies reaching teams researching software for specific business workflows.",
+      "eligibility": "Submit a verifiable AI product with an official HTTPS website. Paid placement does not guarantee a recommendation to clients.",
+      "pricing": "paid",
+      "pricing_note": "A permanent catalog profile costs $49. A separate $499 package includes a month of featured placement. A sponsored article is a different product.",
+      "link_type": "unknown",
+      "domain_rating": 30,
+      "monthly_traffic": 3400,
+      "categories": [
+        "ai",
+        "business",
+        "software"
+      ]
     },
     {
       "slug": "dos",
@@ -14409,7 +15017,7 @@
       "eligibility": "Technology startups and founders can create a company profile with product, team, and company-stage details.",
       "pricing": "free",
       "pricing_note": "A basic company profile is free; Grok notes that some premium features may be paid.",
-      "link_type": "dofollow",
+      "link_type": "nofollow",
       "domain_rating": 83,
       "monthly_traffic": 1146000,
       "categories": [
@@ -14990,6 +15598,28 @@
         "promotion_mode": "restricted",
         "rules_url": "https://www.reddit.com/r/firetvstick/about/rules"
       }
+    },
+    {
+      "slug": "firsto",
+      "name": "Firsto",
+      "type": "product-launch-site",
+      "website_url": "https://firsto.co/",
+      "submission_url": "https://firsto.co/projects/submit",
+      "logo_url": "https://www.google.com/s2/favicons?domain=firsto.co&sz=64",
+      "description": "A daily product launch board with permanent project pages, community votes and rankings.",
+      "audience": "Software founders and makers planning a launch who can allow time for a queue.",
+      "eligibility": "Submit a product for a launch slot. A free listing can earn a followed link only if it finishes in the daily top three and displays the Firsto badge.",
+      "pricing": "free",
+      "pricing_note": "Free Launch offers five slots per day. The pricing page showed an estimated wait of 180 days when checked. A paid Premium launch can go live the next day.",
+      "link_type": "nofollow",
+      "domain_rating": 58,
+      "monthly_traffic": 5600,
+      "categories": [
+        "indie",
+        "saas",
+        "software",
+        "startup"
+      ]
     },
     {
       "slug": "fitbitair-india",
@@ -15821,26 +16451,6 @@
       "categories": [
         "ai",
         "marketing"
-      ]
-    },
-    {
-      "slug": "futurepedia",
-      "name": "Futurepedia",
-      "type": "directory",
-      "website_url": "https://www.futurepedia.io",
-      "submission_url": "https://www.futurepedia.io/submit-tool",
-      "logo_url": "https://www.futurepedia.io/favicon.ico",
-      "description": "One of the largest AI tool directories, showcasing the best AI tools, GPTs, and apps for professionals, updated daily.",
-      "audience": "Professionals discovering AI tools, GPTs, and apps for work",
-      "eligibility": "AI tools, GPTs, and apps; all submissions are subject to editorial approval and may be denied or removed.",
-      "pricing": "paid",
-      "pricing_note": "Basic listing $247 one-time (currently sold out); Verified listing $497 one-time, published within 2 business days. Enterprise packages have custom pricing.",
-      "link_type": "nofollow",
-      "domain_rating": 72,
-      "monthly_traffic": 65700,
-      "categories": [
-        "ai",
-        "saas"
       ]
     },
     {
@@ -16681,6 +17291,28 @@
       "categories": [
         "business",
         "saas"
+      ]
+    },
+    {
+      "slug": "getlatka",
+      "name": "GetLatka",
+      "type": "directory",
+      "website_url": "https://getlatka.com/saas-companies",
+      "submission_url": "https://getlatka.com/add",
+      "logo_url": "https://www.google.com/s2/favicons?domain=getlatka.com&sz=64",
+      "description": "A database of software companies that compares revenue, team size, funding and growth. Companies can report their own figures or correct estimates.",
+      "audience": "Software and AI founders who are ready to disclose annual revenue to buyers, operators and researchers.",
+      "eligibility": "GetLatka requires a current annual revenue figure and supporting evidence. New profiles also need a one-line description, country and industry.",
+      "pricing": "free",
+      "pricing_note": "Profiles and rankings are free with an account on the company domain. Adding a company from a personal or agency email requires Pro.",
+      "link_type": "nofollow",
+      "domain_rating": 73,
+      "monthly_traffic": 52000,
+      "categories": [
+        "ai",
+        "business",
+        "saas",
+        "startup"
       ]
     },
     {
@@ -20002,6 +20634,25 @@
       "logo_url": null,
       "description": "Curated list of resources about Apache Airflow",
       "audience": "Software creators whose projects match the scope of jghoman/awesome-apache-airflow.",
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
+      ]
+    },
+    {
+      "slug": "github-1170966641",
+      "name": "backblaze-labs/awesome-image-generation",
+      "type": "github",
+      "website_url": "https://github.com/backblaze-labs/awesome-image-generation",
+      "submission_url": "https://github.com/backblaze-labs/awesome-image-generation/blob/6aadd48b4faa77b9be4860ffc659ff1889b6e46d/CONTRIBUTING.md",
+      "logo_url": null,
+      "description": "A curated list of AI image generation APIs, SDKs, and tools including text-to-image, image editing, diffusion models, generative art systems, and multimodal AI platforms. Covers commercial services, open source models with APIs, and scalable infrastructure for developers building visual applications.",
+      "audience": null,
       "eligibility": null,
       "pricing": "unknown",
       "pricing_note": null,
@@ -38826,6 +39477,25 @@
       ]
     },
     {
+      "slug": "github-565448438",
+      "name": "rnckp/awesome-ogd-switzerland",
+      "type": "github",
+      "website_url": "https://github.com/rnckp/awesome-ogd-switzerland",
+      "submission_url": null,
+      "logo_url": null,
+      "description": "A curated directory of Swiss open government data and other open data, with federal, cantonal and municipal portals, official statistics, geodata, research datasets, APIs, linked data, tools and guides.",
+      "audience": null,
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
+      ]
+    },
+    {
       "slug": "github-565900522",
       "name": "xyflow/awesome-node-based-uis",
       "type": "github",
@@ -40242,6 +40912,25 @@
       "monthly_traffic": null,
       "categories": [
         "developer-tools"
+      ]
+    },
+    {
+      "slug": "github-619082762",
+      "name": "pingan8787/awesome-ai-tools",
+      "type": "github",
+      "website_url": "https://github.com/pingan8787/awesome-ai-tools",
+      "submission_url": null,
+      "logo_url": null,
+      "description": "Finding the AI tools you need!",
+      "audience": null,
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
       ]
     },
     {
@@ -42521,6 +43210,25 @@
       ]
     },
     {
+      "slug": "github-719069256",
+      "name": "ever-works/awesome-starters",
+      "type": "github",
+      "website_url": "https://github.com/ever-works/awesome-starters",
+      "submission_url": null,
+      "logo_url": null,
+      "description": "Boilerplates & Starter Kits",
+      "audience": null,
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
+      ]
+    },
+    {
       "slug": "github-72132961",
       "name": "andredarcie/awesome-gtfs",
       "type": "github",
@@ -42994,6 +43702,25 @@
       "logo_url": null,
       "description": "A curated list of awesome Readwise libraries, plugins, software, and resources.",
       "audience": "Software creators whose projects match the scope of Scarvy/awesome-readwise.",
+      "eligibility": null,
+      "pricing": "unknown",
+      "pricing_note": null,
+      "link_type": "unknown",
+      "domain_rating": null,
+      "monthly_traffic": null,
+      "categories": [
+        "software"
+      ]
+    },
+    {
+      "slug": "github-743983436",
+      "name": "yboulaamane/awesome-drug-discovery",
+      "type": "github",
+      "website_url": "https://github.com/yboulaamane/awesome-drug-discovery",
+      "submission_url": "https://github.com/yboulaamane/awesome-drug-discovery/blob/a48cee675f40bf66858b43f650b48a91f3a02e34/CONTRIBUTING.md",
+      "logo_url": null,
+      "description": "A meticulously curated resource list focused on computational methods for drug discovery.",
+      "audience": null,
       "eligibility": null,
       "pricing": "unknown",
       "pricing_note": null,
@@ -44418,7 +45145,7 @@
       "slug": "github-83001364",
       "name": "denji/awesome-http-benchmark",
       "type": "github",
-      "website_url": "https://github.com/denji/awesome-http-benchmark",
+      "website_url": "https://github.com/denji/awesome-perf-testing",
       "submission_url": null,
       "logo_url": null,
       "description": "HTTP(S) benchmark tools, testing/debugging, & restAPI (RESTful)",
@@ -47697,6 +48424,26 @@
       ]
     },
     {
+      "slug": "glama-mcp-connectors",
+      "name": "Glama MCP Connectors",
+      "type": "directory",
+      "website_url": "https://glama.ai/mcp/connectors",
+      "submission_url": "https://glama.ai/mcp/connectors",
+      "logo_url": "https://glama.ai/apple-touch-icon.png",
+      "description": "Glama indexes hosted MCP servers and reports their availability, authentication methods and tools so developers can compare connectors.",
+      "audience": "Teams offering remote MCP endpoints to users of AI clients.",
+      "eligibility": "A hosted connector needs a public HTTPS endpoint using Streamable HTTP. Servers that need authentication can provide a restricted test account after claiming the listing.",
+      "pricing": "free",
+      "pricing_note": "Glama imports supported official registry entries automatically and lets owners claim listings for free. Optional ranking boosts cost $49 per listing per month.",
+      "link_type": "unknown",
+      "domain_rating": 81,
+      "monthly_traffic": 120000,
+      "categories": [
+        "ai",
+        "developer-tools"
+      ]
+    },
+    {
       "slug": "glassdoor",
       "name": "Glassdoor",
       "type": "directory",
@@ -48417,6 +49164,26 @@
       }
     },
     {
+      "slug": "gptshunter",
+      "name": "GPTsHunter",
+      "type": "directory",
+      "website_url": "https://www.gptshunter.com/",
+      "submission_url": "https://www.gptshunter.com/submit-gpt",
+      "logo_url": "https://www.gptshunter.com/apple-touch-icon.png",
+      "description": "A searchable directory of custom GPTs with category pages, new additions and daily rankings.",
+      "audience": "Creators of public custom GPTs and ChatGPT users looking for a GPT for a particular task.",
+      "eligibility": "Submit a link to a custom GPT that people can use with ChatGPT. The form is specific to GPTs.",
+      "pricing": "free",
+      "pricing_note": "The directory FAQ confirms free submission of custom GPT links. Sponsored website promotion is separate.",
+      "link_type": "unknown",
+      "domain_rating": 52,
+      "monthly_traffic": 688,
+      "categories": [
+        "ai",
+        "developer-tools"
+      ]
+    },
+    {
       "slug": "gpurepair",
       "name": "r/GPURepair",
       "type": "subreddit",
@@ -49107,6 +49874,29 @@
         "promotion_mode": "restricted",
         "rules_url": "https://www.reddit.com/r/hellaflyai/about/rules"
       }
+    },
+    {
+      "slug": "hellogithub",
+      "name": "HelloGitHub",
+      "type": "directory",
+      "website_url": "https://hellogithub.com/en",
+      "submission_url": "https://github.com/521xueweihan/HelloGitHub/issues/new?template=submit-en.yaml",
+      "logo_url": "https://hellogithub.com/favicon/android-icon-192x192.png",
+      "description": "Curated open-source project directory and monthly magazine (published on the 28th) highlighting interesting, beginner-friendly GitHub repositories across programming languages, tools, books, and AI/ML.",
+      "audience": "Developers, open-source contributors, and technical learners worldwide discovering useful GitHub repositories (top audiences in China, United States, Singapore, Japan, and Hong Kong).",
+      "eligibility": "Public open-source projects hosted on GitHub only. Original description required (no copied text); search hellogithub.com first to confirm the repo is not already listed.",
+      "pricing": "free",
+      "pricing_note": "100% free open-source project recommendation via GitHub issue or website submission.",
+      "link_type": "dofollow",
+      "domain_rating": 58,
+      "monthly_traffic": 35100,
+      "categories": [
+        "ai",
+        "community",
+        "developer-tools",
+        "indie",
+        "software"
+      ]
     },
     {
       "slug": "hermesagent",
@@ -50681,6 +51471,27 @@
       }
     },
     {
+      "slug": "infrabase",
+      "name": "Infrabase",
+      "type": "directory",
+      "website_url": "https://infrabase.ai/",
+      "submission_url": "https://infrabase.ai/submit",
+      "logo_url": "https://infrabase.ai/apple-touch-icon.png",
+      "description": "A directory of AI infrastructure products covering model APIs, GPU providers, databases, observability and developer tools.",
+      "audience": "Infrastructure teams reaching developers who evaluate products for building and operating AI systems.",
+      "eligibility": "Submit a product that supports AI development or infrastructure. The form treats a link back to Infrabase as optional.",
+      "pricing": "free",
+      "pricing_note": "Standard listings are free. The optional Featured placement costs $49 a month and includes an extended profile.",
+      "link_type": "unknown",
+      "domain_rating": 45,
+      "monthly_traffic": 4400,
+      "categories": [
+        "ai",
+        "developer-tools",
+        "software"
+      ]
+    },
+    {
       "slug": "inkarnate",
       "name": "r/inkarnate",
       "type": "subreddit",
@@ -52037,6 +52848,26 @@
       }
     },
     {
+      "slug": "jayde",
+      "name": "Jayde",
+      "type": "directory",
+      "website_url": "https://www.jayde.com/",
+      "submission_url": "https://www.jayde.com/submit.html",
+      "logo_url": "https://www.jayde.com/apple-touch-icon.png",
+      "description": "A searchable business directory with industry categories, company profiles and location details.",
+      "audience": "Business owners seeking discovery through company, industry and location searches.",
+      "eligibility": "List a business website. Owners can provide additional company details for the public profile.",
+      "pricing": "free",
+      "pricing_note": "Jayde offers a free business directory listing. Some submissions are held for manual review.",
+      "link_type": "nofollow",
+      "domain_rating": 52,
+      "monthly_traffic": 6000,
+      "categories": [
+        "business",
+        "software"
+      ]
+    },
+    {
       "slug": "jellyfin",
       "name": "r/jellyfin",
       "type": "subreddit",
@@ -52928,11 +53759,75 @@
       "eligibility": "Create an account and submit a legitimate technology product with complete, accurate launch details. Use the premium launch path; the free path requires a reciprocal dofollow backlink and is not recommended here.",
       "pricing": "paid",
       "pricing_note": "Premium launch is advertised at $9.99 per launch and does not require a backlink. The $0 route requires a verified dofollow backlink and is excluded from this recommendation.",
-      "link_type": "dofollow",
+      "link_type": "nofollow",
       "domain_rating": 55,
       "monthly_traffic": 1100,
       "categories": [
         "saas",
+        "startup"
+      ]
+    },
+    {
+      "slug": "launchboard",
+      "name": "LaunchBoard",
+      "type": "product-launch-site",
+      "website_url": "https://www.launchboard.dev/",
+      "submission_url": "https://www.launchboard.dev/dashboard/submit",
+      "logo_url": "https://www.launchboard.dev/apple-touch-icon.png",
+      "description": "A Monday launch board where makers can gather community votes and feedback. Top products can appear on the homepage and in the newsletter.",
+      "audience": "Founders and independent developers sharing a product with other builders.",
+      "eligibility": "Products go through approval for a weekly launch. Check free slot availability and confirm that you can display a LaunchBoard badge before choosing Free.",
+      "pricing": "free",
+      "pricing_note": "Up to ten free slots are available each week. Free listings require a badge on your website. A $19 single launch removes the badge requirement.",
+      "link_type": "nofollow",
+      "domain_rating": 54,
+      "monthly_traffic": 532,
+      "categories": [
+        "indie",
+        "software",
+        "startup"
+      ]
+    },
+    {
+      "slug": "launchboosts",
+      "name": "LaunchBoosts",
+      "type": "product-launch-site",
+      "website_url": "https://launchboosts.com/",
+      "submission_url": "https://launchboosts.com/submit",
+      "logo_url": "https://launchboosts.com/icon.png",
+      "description": "A tool directory with weekly and monthly launch competitions where the community votes on new products.",
+      "audience": "Founders looking for early users of AI tools, SaaS products and other software.",
+      "eligibility": "Submit a working tool for review before it appears in the directory and launch competition.",
+      "pricing": "free",
+      "pricing_note": "Listings are free after review. No badge or payment is required. Top-three finishes can earn additional visibility and a followed link.",
+      "link_type": "nofollow",
+      "domain_rating": 45,
+      "monthly_traffic": 534,
+      "categories": [
+        "ai",
+        "saas",
+        "startup"
+      ]
+    },
+    {
+      "slug": "launchit-fast",
+      "name": "LaunchIt",
+      "type": "product-launch-site",
+      "website_url": "https://launchit.fast/",
+      "submission_url": "https://launchit.fast/submit",
+      "logo_url": "https://launchit.fast/img/apple-touch-icon.png",
+      "description": "Startup launch calendar with daily homepage placements, votes, reviews and permanent product pages.",
+      "audience": "Founders launching tools and software to other makers and early users.",
+      "eligibility": "Submit a working product. LaunchIt excludes duplicate entries, custom GPTs, spam and poorly designed sites.",
+      "pricing": "free",
+      "pricing_note": "Basic is free but requires a LaunchIt badge and backlink before approval. Premium removes both requirements and skips the queue. The standard one-time price is $24.99 before discounts.",
+      "link_type": "dofollow",
+      "domain_rating": 71,
+      "monthly_traffic": 705,
+      "categories": [
+        "indie",
+        "saas",
+        "software",
         "startup"
       ]
     },
@@ -54762,6 +55657,67 @@
       }
     },
     {
+      "slug": "listedai",
+      "name": "ListedAI",
+      "type": "directory",
+      "website_url": "https://listedai.co/",
+      "submission_url": "https://listedai.co/submit",
+      "logo_url": "https://listedai.co/favicon.svg",
+      "description": "An editor-maintained AI software directory with categories, pricing information and a daily newsletter.",
+      "audience": "AI developers reaching people comparing tools for a particular task and budget.",
+      "eligibility": "Editors check that the product works and uses AI. The contact email domain must match the submitted website domain for approval.",
+      "pricing": "free",
+      "pricing_note": "Submission and editorial review are free. Publication depends on meeting the listing standards.",
+      "link_type": "dofollow",
+      "domain_rating": 15,
+      "monthly_traffic": 1400,
+      "categories": [
+        "ai",
+        "software"
+      ]
+    },
+    {
+      "slug": "listmyai",
+      "name": "Listmyai",
+      "type": "directory",
+      "website_url": "https://listmyai.net/",
+      "submission_url": "https://listmyai.net/submit-ai-tools",
+      "logo_url": "https://www.google.com/s2/favicons?domain=listmyai.net&sz=64",
+      "description": "An AI tools directory with categories, tool profiles and a separate collection of prompts.",
+      "audience": "AI developers seeking a reviewed listing in a directory of AI applications.",
+      "eligibility": "Submit an AI tool if you control its landing page and can place the required Listmyai badge.",
+      "pricing": "paid",
+      "pricing_note": "Submission costs €49 once. The instructions also require a badge on the product landing page. Paid submissions are reviewed within 48 hours.",
+      "link_type": "dofollow",
+      "domain_rating": 27,
+      "monthly_traffic": 620,
+      "categories": [
+        "ai",
+        "software"
+      ]
+    },
+    {
+      "slug": "listmysaas",
+      "name": "ListMySaaS",
+      "type": "product-launch-site",
+      "website_url": "https://listmysaas.xyz/",
+      "submission_url": "https://listmysaas.xyz/submit",
+      "logo_url": "https://www.google.com/s2/favicons?domain=listmysaas.xyz&sz=64",
+      "description": "A daily SaaS launch board where visitors vote on products and compare pricing, screenshots and alternatives on individual profiles.",
+      "audience": "SaaS founders and independent makers launching to other software users.",
+      "eligibility": "Submit a SaaS website. For the free queue, follow @listmysaas on X, meet DR 10 and either display the badge, upvote five launches or review five listings.",
+      "pricing": "free",
+      "pricing_note": "The free queue requires DR 10+, an X follow and one community or badge task. Premium costs $14 once and skips the queue, badge and DR requirement. Featured costs $29 for a month of prominence.",
+      "link_type": "unknown",
+      "domain_rating": 55,
+      "monthly_traffic": 1000,
+      "categories": [
+        "indie",
+        "saas",
+        "startup"
+      ]
+    },
+    {
       "slug": "llamaindex",
       "name": "r/LlamaIndex",
       "type": "subreddit",
@@ -54843,7 +55799,7 @@
       "eligibility": "Submit a functioning AI or LLM-related tool with its public URL, category, pricing, maker name, and contact email. Listings are reviewed before approval; adding the displayed directory badge is optional.",
       "pricing": "free",
       "pricing_note": "The submission page describes the standard directory listing as free and does not make its optional badge a condition of review.",
-      "link_type": "dofollow",
+      "link_type": "nofollow",
       "domain_rating": 38,
       "monthly_traffic": 1000,
       "categories": [
@@ -55758,6 +56714,27 @@
       ]
     },
     {
+      "slug": "made-with-react",
+      "name": "Made with React.js",
+      "type": "directory",
+      "website_url": "https://madewithreactjs.com/",
+      "submission_url": "https://madewithreactjs.com/submit",
+      "logo_url": "https://madewithreactjs.com/mandant/madewithreactjs/favicon/android-icon-192x192.png",
+      "description": "A curated gallery of React projects, applications, components and resources. New entries are shared with the community on X and Bluesky.",
+      "audience": "Developers and designers showcasing React projects to other developers.",
+      "eligibility": "Submit a project built with React or a tool for React developers. The editors prefer actively maintained work and review only entries sent through the form.",
+      "pricing": "unknown",
+      "pricing_note": "The public project form gives a review estimate of six to eight weeks and does not state a fee.",
+      "link_type": "unknown",
+      "domain_rating": 41,
+      "monthly_traffic": 6100,
+      "categories": [
+        "design",
+        "developer-tools",
+        "software"
+      ]
+    },
+    {
       "slug": "made-with-vuejs",
       "name": "Made With Vue.js",
       "type": "citation",
@@ -56257,6 +57234,50 @@
         "promotion_mode": "direct_post",
         "rules_url": "https://www.reddit.com/r/mcp/about/rules"
       }
+    },
+    {
+      "slug": "mcp-server-hub",
+      "name": "MCP Server Hub",
+      "type": "directory",
+      "website_url": "https://mcpserverhub.com/",
+      "submission_url": "https://mcpserverhub.com/submit",
+      "logo_url": "https://mcpserverhub.com/favicon.ico",
+      "description": "A Model Context Protocol directory with server profiles, installation commands and categories. It uses metadata from GitHub and the MCP Registry.",
+      "audience": "Developers publishing MCP servers for people building AI integrations.",
+      "eligibility": "Submit an MCP server with a reachable endpoint and identify whether it is your own project and whether it is an official integration.",
+      "pricing": "unknown",
+      "pricing_note": "The public server form does not display a listing price. It asks whether you would help promote MCP Server Hub.",
+      "link_type": "dofollow",
+      "domain_rating": 16,
+      "monthly_traffic": 2200,
+      "categories": [
+        "ai",
+        "developer-tools",
+        "software"
+      ]
+    },
+    {
+      "slug": "mcsets",
+      "name": "MCSets",
+      "type": "directory",
+      "website_url": "https://mcsets.com",
+      "submission_url": "https://mcsets.com/submit/",
+      "logo_url": "https://mcsets.com/favicon.svg",
+      "description": "Curated index and comparison directory for game server hosting, game webstore payments, DDoS protection, AI game dev, and creator monetization infrastructure.",
+      "audience": "Game server owners, indie game studios, and creator communities evaluating infrastructure platforms.",
+      "eligibility": "Game server, hosting, payment, anti-cheat, AI game dev, and creator infrastructure platforms.",
+      "pricing": "free",
+      "pricing_note": "Free Standard Queue ($0, 30-day editorial review; 24h free review with badge) or optional $19 one-time Fast-Track Listing (no badge required).",
+      "link_type": "nofollow",
+      "domain_rating": 62,
+      "monthly_traffic": 0,
+      "categories": [
+        "community",
+        "developer-tools",
+        "ecommerce",
+        "saas",
+        "software"
+      ]
     },
     {
       "slug": "mechanicalkeyboards",
@@ -58259,6 +59280,27 @@
       }
     },
     {
+      "slug": "noonlaunch",
+      "name": "Noonlaunch",
+      "type": "product-launch-site",
+      "website_url": "https://noonlaunch.com/",
+      "submission_url": "https://noonlaunch.com/submit",
+      "logo_url": "https://noonlaunch.com/images/brand/noonlaunch-favicon.png",
+      "description": "A weekly board where founders launch products, collect votes and receive comments. Only Standard launches compete for the weekly win.",
+      "audience": "Makers launching a new product to a community of founders and early users.",
+      "eligibility": "Submit a product for the weekly launch board. Standard entries wait for an open slot and an admin check. Paid placements can collect votes but cannot win.",
+      "pricing": "free",
+      "pricing_note": "Standard launches are free after admin review and need no badge. Premium ($19) and Spotlight ($49) skip the queue for the next Monday. Prices are one-time, before discounts.",
+      "link_type": "unknown",
+      "domain_rating": 61,
+      "monthly_traffic": 7200,
+      "categories": [
+        "indie",
+        "software",
+        "startup"
+      ]
+    },
+    {
       "slug": "nordvpn",
       "name": "r/nordvpn",
       "type": "subreddit",
@@ -58531,6 +59573,26 @@
         "promotion_mode": "restricted",
         "rules_url": "https://www.reddit.com/r/NowInTech/about/rules"
       }
+    },
+    {
+      "slug": "npm-public-registry",
+      "name": "npm Public Registry",
+      "type": "marketplace",
+      "website_url": "https://www.npmjs.com/",
+      "submission_url": "https://docs.npmjs.com/creating-and-publishing-unscoped-public-packages/",
+      "logo_url": "https://www.google.com/s2/favicons?domain=npmjs.com&sz=64",
+      "description": "The npm registry lets developers publish and distribute reusable JavaScript packages. Each public release has a version, package metadata and installation instructions.",
+      "audience": "Maintainers distributing JavaScript libraries, command-line tools and other installable packages.",
+      "eligibility": "Publish an actual software package with an npm account and permission to use the package name or scope. A website URL alone is insufficient.",
+      "pricing": "free",
+      "pricing_note": "Public packages can be published with a free account. A scoped package must be set to public to use that route.",
+      "link_type": "nofollow",
+      "domain_rating": 93,
+      "monthly_traffic": 1700000,
+      "categories": [
+        "developer-tools",
+        "software"
+      ]
     },
     {
       "slug": "nsa",
@@ -59024,6 +60086,27 @@
         "promotion_mode": "restricted",
         "rules_url": "https://www.reddit.com/r/oMLX/about/rules"
       }
+    },
+    {
+      "slug": "omr-reviews",
+      "name": "OMR Reviews",
+      "type": "directory",
+      "website_url": "https://omr.com/en/reviews",
+      "submission_url": "https://omr.com/en/reviews/b2b/list-software",
+      "logo_url": "https://www.google.com/s2/favicons?domain=omr.com&sz=64",
+      "description": "OMR Reviews groups business software by category and publishes customer reviews and product comparisons for German-speaking markets.",
+      "audience": "Software vendors reaching buyers in Germany, Austria and Switzerland.",
+      "eligibility": "Suggest a software product for review and category placement. If a profile already exists, a member of the vendor team can claim it instead.",
+      "pricing": "free",
+      "pricing_note": "A basic software profile is free. Paid packages add promotional placements, analytics and buyer insights.",
+      "link_type": "nofollow",
+      "domain_rating": 83,
+      "monthly_traffic": 82800,
+      "categories": [
+        "business",
+        "saas",
+        "software"
+      ]
     },
     {
       "slug": "one-page-love",
@@ -59644,7 +60727,7 @@
       "eligibility": "Eligible launches are technology products, apps, tools, and startups from indie makers and creators, from MVPs to established products.",
       "pricing": "free",
       "pricing_note": "Free Launch costs US$0 with limited weekly slots and a long queue; Premium Launch starts at about US$9.90, with higher highlight options available.",
-      "link_type": "dofollow",
+      "link_type": "nofollow",
       "domain_rating": 70,
       "monthly_traffic": 4900,
       "categories": [
@@ -60019,6 +61102,29 @@
       }
     },
     {
+      "slug": "orynth",
+      "name": "Orynth",
+      "type": "product-launch-site",
+      "website_url": "https://www.orynth.dev/",
+      "submission_url": "https://www.orynth.dev/projects/submit",
+      "logo_url": "https://www.orynth.dev/logo.png",
+      "description": "A product discovery board where makers can publish a project page, receive comments and share updates.",
+      "audience": "Founders with a live MVP, a tool or an application that people can already try.",
+      "eligibility": "Orynth accepts real online products in active development, including early MVPs. The team reviews submissions for quality and transparency.",
+      "pricing": "free",
+      "pricing_note": "Product listing and manual review are free. Token creation is an optional, separate step after approval.",
+      "link_type": "dofollow",
+      "domain_rating": 73,
+      "monthly_traffic": 2200,
+      "categories": [
+        "ai",
+        "indie",
+        "saas",
+        "software",
+        "startup"
+      ]
+    },
+    {
       "slug": "osinttools",
       "name": "r/osinttools",
       "type": "subreddit",
@@ -60317,6 +61423,26 @@
         "promotion_mode": "restricted",
         "rules_url": "https://www.reddit.com/r/PauseAI/about/rules"
       }
+    },
+    {
+      "slug": "payonceapps",
+      "name": "PayOnceApps",
+      "type": "directory",
+      "website_url": "https://payonceapps.com/",
+      "submission_url": "https://payonceapps.com/submit",
+      "logo_url": "https://payonceapps.com/apple-touch-icon.png",
+      "description": "A curated directory of applications sold for a one-time price, with categories, tags and collections.",
+      "audience": "Developers reaching people looking for software they can purchase once.",
+      "eligibility": "Submit an app available for a one-time purchase. Check that the product page clearly identifies the purchase option.",
+      "pricing": "unknown",
+      "pricing_note": "The public dashboard sign-in does not show a listing fee. The one-time price requirement applies to the submitted app.",
+      "link_type": "unknown",
+      "domain_rating": 21,
+      "monthly_traffic": 968,
+      "categories": [
+        "indie",
+        "software"
+      ]
     },
     {
       "slug": "pc98",
@@ -61113,7 +62239,7 @@
       "eligibility": "Products need a clear landing page, clean UI and concise messaging, and pass manual review for legitimacy, activity, and relevance; agencies and non-product listings are excluded.",
       "pricing": "free",
       "pricing_note": "Free Launch has a wait of 30 days or more; Pro Launch costs US$49 and Premium Launch costs US$99 for faster or featured placement.",
-      "link_type": "dofollow",
+      "link_type": "nofollow",
       "domain_rating": 68,
       "monthly_traffic": 158080,
       "categories": [
@@ -61749,7 +62875,7 @@
       "eligibility": "Listings must be live, high-quality, unique AI productivity tools with a direct HTTPS URL; closed betas, waitlists, redirects, affiliate links, repetitive or poorly built tools, and explicit pornography are excluded.",
       "pricing": "paid",
       "pricing_note": "A permanent done-for-you listing costs $69 one-time through PayPal and includes a backlink, a 48-hour turnaround, and one revision.",
-      "link_type": "dofollow",
+      "link_type": "nofollow",
       "domain_rating": 33,
       "monthly_traffic": 2300,
       "categories": [
@@ -62117,6 +63243,27 @@
       "monthly_traffic": 55400,
       "categories": [
         "community"
+      ]
+    },
+    {
+      "slug": "product-watch",
+      "name": "Product Watch",
+      "type": "product-launch-site",
+      "website_url": "https://productwatch.io/",
+      "submission_url": "https://productwatch.io/product/submit",
+      "logo_url": "https://productwatch.io/apple-icon.png",
+      "description": "A daily product launch board with maker profiles, product updates, comments and community voting.",
+      "audience": "Software and mobile app makers looking for feedback from early adopters.",
+      "eligibility": "Start with a product website, App Store link or Play Store link. Use the existing product when announcing a new feature.",
+      "pricing": "free",
+      "pricing_note": "The free route uses a 60-day queue and the next available slot. Embedding the badge can skip the wait. An optional one-time Priority Pass allows immediate launch.",
+      "link_type": "dofollow",
+      "domain_rating": 66,
+      "monthly_traffic": 7600,
+      "categories": [
+        "indie",
+        "software",
+        "startup"
       ]
     },
     {
@@ -62893,6 +64040,50 @@
       ]
     },
     {
+      "slug": "publish-your-saas",
+      "name": "PublishYourSaaS",
+      "type": "product-launch-site",
+      "website_url": "https://publishyoursaas.com/",
+      "submission_url": "https://publishyoursaas.com/dashboard/listings/new",
+      "logo_url": "https://publishyoursaas.com/icon.svg",
+      "description": "A SaaS launch board and product directory with persistent listing pages and a separate option to claim an existing listing.",
+      "audience": "Software founders reaching makers and teams looking for SaaS products.",
+      "eligibility": "Submit a SaaS product. Free review is limited to one launch per product and requires verification of the PublishYourSaaS badge.",
+      "pricing": "free",
+      "pricing_note": "One free launch per product requires a verified badge and a continuing backlink. The site checks daily. The paid Starter plan removes the backlink requirement and queue.",
+      "link_type": "dofollow",
+      "domain_rating": 64,
+      "monthly_traffic": 541,
+      "categories": [
+        "saas",
+        "software",
+        "startup"
+      ]
+    },
+    {
+      "slug": "purshology",
+      "name": "purshoLOGY",
+      "type": "directory",
+      "website_url": "https://www.purshology.com/",
+      "submission_url": "https://www.purshology.com/submit-your-tool/",
+      "logo_url": "https://www.purshology.com/wp-content/uploads/2023/11/fan.ico",
+      "description": "Business software directory with product profiles, pricing, screenshots and a weekly newsletter for new listings.",
+      "audience": "Software teams reaching founders, marketers and small businesses comparing tools.",
+      "eligibility": "Choose the AI Tools & Software listing type for a real product on its official website. Editors check the listing for relevance, accuracy and safety.",
+      "pricing": "free",
+      "pricing_note": "Lister Free provides a lifetime listing. Lister Pro and Lister Trusted add visibility and access to more enquiries.",
+      "link_type": "nofollow",
+      "domain_rating": 46,
+      "monthly_traffic": 2100,
+      "categories": [
+        "ai",
+        "business",
+        "marketing",
+        "saas",
+        "software"
+      ]
+    },
+    {
       "slug": "pwnagotchi",
       "name": "r/pwnagotchi",
       "type": "subreddit",
@@ -63369,6 +64560,27 @@
       "monthly_traffic": 8800,
       "categories": [
         "community",
+        "productivity"
+      ]
+    },
+    {
+      "slug": "rakazo-integrations",
+      "name": "Rakazo Integrations",
+      "type": "directory",
+      "website_url": "https://rakazo.com/integrations/",
+      "submission_url": "https://rakazo.com/plugins/submit/",
+      "logo_url": "https://rakazo.com/apple-touch-icon.png",
+      "description": "A directory of plugins and Model Context Protocol servers that connect Rakazo agents to external tools and services.",
+      "audience": "Developers publishing an integration that people can connect to their AI agents.",
+      "eligibility": "Submit a public GitHub plugin repository or a hosted MCP server. To claim an existing integration page, use an email at the official website domain.",
+      "pricing": "unknown",
+      "pricing_note": "The submission form gives no listing price. Rakazo hosting plans are separate.",
+      "link_type": "unknown",
+      "domain_rating": 61,
+      "monthly_traffic": 66100,
+      "categories": [
+        "ai",
+        "developer-tools",
         "productivity"
       ]
     },
@@ -64625,7 +65837,7 @@
       "eligibility": "Submissions must be AI or SaaS tools; affiliate links, newsletters, directories, automated submissions, and spam are not accepted, and staff review is required.",
       "pricing": "free",
       "pricing_note": "Free submissions use a review queue; an optional featured or fast-track option costs about $67 for priority.",
-      "link_type": "dofollow",
+      "link_type": "nofollow",
       "domain_rating": 53,
       "monthly_traffic": 3500,
       "categories": [
@@ -66386,6 +67598,30 @@
       }
     },
     {
+      "slug": "siteefy",
+      "name": "Siteefy",
+      "type": "directory",
+      "website_url": "https://siteefy.com/",
+      "submission_url": "https://siteefy.com/submit-tool",
+      "logo_url": "https://siteefy.com/apple-icon.png",
+      "description": "Siteefy creates business and tool profiles from official websites and groups them by category and by the tasks they help users complete.",
+      "audience": "Owners of SaaS products, AI tools, apps, shops, local businesses, service companies and blogs.",
+      "eligibility": "Use a working website with its own name. Redirects, parked sites, impersonation, link farms, gambling, adult content, cannabis and illegal services are excluded.",
+      "pricing": "free",
+      "pricing_note": "Free publication requires a signed-in account and 300 points earned through participation. Instant Publish costs $39 once. Both options include a site check.",
+      "link_type": "nofollow",
+      "domain_rating": 76,
+      "monthly_traffic": 8900,
+      "categories": [
+        "ai",
+        "business",
+        "ecommerce",
+        "saas",
+        "software",
+        "startup"
+      ]
+    },
+    {
       "slug": "siteinspire",
       "name": "SiteInspire",
       "type": "citation",
@@ -66436,7 +67672,7 @@
       "eligibility": "Eligible submissions are websites suitable for kids; adult, gambling, phishing, casino, and similar content is blocked, and suggestions must be clearly related to an existing similar-site list.",
       "pricing": "free",
       "pricing_note": "Adding or updating a site is free.",
-      "link_type": "dofollow",
+      "link_type": "nofollow",
       "domain_rating": 66,
       "monthly_traffic": 8800,
       "categories": [
@@ -67650,7 +68886,7 @@
       "eligibility": "Open-source projects that can be hosted and distributed through SourceForge; this is not a general external-link SaaS directory.",
       "pricing": "free",
       "pricing_note": "SourceForge's create page describes free hosting, downloads, statistics, and global mirrors for open-source projects.",
-      "link_type": "dofollow",
+      "link_type": "nofollow",
       "domain_rating": 92,
       "monthly_traffic": 24480000,
       "categories": [
@@ -67784,7 +69020,7 @@
       "eligibility": "Eligible listings are active, maintained commercial B2B products that are available for purchase or trial, have a verified company and website, serve a genuine B2B use case, contain accurate complete information, and fit a defined software category.",
       "pricing": "free",
       "pricing_note": "Basic product listing is free with no credit card; paid Growth and Strategic plans add visibility, multi-category placement, demos, and lead tools at custom pricing.",
-      "link_type": "dofollow",
+      "link_type": "nofollow",
       "domain_rating": 67,
       "monthly_traffic": 25300,
       "categories": [
@@ -68734,6 +69970,26 @@
       ]
     },
     {
+      "slug": "supertools",
+      "name": "Supertools by The Rundown",
+      "type": "directory",
+      "website_url": "https://www.therundown.ai/tools",
+      "submission_url": "https://www.therundown.ai/submit",
+      "logo_url": "https://www.therundown.ai/favicon.ico",
+      "description": "An editorial collection of AI tools organized by category and use case, published by The Rundown AI.",
+      "audience": "AI tool makers reaching readers looking for tools to use in their work.",
+      "eligibility": "Recommend an AI tool for editorial review. Inclusion in the collection is at the discretion of The Rundown team.",
+      "pricing": "unknown",
+      "pricing_note": "The recommendation route lists no fee. A newsletter feature is a separate advertising option.",
+      "link_type": "dofollow",
+      "domain_rating": 72,
+      "monthly_traffic": 118000,
+      "categories": [
+        "ai",
+        "software"
+      ]
+    },
+    {
       "slug": "surface",
       "name": "r/Surface",
       "type": "subreddit",
@@ -69609,7 +70865,7 @@
       "eligibility": "Software listings require complete product details including name, concise description, best-for or USP information, company-size recommendations, FAQs, pricing, features, integrations, and contact details; existing listings can be claimed after account verification.",
       "pricing": "paid",
       "pricing_note": "A fully optimized product profile costs a one-time US$249 fee.",
-      "link_type": "dofollow",
+      "link_type": "nofollow",
       "domain_rating": 72,
       "monthly_traffic": 2900,
       "categories": [
@@ -69845,6 +71101,27 @@
       ]
     },
     {
+      "slug": "the-ai-library",
+      "name": "The AI Library",
+      "type": "product-launch-site",
+      "website_url": "https://www.theailibrary.co/",
+      "submission_url": "https://www.theailibrary.co/account/tools/new",
+      "logo_url": "https://www.theailibrary.co/favicon.ico",
+      "description": "An AI tools directory and launch competition where users vote on products and browse entries by category.",
+      "audience": "Founders introducing AI tools to people who compare and vote on new software.",
+      "eligibility": "Submit an AI product for review before it appears in the directory. Free entries wait in the submission queue.",
+      "pricing": "free",
+      "pricing_note": "Free submissions wait for a launch slot. Paid promotion is optional. The homepage also advertises a £49 launch offer.",
+      "link_type": "dofollow",
+      "domain_rating": 30,
+      "monthly_traffic": 4000,
+      "categories": [
+        "ai",
+        "saas",
+        "startup"
+      ]
+    },
+    {
       "slug": "the-ai-navigator",
       "name": "The AI Navigator",
       "type": "directory",
@@ -69863,6 +71140,26 @@
         "ai",
         "productivity",
         "startup"
+      ]
+    },
+    {
+      "slug": "the-ai-surf",
+      "name": "The AI Surf",
+      "type": "directory",
+      "website_url": "https://theaisurf.com/",
+      "submission_url": "https://theaisurf.com/pricing-plan/",
+      "logo_url": "https://theaisurf.com/wp-content/uploads/2023/11/cropped-Icon-192x192.png",
+      "description": "An AI tools directory with categories, tool profiles, ratings and an option to claim an existing listing.",
+      "audience": "AI developers seeking a reviewed product page for people comparing AI applications.",
+      "eligibility": "New AI tools must pass editorial review. The site excludes adult content, violence and scams. Owners of existing entries should use Claim Listing instead.",
+      "pricing": "paid",
+      "pricing_note": "The current plan selector offers Basic for $49 or Premium for $99, both one-time. The site quotes four days for Basic and two days for Premium, subject to editorial approval.",
+      "link_type": "unknown",
+      "domain_rating": 32,
+      "monthly_traffic": 2300,
+      "categories": [
+        "ai",
+        "software"
       ]
     },
     {
@@ -69964,6 +71261,26 @@
       "monthly_traffic": 1000,
       "categories": [
         "business"
+      ]
+    },
+    {
+      "slug": "the-tools-verse",
+      "name": "TheToolsVerse",
+      "type": "directory",
+      "website_url": "https://thetoolsverse.com/",
+      "submission_url": "https://thetoolsverse.com/submit-tool",
+      "logo_url": "https://thetoolsverse.com/favicon.ico",
+      "description": "An AI tools directory with human-reviewed product pages, pricing details and comparisons.",
+      "audience": "AI product makers reaching people evaluating tools for a specific use case.",
+      "eligibility": "Submit an AI tool for a manual check. The free route requires a badge on your website and labels the entry as founder-submitted.",
+      "pricing": "free",
+      "pricing_note": "Free listings require a badge checked monthly and take about 30 days. Fast-track costs $29 once and offers an editor-written page in 48 hours without a badge.",
+      "link_type": "unknown",
+      "domain_rating": 43,
+      "monthly_traffic": 1400,
+      "categories": [
+        "ai",
+        "software"
       ]
     },
     {
@@ -70270,7 +71587,7 @@
       "eligibility": "Submitters may launch only products they own, must not use trash-mail accounts or manipulate votes, and may relaunch the same product only after three months.",
       "pricing": "free",
       "pricing_note": "A free standard launch is available; Premium Launch costs US$39 and featured placements or a directory-submission service are paid options.",
-      "link_type": "dofollow",
+      "link_type": "nofollow",
       "domain_rating": 73,
       "monthly_traffic": 1900,
       "categories": [
@@ -70412,6 +71729,49 @@
       ]
     },
     {
+      "slug": "toolai-io",
+      "name": "ToolAI.io",
+      "type": "directory",
+      "website_url": "https://www.toolai.io/",
+      "submission_url": "https://www.toolai.io/submit/tool",
+      "logo_url": "https://www.toolai.io/image/apple-touch-icon.png",
+      "description": "A multilingual AI tools directory with product pages, release listings and a separate channel for publishing articles.",
+      "audience": "AI software teams looking for localized product pages and tool discovery.",
+      "eligibility": "Submit an AI tool through the tool form. The site requests an account to submit and track a review.",
+      "pricing": "paid",
+      "pricing_note": "The Standard listing has a one-time $49 fee and quotes a 48-hour review. The $99 Spotlight plan adds seven days of featured placement.",
+      "link_type": "unknown",
+      "domain_rating": 30,
+      "monthly_traffic": 51200,
+      "categories": [
+        "ai",
+        "software"
+      ]
+    },
+    {
+      "slug": "toolfolio",
+      "name": "Toolfolio",
+      "type": "directory",
+      "website_url": "https://toolfolio.com/",
+      "submission_url": "https://toolfolio.com/boosted-listing#listing-top",
+      "logo_url": "https://toolfolio.com/apple-icon.png",
+      "description": "Toolfolio organizes design, AI, coding and productivity tools alongside curated resources for creators and developers.",
+      "audience": "Makers of tools used by designers, software developers, creators and founders.",
+      "eligibility": "Tools must be functional, actively maintained and clearly useful. Toolfolio excludes competing directories, placeholders, misleading claims and products that only collect user data or show ads.",
+      "pricing": "paid",
+      "pricing_note": "Skip the Line costs $49 once for priority review and a standard listing. Startup is $99 once. Claiming an existing entry is free. The $400 featured option promotes an existing listing for 31 days.",
+      "link_type": "unknown",
+      "domain_rating": 41,
+      "monthly_traffic": 67900,
+      "categories": [
+        "ai",
+        "design",
+        "developer-tools",
+        "marketing",
+        "productivity"
+      ]
+    },
+    {
       "slug": "toolify-ai",
       "name": "Toolify.ai",
       "type": "directory",
@@ -70450,22 +71810,24 @@
       ]
     },
     {
-      "slug": "toolspedia",
-      "name": "ToolsPedia",
+      "slug": "tools-ai-online",
+      "name": "Tools AI Online",
       "type": "directory",
-      "website_url": "https://toolspedia.io/",
-      "submission_url": "https://toolspedia.io/submit-tool/",
-      "logo_url": "https://toolspedia.io/wp-content/uploads/2023/01/ToolsPedia-AI-Fevion-image-300x300.png",
-      "description": "AI tools directory with thousands of categorized product pages, discovery collections, browser-extension listings, and featured placements.",
-      "audience": "AI product makers seeking a permanent directory profile and discovery among users researching named AI applications and alternatives.",
-      "eligibility": "Submitted products must be AI tools. Every paid submission is reviewed by the editorial team; rejected submissions are refunded except for payment-processing fees, and prohibited violent or sexually explicit content is not published.",
-      "pricing": "paid",
-      "pricing_note": "One-time lifetime listing: Basic $49, Pro $79, or Elite $149. There are no recurring listing fees; editorial approval is still required.",
-      "link_type": "dofollow",
-      "domain_rating": 13,
-      "monthly_traffic": 1400,
+      "website_url": "https://www.tools-ai.online/",
+      "submission_url": "https://www.tools-ai.online/submit-tool",
+      "logo_url": "https://www.tools-ai.online/images/favicon.ico",
+      "description": "A browsable AI software directory with product categories, tags and pricing filters.",
+      "audience": "AI software developers reaching users who compare tools for work and creative tasks.",
+      "eligibility": "Submit an AI tool for team review with a public website, pricing information and a representative screenshot.",
+      "pricing": "free",
+      "pricing_note": "Submission and review are free. The site offers a free account for later edits.",
+      "link_type": "nofollow",
+      "domain_rating": 25,
+      "monthly_traffic": 1500,
       "categories": [
-        "ai"
+        "ai",
+        "productivity",
+        "software"
       ]
     },
     {
@@ -70504,6 +71866,26 @@
       "monthly_traffic": 25200,
       "categories": [
         "ai"
+      ]
+    },
+    {
+      "slug": "topaitools-com",
+      "name": "Top AI Tools (topaitools.com)",
+      "type": "directory",
+      "website_url": "https://topaitools.com/",
+      "submission_url": "https://topaitools.com/submit",
+      "logo_url": "https://topaitools.com/favicon.ico",
+      "description": "An AI tools directory with product reviews, prompts and practical guides organized by task.",
+      "audience": "AI tool owners reaching people who compare products and look for ways to use them.",
+      "eligibility": "Submit a tool you own. The team checks your email domain against the product website and follows up if it needs another way to confirm ownership.",
+      "pricing": "paid",
+      "pricing_note": "Basic costs $99. The Premium offer showed $149 when checked and adds placement, rich media and detailed pricing. Both plans include editorial review.",
+      "link_type": "unknown",
+      "domain_rating": 24,
+      "monthly_traffic": 1900,
+      "categories": [
+        "ai",
+        "software"
       ]
     },
     {
@@ -70872,7 +72254,7 @@
       "eligibility": "A listing requires a supported payment provider connected with a read-only or scoped API key for revenue verification; no other verification method is available.",
       "pricing": "free",
       "pricing_note": "The base verified-revenue listing is free; paid add-ons include dofollow and visibility upgrades, while marketplace sale plans start at US$29.",
-      "link_type": "dofollow",
+      "link_type": "nofollow",
       "domain_rating": 71,
       "monthly_traffic": 11300,
       "categories": [
@@ -72194,6 +73576,28 @@
       }
     },
     {
+      "slug": "vibecodinglist",
+      "name": "VibeCodingList",
+      "type": "directory",
+      "website_url": "https://vibecodinglist.com/",
+      "submission_url": "https://vibecodinglist.com/submit",
+      "logo_url": "https://vibecodinglist.com/assets/icons/icon-192x192.png",
+      "description": "A directory of apps built with AI coding tools. Project pages show what the maker built and invite feedback on specific parts of the product.",
+      "audience": "Makers of AI-assisted apps who want other builders to try their work and provide feedback.",
+      "eligibility": "Provide a live HTTPS link to an AI-built app. Repository links and temporary previews cannot be approved.",
+      "pricing": "free",
+      "pricing_note": "Approved listings are free. The Launch Pack, website audits and paid feedback are optional.",
+      "link_type": "unknown",
+      "domain_rating": 60,
+      "monthly_traffic": 3300,
+      "categories": [
+        "ai",
+        "developer-tools",
+        "indie",
+        "software"
+      ]
+    },
+    {
       "slug": "vibeprinting",
       "name": "r/vibeprinting",
       "type": "subreddit",
@@ -73214,6 +74618,27 @@
       }
     },
     {
+      "slug": "webcatalog",
+      "name": "WebCatalog",
+      "type": "directory",
+      "website_url": "https://webcatalog.io/en/apps",
+      "submission_url": "https://webcatalog.io/en/developers/app-listing",
+      "logo_url": "https://webcatalog.io/images/favicons/android-chrome-192x192.png",
+      "description": "A catalog where people can discover web applications and install them as desktop apps on Mac, Windows and Linux.",
+      "audience": "Web app developers who want people to find and install their software through a desktop catalog.",
+      "eligibility": "The app must offer useful functionality in the browser. Native-only apps, extensions without a web app, single-app download pages and simple landing pages do not qualify.",
+      "pricing": "free",
+      "pricing_note": "Submitting a web app is free. WebCatalog does not require a paid plan to list it.",
+      "link_type": "nofollow",
+      "domain_rating": 60,
+      "monthly_traffic": 1000000,
+      "categories": [
+        "productivity",
+        "saas",
+        "software"
+      ]
+    },
+    {
       "slug": "webdev",
       "name": "r/webdev",
       "type": "subreddit",
@@ -73393,6 +74818,26 @@
       }
     },
     {
+      "slug": "websurl",
+      "name": "WebsURL",
+      "type": "directory",
+      "website_url": "https://www.websurl.com/",
+      "submission_url": "https://www.websurl.com/submit-site",
+      "logo_url": "https://www.websurl.com/public/images/fav.png",
+      "description": "A website design gallery organized by category, dominant color, tags and design techniques.",
+      "audience": "Web designers, developers and studios showcasing the design of a published site.",
+      "eligibility": "Submit a website for the design gallery and credit the developer. Check the submission page for changes to free queue availability.",
+      "pricing": "paid",
+      "pricing_note": "The $10 Premium listing quotes placement within 24 hours. Free submissions were paused when checked. The $99 multi-gallery service is separate.",
+      "link_type": "dofollow",
+      "domain_rating": 36,
+      "monthly_traffic": 772,
+      "categories": [
+        "design",
+        "developer-tools"
+      ]
+    },
+    {
       "slug": "wechat",
       "name": "r/Wechat",
       "type": "subreddit",
@@ -73506,6 +74951,27 @@
       }
     },
     {
+      "slug": "what-launched-today",
+      "name": "What Launched Today",
+      "type": "product-launch-site",
+      "website_url": "https://whatlaunched.today/",
+      "submission_url": "https://whatlaunched.today/submit",
+      "logo_url": "https://whatlaunched.today/apple-touch-icon.png",
+      "description": "A daily startup launch board where founders share new products and gather early user feedback.",
+      "audience": "Startup and SaaS founders looking for early adopters.",
+      "eligibility": "Submit a startup through the launch dashboard. Standard entries wait in the regular launch queue.",
+      "pricing": "free",
+      "pricing_note": "Standard Launch uses the free queue. Quick Launch costs $19 for a slot in about 12 days. Premium Launch costs $29 for immediate placement.",
+      "link_type": "dofollow",
+      "domain_rating": 67,
+      "monthly_traffic": 2300,
+      "categories": [
+        "indie",
+        "saas",
+        "startup"
+      ]
+    },
+    {
       "slug": "whatismycqs",
       "name": "r/WhatIsMyCQS",
       "type": "subreddit",
@@ -73605,7 +75071,7 @@
       "eligibility": "Submitters must sign in and provide the tool name, descriptions, website, submitter identity, a suitable logo, at least one category and feature, supported platforms, pricing information, and association disclosure.",
       "pricing": "free",
       "pricing_note": "A regular listing is free and enters the standard review queue. Optional paid upgrades include a $49 one-time fast-track listing and additional promotional offers.",
-      "link_type": "dofollow",
+      "link_type": "nofollow",
       "domain_rating": 34,
       "monthly_traffic": 22400,
       "categories": [
@@ -74618,6 +76084,26 @@
       "categories": [
         "productivity",
         "saas"
+      ]
+    },
+    {
+      "slug": "zearches",
+      "name": "Zearches",
+      "type": "directory",
+      "website_url": "https://zearches.com/",
+      "submission_url": "https://zearches.com/submit-website-free.php",
+      "logo_url": "https://zearches.com/assets/favicon-header-72.png",
+      "description": "A categorized website directory covering software, businesses, independent websites and local services.",
+      "audience": "Site owners who can explain the specific task their website helps visitors complete.",
+      "eligibility": "Submit a direct public website URL once. Affiliate, tracking and checkout links are excluded. Sites must pass duplicate and spam checks.",
+      "pricing": "free",
+      "pricing_note": "Website submission is free. No account, payment or backlink is required. Free publication slots are limited per day.",
+      "link_type": "nofollow",
+      "domain_rating": 30,
+      "monthly_traffic": 1200,
+      "categories": [
+        "business",
+        "software"
       ]
     },
     {

@@ -4,12 +4,12 @@
 
 <h1 align="center">awesome-submitlist</h1>
 
-<p align="center"><b>3552 places to submit your startup.</b><br>Directories, launch sites, newsletters, communities, subreddits, marketplaces, and the press pages that mention products. With the numbers attached.</p>
+<p align="center"><b>3623 places to submit your startup.</b><br>Directories, launch sites, newsletters, communities, subreddits, marketplaces, and the press pages that mention products. With the numbers attached.</p>
 
 <p align="center">
   <a href="https://awesome.re"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome"></a>
-  <a href="https://submitlist.io/catalog"><img src="https://img.shields.io/badge/destinations-3552-6864e5?style=flat-square" alt="3552 destinations"></a>
-  <a href="#how-this-list-is-built"><img src="https://img.shields.io/badge/synced-2026--12--24-6864e5?style=flat-square" alt="synced 2026-12-24"></a>
+  <a href="https://submitlist.io/catalog"><img src="https://img.shields.io/badge/destinations-3623-6864e5?style=flat-square" alt="3623 destinations"></a>
+  <a href="#how-this-list-is-built"><img src="https://img.shields.io/badge/synced-2026--12--28-6864e5?style=flat-square" alt="synced 2026-12-28"></a>
   <a href="#contributing"><img src="https://img.shields.io/badge/PRs-welcome-1f8a4c?style=flat-square" alt="PRs welcome"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC0%201.0-8b8b8b?style=flat-square" alt="CC0 1.0 license"></a>
 </p>
@@ -20,7 +20,7 @@
 
 You built the thing. Now where do you post it? Every list that answers this question is either five years stale, padded with dead domains, or a lead magnet for an agency. This one is none of those. It is generated from the live [Submitlist catalog](https://submitlist.io/catalog), where each site was opened by a person, checked for whether it still takes submissions, and tagged with the four numbers that decide if it is worth your afternoon: Ahrefs Domain Rating, monthly organic traffic, what it costs, and whether the backlink is dofollow.
 
-Dead sites get archived and vanish from here on the next weekly sync. Right now 141 of the 3552 destinations have a Domain Rating of 80 or higher, 241 are free, and 203 give you a dofollow link. The pigeon keeps count.
+Dead sites get archived and vanish from here on the next weekly sync. Right now 144 of the 3623 destinations have a Domain Rating of 80 or higher, 286 are free, and 204 give you a dofollow link. The pigeon keeps count.
 
 > **Built an open-source alternative to paid software?**
 >
@@ -38,13 +38,13 @@ Dead sites get archived and vanish from here on the next weekly sync. Right now 
 
 <img src="assets/pigeon-wave.svg" alt="" width="170" align="right">
 
-- [Directories](#directories) <sub>127</sub>
-- [Product launch sites](#product-launch-sites) <sub>13</sub>
+- [Directories](#directories) <sub>177</sub>
+- [Product launch sites](#product-launch-sites) <sub>27</sub>
 - [Newsletters](#newsletters) <sub>37</sub>
 - [Communities](#communities) <sub>25</sub>
 - [Subreddits](#subreddits) <sub>1605</sub>
-- [Marketplaces](#marketplaces) <sub>70</sub>
-- [Citations](#citations) <sub>76</sub>
+- [Marketplaces](#marketplaces) <sub>71</sub>
+- [Citations](#citations) <sub>77</sub>
 
 - [How to read an entry](#how-to-read-an-entry)
 - [How this list is built](#how-this-list-is-built)
@@ -64,7 +64,7 @@ Sections are sorted by DR, subreddits by members, newsletters by readers. A miss
 
 ## <a name="directories"></a><a href="https://submitlist.io/catalog?type=directory"><img src="assets/type-directory.svg" width="30" alt=""></a> Directories
 
-<sub>127 entries · [filter and sort these on submitlist.io](https://submitlist.io/catalog?type=directory)</sub>
+<sub>177 entries · [filter and sort these on submitlist.io](https://submitlist.io/catalog?type=directory)</sub>
 
 The classic move. Fill a form, wait for an editor, get a listing and usually a link. The top of this list is Trustpilot and the BBB territory, where a listing is a trust signal more than a traffic source. Further down are the maker directories that still send real visitors.
 
@@ -112,10 +112,14 @@ The classic move. Fill a form, wait for an editor, get a listing and usually a l
   GetApp is a business software discovery platform with product profiles, reviews, and comparisons across software categories.
 - <a href="https://hginsights.com/solutions-use-case/voice-of-the-customer-generation-and-activation/"><img src="https://www.google.com/s2/favicons?domain=trustradius.com&sz=64" width="16" height="16" alt=""></a> **[TrustRadius](https://hginsights.com/solutions-use-case/voice-of-the-customer-generation-and-activation/)** `DR 84` `60K visits/mo` `Free` `Dofollow`<br>
   B2B technology review and buyer-intelligence platform where software vendors build product presence and customer-review programs.
-- <a href="https://www.f6s.com/"><img src="https://www.google.com/s2/favicons?domain=f6s.com&sz=64" width="16" height="16" alt=""></a> **[F6S](https://www.f6s.com/)** `DR 83` `1.1M visits/mo` `Free` `Dofollow`<br>
+- <a href="https://www.f6s.com/"><img src="https://www.google.com/s2/favicons?domain=f6s.com&sz=64" width="16" height="16" alt=""></a> **[F6S](https://www.f6s.com/)** `DR 83` `1.1M visits/mo` `Free` `Nofollow`<br>
   F6S is a global startup platform where founders create company profiles and access funding programs, accelerators, software perks, and jobs.
+- <a href="https://omr.com/en/reviews/b2b/list-software"><img src="https://www.google.com/s2/favicons?domain=omr.com&sz=64" width="16" height="16" alt=""></a> **[OMR Reviews](https://omr.com/en/reviews/b2b/list-software)** `DR 83` `83K visits/mo` `Free` `Nofollow`<br>
+  OMR Reviews groups business software by category and publishes customer reviews and product comparisons for German-speaking markets.
 - <a href="https://dang.ai/submit"><img src="https://www.google.com/s2/favicons?domain=dang.ai&sz=64" width="16" height="16" alt=""></a> **[Dang.ai](https://dang.ai/submit)** `DR 82` `34K visits/mo` `Paid` `Dofollow`<br>
   Dang.ai is a manually reviewed directory of AI tools and services.
+- <a href="https://glama.ai/mcp/connectors"><img src="https://glama.ai/apple-touch-icon.png" width="16" height="16" alt=""></a> **[Glama MCP Connectors](https://glama.ai/mcp/connectors)** `DR 81` `120K visits/mo` `Free`<br>
+  Glama indexes hosted MCP servers and reports their availability, authentication methods and tools so developers can compare connectors.
 - <a href="https://www.smartcustomer.com/business"><img src="https://www.google.com/s2/favicons?domain=sitejabber.com&sz=64" width="16" height="16" alt=""></a> **[Sitejabber](https://www.smartcustomer.com/business)** `DR 81` `9K visits/mo` `Free` `Nofollow`<br>
   Sitejabber is an online review platform where consumers rate businesses and companies manage public profiles and feedback.
 - <a href="https://alternativeto.net/manage-item/"><img src="https://alternativeto.net/static/icons/a2/apple-touch-icon.png" width="16" height="16" alt=""></a> **[AlternativeTo](https://alternativeto.net/manage-item/)** `DR 80` `2.6M visits/mo` `Free` `Nofollow`<br>
@@ -126,9 +130,11 @@ The classic move. Fill a form, wait for an editor, get a listing and usually a l
   Independent software marketplace for finding the best software and alternatives, helping software professionals since 2014.
 - <a href="https://www.brownbook.net/register/"><img src="https://www.google.com/s2/favicons?domain=brownbook.net&sz=64" width="16" height="16" alt=""></a> **[Brownbook](https://www.brownbook.net/register/)** `DR 79` `3.5K visits/mo` `Free` `Dofollow`<br>
   Brownbook is a free, editable global business listing database used for business discovery and local-search citations.
-- <a href="https://www.comparably.com/company-tools"><img src="https://www.google.com/s2/favicons?domain=comparably.com&sz=64" width="16" height="16" alt=""></a> **[Comparably](https://www.comparably.com/company-tools)** `DR 79` `149K visits/mo` `Free`<br>
+- <a href="https://www.comparably.com/employers"><img src="https://www.google.com/s2/favicons?domain=comparably.com&sz=64" width="16" height="16" alt=""></a> **[Comparably](https://www.comparably.com/employers)** `DR 79` `149K visits/mo` `Free`<br>
   Employer and company-profile platform combining verified employee reviews, workplace-culture ratings, salary data, company Q&A, employer-brand tools, recruiting content, and awards.
-- <a href="https://index.dodopayments.com/submit"><img src="https://www.google.com/s2/favicons?domain=index.dodopayments.com&sz=64" width="16" height="16" alt=""></a> **[Index by Dodo Payments](https://index.dodopayments.com/submit)** `DR 79` `3.6K visits/mo` `Free` `Dofollow`<br>
+- <a href="https://dessign.net/submit-tool/"><img src="https://www.google.com/s2/favicons?domain=dessign.net&sz=64" width="16" height="16" alt=""></a> **[DESSIGN](https://dessign.net/submit-tool/)** `DR 79` `11K visits/mo` `Paid` `Dofollow`<br>
+  A curated directory of AI and creative tools with category listings and optional editorial coverage.
+- <a href="https://index.dodopayments.com/submit"><img src="https://www.google.com/s2/favicons?domain=index.dodopayments.com&sz=64" width="16" height="16" alt=""></a> **[Index by Dodo Payments](https://index.dodopayments.com/submit)** `DR 79` `3.6K visits/mo` `Free` `Nofollow`<br>
   Index by Dodo Payments is a directory of startups, indie-hacker projects, and SaaS tools for discovery, comparison, and visibility.
 - <a href="https://stackshare.io"><img src="https://stackshare.io/favicon.ico" width="16" height="16" alt=""></a> **[StackShare](https://stackshare.io)** `DR 79` `8.6K visits/mo` `Free` `Dofollow`<br>
   Directory for discovering and comparing technology stacks, developer tools, and AI tools used by product teams.
@@ -148,7 +154,9 @@ The classic move. Fill a form, wait for an editor, get a listing and usually a l
   Context7 indexes technical documentation so AI coding agents can retrieve current library and API references.
 - <a href="https://e27.co/startup/create/profile/"><img src="https://www.google.com/s2/favicons?domain=e27.co&sz=64" width="16" height="16" alt=""></a> **[e27](https://e27.co/startup/create/profile/)** `DR 76` `22K visits/mo` `Free` `Dofollow`<br>
   e27 connects the Asian startup ecosystem through startup and investor profiles, news, events, contributor content, and networking tools.
-- <a href="https://alternative.me/how-to/submit-software/"><img src="https://www.google.com/s2/favicons?domain=alternative.me&sz=64" width="16" height="16" alt=""></a> **[Alternative.me](https://alternative.me/how-to/submit-software/)** `DR 75` `107K visits/mo` `Free` `Dofollow`<br>
+- <a href="https://siteefy.com/submit-tool"><img src="https://siteefy.com/apple-icon.png" width="16" height="16" alt=""></a> **[Siteefy](https://siteefy.com/submit-tool)** `DR 76` `8.9K visits/mo` `Free` `Nofollow`<br>
+  Siteefy creates business and tool profiles from official websites and groups them by category and by the tasks they help users complete.
+- <a href="https://alternative.me/how-to/submit-software/"><img src="https://www.google.com/s2/favicons?domain=alternative.me&sz=64" width="16" height="16" alt=""></a> **[Alternative.me](https://alternative.me/how-to/submit-software/)** `DR 75` `107K visits/mo` `Free` `Nofollow`<br>
   Alternative.me is a platform for discovering and comparing software, apps, products, and their alternatives.
 - <a href="https://support.cybo.com/hc/en-us/articles/8725672371469-How-do-I-Add-a-Business"><img src="https://www.google.com/s2/favicons?domain=cybo.com&sz=64" width="16" height="16" alt=""></a> **[Cybo](https://support.cybo.com/hc/en-us/articles/8725672371469-How-do-I-Add-a-Business)** `DR 75` `519K visits/mo` `Free` `Nofollow`<br>
   Cybo is a global business directory with listings across hundreds of countries and languages.
@@ -166,21 +174,27 @@ The classic move. Fill a form, wait for an editor, get a listing and usually a l
   SelectHub is a software selection and analyst research platform with product directories, comparisons, requirements tools, and vendor-buyer matching for business and enterprise software.
 - <a href="https://whatsthebigdata.com/submit-new-ai-tool/"><img src="https://www.google.com/s2/favicons?domain=whatsthebigdata.com&sz=64" width="16" height="16" alt=""></a> **[What's the Big Data](https://whatsthebigdata.com/submit-new-ai-tool/)** `DR 74` `95K visits/mo` `Free` `Nofollow`<br>
   What's the Big Data is an online destination for big-data, AI, and machine-learning news, guides, events, expert insights, and an AI-tools directory.
+- <a href="https://mcpservers.org/submit"><img src="https://mcpservers.org/icon.png" width="16" height="16" alt=""></a> **[Awesome MCP Servers](https://mcpservers.org/submit)** `DR 73` `358K visits/mo` `Free`<br>
+  A categorized directory of Model Context Protocol servers, with entries for local tools and remotely hosted services.
 - <a href="https://european-alternatives.eu/register"><img src="https://www.google.com/s2/favicons?domain=european-alternatives.eu&sz=64" width="16" height="16" alt=""></a> **[European Alternatives](https://european-alternatives.eu/register)** `DR 73` `44K visits/mo` `Dofollow`<br>
   European Alternatives is a directory of European digital services and products, including cloud services and SaaS products.
+- <a href="https://getlatka.com/add"><img src="https://www.google.com/s2/favicons?domain=getlatka.com&sz=64" width="16" height="16" alt=""></a> **[GetLatka](https://getlatka.com/add)** `DR 73` `52K visits/mo` `Free` `Nofollow`<br>
+  A database of software companies that compares revenue, team size, funding and growth. Companies can report their own figures or correct estimates.
 - <a href="https://land-book.com/submission-guidelines"><img src="https://www.google.com/s2/favicons?domain=land-book.com&sz=64" width="16" height="16" alt=""></a> **[Landbook](https://land-book.com/submission-guidelines)** `DR 73` `14K visits/mo` `Free` `Dofollow`<br>
   Landbook is a curated, daily updated gallery of hand-picked website designs for inspiration among creatives, designers, and marketers.
 - <a href="https://www.softwareworld.co/"><img src="https://www.google.com/s2/favicons?domain=softwareworld.co&sz=64" width="16" height="16" alt=""></a> **[SoftwareWorld](https://www.softwareworld.co/)** `DR 73` `15K visits/mo` `Free` `Dofollow`<br>
   SoftwareWorld is a review, ranking, and comparison platform that helps businesses discover and evaluate software products and service providers.
+- <a href="https://ai-bot.cn/about-us/"><img src="https://ai-bot.cn/wp-content/uploads/2023/03/ai-bot-square-logo.png" width="16" height="16" alt=""></a> **[AI工具集 (AI-Bot.cn)](https://ai-bot.cn/about-us/)** `DR 72` `237K visits/mo` `Paid` `Nofollow`<br>
+  A Chinese-language directory of AI tools for writing, image and video creation, programming, office work and research.
 - <a href="https://knowledgebase.builtin.com/s/article/How-do-I-claim-my-company-profile"><img src="https://www.google.com/s2/favicons?domain=builtinchicago.org&sz=64" width="16" height="16" alt=""></a> **[Built In Chicago](https://knowledgebase.builtin.com/s/article/How-do-I-claim-my-company-profile)** `DR 72` `80K visits/mo` `Free` `Nofollow`<br>
   Built In Chicago is Built In's Chicago tech and startup vertical, with company profiles, job listings, local tech news, and employer-branding resources.
 - <a href="https://featuredcustomers.com/vendor-solutions"><img src="https://www.google.com/s2/favicons?domain=featuredcustomers.com&sz=64" width="16" height="16" alt=""></a> **[FeaturedCustomers](https://featuredcustomers.com/vendor-solutions)** `DR 72` `15K visits/mo` `Free` `Nofollow`<br>
   FeaturedCustomers is a customer-reference platform for B2B software and services that aggregates authenticated testimonials, case studies, success stories, and videos for buyer research.
-- <a href="https://www.futurepedia.io/submit-tool"><img src="https://www.futurepedia.io/favicon.ico" width="16" height="16" alt=""></a> **[Futurepedia](https://www.futurepedia.io/submit-tool)** `DR 72` `66K visits/mo` `Paid` `Nofollow`<br>
-  One of the largest AI tool directories, showcasing the best AI tools, GPTs, and apps for professionals, updated daily.
 - <a href="https://www.startupblink.com/startups/add"><img src="https://www.google.com/s2/favicons?domain=startupblink.com&sz=64" width="16" height="16" alt=""></a> **[StartupBlink](https://www.startupblink.com/startups/add)** `DR 72` `184K visits/mo` `Free` `Nofollow`<br>
   StartupBlink is a global startup-ecosystem research platform and interactive map that lists and ranks startups, ecosystems, and related entities for discovery, benchmarking, and reports.
-- <a href="https://tekpon.com/get-listed/"><img src="https://www.google.com/s2/favicons?domain=tekpon.com&sz=64" width="16" height="16" alt=""></a> **[Tekpon](https://tekpon.com/get-listed/)** `DR 72` `2.9K visits/mo` `Paid` `Dofollow`<br>
+- <a href="https://www.therundown.ai/submit"><img src="https://www.therundown.ai/favicon.ico" width="16" height="16" alt=""></a> **[Supertools by The Rundown](https://www.therundown.ai/submit)** `DR 72` `118K visits/mo` `Dofollow`<br>
+  An editorial collection of AI tools organized by category and use case, published by The Rundown AI.
+- <a href="https://tekpon.com/get-listed/"><img src="https://www.google.com/s2/favicons?domain=tekpon.com&sz=64" width="16" height="16" alt=""></a> **[Tekpon](https://tekpon.com/get-listed/)** `DR 72` `2.9K visits/mo` `Paid` `Nofollow`<br>
   Tekpon is a SaaS procurement and software marketplace that lists tools with profiles, comparisons, reviews, pricing transparency, and buyer-side procurement services.
 - <a href="https://www.toolify.ai/submit"><img src="https://www.google.com/s2/favicons?domain=toolify.ai&sz=64" width="16" height="16" alt=""></a> **[Toolify.ai](https://www.toolify.ai/submit)** `DR 72` `54K visits/mo` `Paid` `Nofollow`<br>
   Toolify.ai is an AI-tools directory that lists and categorizes AI products for discovery and traffic.
@@ -190,16 +204,16 @@ The classic move. Fill a form, wait for an editor, get a listing and usually a l
   Ecomm Design is a curated gallery of ecommerce website designs organized by vertical, platform, UX practice, and technology stack.
 - <a href="https://www.linkcentre.com/addurl/"><img src="https://www.google.com/s2/favicons?domain=linkcentre.com&sz=64" width="16" height="16" alt=""></a> **[Link Centre](https://www.linkcentre.com/addurl/)** `DR 71` `22K visits/mo` `Free` `Dofollow`<br>
   Link Centre is a long-running general internet directory and search engine that lists websites and businesses across human-reviewed categories.
-- <a href="https://trustmrr.com/dashboard"><img src="https://www.google.com/s2/favicons?domain=trustmrr.com&sz=64" width="16" height="16" alt=""></a> **[TrustMRR](https://trustmrr.com/dashboard)** `DR 71` `11K visits/mo` `Free` `Dofollow`<br>
+- <a href="https://trustmrr.com/dashboard"><img src="https://www.google.com/s2/favicons?domain=trustmrr.com&sz=64" width="16" height="16" alt=""></a> **[TrustMRR](https://trustmrr.com/dashboard)** `DR 71` `11K visits/mo` `Free` `Nofollow`<br>
   TrustMRR is a verified startup-revenue database and acquisition marketplace for SaaS, apps, and digital businesses.
+- <a href="https://domainrank.app/submit"><img src="https://domainrank.app/imgs/brand/logo-64.webp" width="16" height="16" alt=""></a> **[DomainRank AI Directory](https://domainrank.app/submit)** `DR 70` `1.7K visits/mo` `Free` `Dofollow`<br>
+  An AI tool directory with category pages, product profiles and traffic and authority metrics alongside the listings.
 - <a href="https://futuretools.io/submit-a-tool"><img src="https://www.google.com/s2/favicons?domain=futuretools.io&sz=64" width="16" height="16" alt=""></a> **[Future Tools](https://futuretools.io/submit-a-tool)** `DR 69` `62K visits/mo` `Free` `Nofollow`<br>
   AI tool discovery directory and editorial site where users browse categorized tools, rankings, newly added products, and daily AI news.
 - <a href="https://opentools.ai/friends/launch-tool"><img src="https://www.google.com/s2/favicons?domain=opentools.ai&sz=64" width="16" height="16" alt=""></a> **[OpenTools](https://opentools.ai/friends/launch-tool)** `DR 69` `14K visits/mo` `Paid` `Dofollow`<br>
   OpenTools is a discovery hub cataloging AI tools, models, MCP servers, experts, and resources for builders.
 - <a href="https://saaspirate.com/submit-saas/"><img src="https://www.google.com/s2/favicons?domain=saaspirate.com&sz=64" width="16" height="16" alt=""></a> **[SaaSPirate](https://saaspirate.com/submit-saas/)** `DR 68` `1.9K visits/mo` `Dofollow`<br>
   SaaSPirate is a platform that curates and lists SaaS lifetime deals, discounts, and software for entrepreneurs and businesses.
-- <a href="https://aitools.inc/submit"><img src="https://aitools.inc/icon-512.png" width="16" height="16" alt=""></a> **[AI Tools](https://aitools.inc/submit)** `DR 67` `23K visits/mo` `Free` `Dofollow`<br>
-  AI-tool discovery directory organized by use case, task, job role, category, and pricing, with product profiles, educational material, and an associated AI-automation community.
 - <a href="https://www.jasminedirectory.com/index.php?a=2070753691"><img src="https://www.google.com/s2/favicons?domain=jasminedirectory.com&sz=64" width="16" height="16" alt=""></a> **[Jasmine Directory](https://www.jasminedirectory.com/index.php?a=2070753691)** `DR 67` `4K visits/mo` `Paid` `Dofollow`<br>
   Jasmine Directory is a human-curated web directory of businesses and websites with editorial review.
 - <a href="https://openfuture.ai/submit-tool"><img src="https://www.google.com/s2/favicons?domain=openfuture.ai&sz=64" width="16" height="16" alt=""></a> **[OpenFuture AI](https://openfuture.ai/submit-tool)** `DR 67` `420K visits/mo` `Nofollow`<br>
@@ -208,7 +222,7 @@ The classic move. Fill a form, wait for an editor, get a listing and usually a l
   Serchen is a business-software marketplace and review platform for discovering, comparing, and reviewing software applications.
 - <a href="https://www.crowdreviews.com/verify/get-started"><img src="https://www.google.com/s2/favicons?domain=crowdreviews.com&sz=64" width="16" height="16" alt=""></a> **[CrowdReviews.com](https://www.crowdreviews.com/verify/get-started)** `DR 66` `3.7K visits/mo` `Free` `Nofollow`<br>
   CrowdReviews.com is a community-driven platform that ranks software and services using user reviews and a transparent algorithm.
-- <a href="https://www.sitelike.org/add-site"><img src="https://www.google.com/s2/favicons?domain=sitelike.org&sz=64" width="16" height="16" alt=""></a> **[Sitelike.org](https://www.sitelike.org/add-site)** `DR 66` `8.8K visits/mo` `Free` `Dofollow`<br>
+- <a href="https://www.sitelike.org/add-site"><img src="https://www.google.com/s2/favicons?domain=sitelike.org&sz=64" width="16" height="16" alt=""></a> **[Sitelike.org](https://www.sitelike.org/add-site)** `DR 66` `8.8K visits/mo` `Free` `Nofollow`<br>
   Sitelike.org is a free tool for finding similar websites and alternatives based on keywords, topics, audience, and popularity.
 - <a href="https://www.webdesign-inspiration.com/web-design-site/submit"><img src="https://www.google.com/s2/favicons?domain=webdesign-inspiration.com&sz=64" width="16" height="16" alt=""></a> **[Web Design Inspiration](https://www.webdesign-inspiration.com/web-design-site/submit)** `DR 66` `3.9K visits/mo` `Free` `Nofollow`<br>
   Web Design Inspiration is a curated gallery of handpicked website designs organized by type, style, color, and industry.
@@ -218,12 +232,32 @@ The classic move. Fill a form, wait for an editor, get a listing and usually a l
   TopAI.tools is an AI-tools directory indexing thousands of tools across more than 120 categories for search, comparison, and discovery.
 - <a href="https://landingfolio.com/submit"><img src="https://www.google.com/s2/favicons?domain=landingfolio.com&sz=64" width="16" height="16" alt=""></a> **[Landingfolio](https://landingfolio.com/submit)** `DR 64` `30K visits/mo` `Paid` `Nofollow`<br>
   Curated design gallery and component library showcasing high-quality landing pages, page sections, flows, and visual patterns for product and marketing inspiration.
+- <a href="https://mcsets.com/submit/"><img src="https://mcsets.com/favicon.svg" width="16" height="16" alt=""></a> **[MCSets](https://mcsets.com/submit/)** `DR 62` `Free` `Nofollow`<br>
+  Curated index and comparison directory for game server hosting, game webstore payments, DDoS protection, AI game dev, and creator monetization infrastructure.
+- <a href="https://aiagentstore.ai/new-agent"><img src="https://aiagentstore.ai/logo.svg" width="16" height="16" alt=""></a> **[AI Agent Store](https://aiagentstore.ai/new-agent)** `DR 61` `25K visits/mo`<br>
+  A searchable directory of AI agents and frameworks with descriptions, use cases and links to individual agent pages.
+- <a href="https://rakazo.com/plugins/submit/"><img src="https://rakazo.com/apple-touch-icon.png" width="16" height="16" alt=""></a> **[Rakazo Integrations](https://rakazo.com/plugins/submit/)** `DR 61` `66K visits/mo`<br>
+  A directory of plugins and Model Context Protocol servers that connect Rakazo agents to external tools and services.
+- <a href="https://www.addonbiz.com/add-your-listing/"><img src="https://www.google.com/s2/favicons?domain=addonbiz.com&sz=64" width="16" height="16" alt=""></a> **[AddonBiz](https://www.addonbiz.com/add-your-listing/)** `DR 60` `4.6K visits/mo` `Free` `Nofollow`<br>
+  A local business directory with category and regional search, business profiles, contact information and customer reviews.
 - <a href="https://toolfinder.com/advertise"><img src="https://www.google.com/s2/favicons?domain=toolfinder.com&sz=64" width="16" height="16" alt=""></a> **[Tool Finder](https://toolfinder.com/advertise)** `DR 60` `3.9K visits/mo` `Paid` `Nofollow`<br>
   Tool Finder is a productivity-software discovery site with a curated tools database, comparisons, deals, YouTube content, and a newsletter.
+- <a href="https://vibecodinglist.com/submit"><img src="https://vibecodinglist.com/assets/icons/icon-192x192.png" width="16" height="16" alt=""></a> **[VibeCodingList](https://vibecodinglist.com/submit)** `DR 60` `3.3K visits/mo` `Free`<br>
+  A directory of apps built with AI coding tools. Project pages show what the maker built and invite feedback on specific parts of the product.
+- <a href="https://webcatalog.io/en/developers/app-listing"><img src="https://webcatalog.io/images/favicons/android-chrome-192x192.png" width="16" height="16" alt=""></a> **[WebCatalog](https://webcatalog.io/en/developers/app-listing)** `DR 60` `1M visits/mo` `Free` `Nofollow`<br>
+  A catalog where people can discover web applications and install them as desktop apps on Mac, Windows and Linux.
+- <a href="https://aijet.cc/submit"><img src="https://aijet.cc/logo-192x192.png" width="16" height="16" alt=""></a> **[AI Jet](https://aijet.cc/submit)** `DR 59` `809 visits/mo` `Free` `Dofollow`<br>
+  An AI tool directory with individual product pages that cover features, pricing, questions and alternatives.
 - <a href="https://easywithai.com/submit-tool/"><img src="https://www.google.com/s2/favicons?domain=easywithai.com&sz=64" width="16" height="16" alt=""></a> **[Easy With AI](https://easywithai.com/submit-tool/)** `DR 59` `27K visits/mo` `Paid` `Dofollow`<br>
   Easy With AI is a curated AI tools directory with more than 50 categories, focused on making AI tools and services discoverable.
 - <a href="https://aiwith.me/submit/"><img src="https://www.google.com/s2/favicons?domain=aiwith.me&sz=64" width="16" height="16" alt=""></a> **[AI With Me](https://aiwith.me/submit/)** `DR 58` `3.9K visits/mo` `Free` `Dofollow`<br>
   AI With Me is a directory of thousands of AI tools across categories including writing, image, code, marketing, and productivity.
+- <a href="https://aipure.ai/submit"><img src="https://aipure.ai/favicon.ico" width="16" height="16" alt=""></a> **[AIPURE](https://aipure.ai/submit)** `DR 58` `31K visits/mo` `Paid` `Nofollow`<br>
+  A multilingual AI product directory with editor-prepared introductions, rankings and tool discovery pages.
+- <a href="https://github.com/521xueweihan/HelloGitHub/issues/new?template=submit-en.yaml"><img src="https://hellogithub.com/favicon/android-icon-192x192.png" width="16" height="16" alt=""></a> **[HelloGitHub](https://github.com/521xueweihan/HelloGitHub/issues/new?template=submit-en.yaml)** `DR 58` `35K visits/mo` `Free` `Dofollow`<br>
+  Curated open-source project directory and monthly magazine (published on the 28th) highlighting interesting, beginner-friendly GitHub repositories across programming languages, tools, books, and AI/ML.
+- <a href="https://aichief.com/submit-ai-tool/"><img src="https://www.google.com/s2/favicons?domain=aichief.com&sz=64" width="16" height="16" alt=""></a> **[AIChief](https://aichief.com/submit-ai-tool/)** `DR 57` `4.7K visits/mo` `Paid`<br>
+  An AI tool discovery directory with hands-on testing and editorial reviews of submitted products.
 - <a href="https://www.aixploria.com/en/submit-ai-tool-or-feature-company/"><img src="https://www.google.com/s2/favicons?domain=aixploria.com&sz=64" width="16" height="16" alt=""></a> **[AIxploria](https://www.aixploria.com/en/submit-ai-tool-or-feature-company/)** `DR 57` `131K visits/mo` `Paid` `Nofollow`<br>
   AIxploria is a large AI-tools directory organized by category with search, top-10 lists, and daily updates for discovering and comparing AI products.
 - <a href="https://saaspo.com/submit"><img src="https://www.google.com/s2/favicons?domain=saaspo.com&sz=64" width="16" height="16" alt=""></a> **[SaaSpo](https://saaspo.com/submit)** `DR 57` `13K visits/mo` `Free`<br>
@@ -240,12 +274,20 @@ The classic move. Fill a form, wait for an editor, get a listing and usually a l
   A product-discovery directory within 10015's collection of online tools.
 - <a href="https://affiliate.watch/submit-affiliate-program"><img src="https://www.google.com/s2/favicons?domain=affiliate.watch&sz=64" width="16" height="16" alt=""></a> **[Affiliate Watch](https://affiliate.watch/submit-affiliate-program)** `DR 53` `19K visits/mo` `Free` `Nofollow`<br>
   Affiliate-program discovery directory with categorized program profiles, commission details, reviews, ratings, networks, software, and submission options for program owners.
-- <a href="https://saasaitools.com/submit-listing-2/"><img src="https://www.google.com/s2/favicons?domain=saasaitools.com&sz=64" width="16" height="16" alt=""></a> **[Saas AI Tools](https://saasaitools.com/submit-listing-2/)** `DR 53` `3.5K visits/mo` `Free` `Dofollow`<br>
+- <a href="https://aitoolsmarketer.com/submit/"><img src="https://aitoolsmarketer.com/apple-touch-icon.png" width="16" height="16" alt=""></a> **[AIToolsMarketer](https://aitoolsmarketer.com/submit/)** `DR 53` `808 visits/mo` `Free` `Nofollow`<br>
+  An editorial directory for AI products that help marketers with their work.
+- <a href="https://apprater.net/add"><img src="https://www.google.com/s2/favicons?domain=apprater.net&sz=64" width="16" height="16" alt=""></a> **[AppRater](https://apprater.net/add)** `DR 53` `1.4K visits/mo` `Free`<br>
+  An independent app index with listings for the web, mobile and desktop. Makers can describe the product and share links for each supported platform.
+- <a href="https://saasaitools.com/submit-listing-2/"><img src="https://www.google.com/s2/favicons?domain=saasaitools.com&sz=64" width="16" height="16" alt=""></a> **[Saas AI Tools](https://saasaitools.com/submit-listing-2/)** `DR 53` `3.5K visits/mo` `Free` `Nofollow`<br>
   Saas AI Tools is a directory of generative AI and SaaS tools with daily AI news for founders and builders.
 - <a href="https://slpads.framer.website/"><img src="https://saaslandingpage.com/wp-content/themes/saaslandingpage/dist/images/apple-touch-icon.png" width="16" height="16" alt=""></a> **[SaaS Landing Page](https://slpads.framer.website/)** `DR 53` `30K visits/mo` `Paid` `Nofollow`<br>
   Curated gallery of SaaS landing pages, product pages, pricing pages, onboarding screens, and other interface examples for design inspiration.
 - <a href="https://aitoolsdirectory.com/submit-tool"><img src="https://www.google.com/s2/favicons?domain=aitoolsdirectory.com&sz=64" width="16" height="16" alt=""></a> **[AI Tools Directory](https://aitoolsdirectory.com/submit-tool)** `DR 52` `26K visits/mo` `Free` `Nofollow`<br>
   AI Tools Directory is a curated directory of AI software and tools for entrepreneurs, creators, and innovators.
+- <a href="https://www.gptshunter.com/submit-gpt"><img src="https://www.gptshunter.com/apple-touch-icon.png" width="16" height="16" alt=""></a> **[GPTsHunter](https://www.gptshunter.com/submit-gpt)** `DR 52` `688 visits/mo` `Free`<br>
+  A searchable directory of custom GPTs with category pages, new additions and daily rankings.
+- <a href="https://www.jayde.com/submit.html"><img src="https://www.jayde.com/apple-touch-icon.png" width="16" height="16" alt=""></a> **[Jayde](https://www.jayde.com/submit.html)** `DR 52` `6K visits/mo` `Free` `Nofollow`<br>
+  A searchable business directory with industry categories, company profiles and location details.
 - <a href="https://maxibestof.one/submit"><img src="https://maxibestof.one/favicon.png" width="16" height="16" alt=""></a> **[MaxiBestOf](https://maxibestof.one/submit)** `DR 52` `12K visits/mo` `Free`<br>
   Curated web-design inspiration directory featuring screenshots, typography, color palettes, industries, styles, and technology details from submitted websites.
 - <a href="https://help.appvizer.com/en/articles/how-do-i-reference-software-on-appvizer"><img src="https://www.google.com/s2/favicons?domain=appvizer.com&sz=64" width="16" height="16" alt=""></a> **[Appvizer](https://help.appvizer.com/en/articles/how-do-i-reference-software-on-appvizer)** `DR 51` `16K visits/mo` `Free` `Dofollow`<br>
@@ -256,6 +298,8 @@ The classic move. Fill a form, wait for an editor, get a listing and usually a l
   eBool is a product directory and index of software, business tools, and services across thousands of categories.
 - <a href="https://www.ventureradar.com/add_company"><img src="https://www.google.com/s2/favicons?domain=ventureradar.com&sz=64" width="16" height="16" alt=""></a> **[VentureRadar](https://www.ventureradar.com/add_company)** `DR 51` `7.1K visits/mo` `Free` `Dofollow`<br>
   VentureRadar is a global innovative-company database used by corporations, investors, and partners to research companies.
+- <a href="https://aihubs.ai/submit"><img src="https://aihubs.ai/apple-touch-icon.png" width="16" height="16" alt=""></a> **[AiHubs](https://aihubs.ai/submit)** `DR 50` `578 visits/mo` `Free` `Dofollow`<br>
+  An AI tool directory with individual product pages and collections for different tasks.
 - <a href="https://appagg.com/add/"><img src="https://www.google.com/s2/favicons?domain=appagg.com&sz=64" width="16" height="16" alt=""></a> **[AppAgg](https://appagg.com/add/)** `DR 50` `3.8K visits/mo` `Free` `Dofollow`<br>
   AppAgg is an independent app aggregator that indexes apps and games from major mobile, desktop, and console stores for discovery, deals, rankings, and lists.
 - <a href="https://www.tapscape.com/submit-app-review/"><img src="https://www.tapscape.com/wp-content/uploads/2018/07/tapscapeicons.png" width="16" height="16" alt=""></a> **[Tapscape](https://www.tapscape.com/submit-app-review/)** `DR 50` `10K visits/mo` `Paid` `Dofollow`<br>
@@ -266,18 +310,32 @@ The classic move. Fill a form, wait for an editor, get a listing and usually a l
   Curated directory of profitable micro-SaaS products and ideas, organized by category, audience, business model, and adjacent opportunities.
 - <a href="https://www.stork.ai/submit"><img src="https://www.google.com/s2/favicons?domain=stork.ai&sz=64" width="16" height="16" alt=""></a> **[Stork.AI](https://www.stork.ai/submit)** `DR 48` `21K visits/mo` `Free` `Nofollow`<br>
   Stork.AI is an AI tools, agents, and MCP directory with multi-language listings and agent discoverability.
+- <a href="https://aitrustlist.com/submit"><img src="https://aitrustlist.com/icon-192.png" width="16" height="16" alt=""></a> **[AITrustList](https://aitrustlist.com/submit)** `DR 47` `3.8K visits/mo` `Free` `Nofollow`<br>
+  An AI product directory with task categories, tool profiles and a separate section for recently launched products.
 - <a href="https://www.toools.design/suggest-a-tool"><img src="https://www.google.com/s2/favicons?domain=toools.design&sz=64" width="16" height="16" alt=""></a> **[TOOOLS.design](https://www.toools.design/suggest-a-tool)** `DR 47` `6.9K visits/mo` `Free` `Dofollow`<br>
   Curated directory of more than 2,200 design resources spanning AI, UI and UX, icons, illustrations, inspiration, typography, productivity, marketing, and web builders.
+- <a href="https://www.aiapps.com/submit/"><img src="https://www.aiapps.com/apple-touch-icon.png" width="16" height="16" alt=""></a> **[AIapps](https://www.aiapps.com/submit/)** `DR 46` `817 visits/mo` `Paid`<br>
+  An AI software directory with product pages, editorial scores, user reviews and comparisons organized by task.
 - <a href="https://altern.ai/maker/submit/start"><img src="https://www.google.com/s2/favicons?domain=altern.ai&sz=64" width="16" height="16" alt=""></a> **[Altern](https://altern.ai/maker/submit/start)** `DR 46` `1.5K visits/mo` `Free` `Dofollow`<br>
   Altern is a curated AI directory and marketplace for tools, agents, models, and APIs with a Maker submission path.
+- <a href="https://bai.tools/submit-ai-tools"><img src="https://www.google.com/s2/favicons?domain=bai.tools&sz=64" width="16" height="16" alt=""></a> **[BAI.tools](https://bai.tools/submit-ai-tools)** `DR 46` `3.3K visits/mo` `Free` `Dofollow`<br>
+  A multilingual AI tools directory where visitors browse products and explore categories.
+- <a href="https://www.purshology.com/submit-your-tool/"><img src="https://www.purshology.com/wp-content/uploads/2023/11/fan.ico" width="16" height="16" alt=""></a> **[purshoLOGY](https://www.purshology.com/submit-your-tool/)** `DR 46` `2.1K visits/mo` `Free` `Nofollow`<br>
+  Business software directory with product profiles, pricing, screenshots and a weekly newsletter for new listings.
+- <a href="https://infrabase.ai/submit"><img src="https://infrabase.ai/apple-touch-icon.png" width="16" height="16" alt=""></a> **[Infrabase](https://infrabase.ai/submit)** `DR 45` `4.4K visits/mo` `Free`<br>
+  A directory of AI infrastructure products covering model APIs, GPU providers, databases, observability and developer tools.
 - <a href="https://github.com/marcelscruz/public-apis/blob/main/CONTRIBUTING.md"><img src="https://publicapis.dev/favicon-pa/apple-touch-icon.png" width="16" height="16" alt=""></a> **[PublicAPIs.dev](https://github.com/marcelscruz/public-apis/blob/main/CONTRIBUTING.md)** `DR 45` `4.4K visits/mo` `Free` `Nofollow`<br>
   Collaborative directory of publicly documented, self-serve APIs organized by category with authentication and CORS details for developers.
+- <a href="https://aibuiltgames.com/submit"><img src="https://aibuiltgames.com/apple-touch-icon.png" width="16" height="16" alt=""></a> **[AI Built Games](https://aibuiltgames.com/submit)** `DR 44` `21K visits/mo` `Free` `Dofollow`<br>
+  A curated collection of AI-built games that people can play in a browser without downloading software.
 - <a href="https://www.tipseason.com/ai-tools/submit-free"><img src="https://www.google.com/s2/favicons?domain=tipseason.com&sz=64" width="16" height="16" alt=""></a> **[TipSeason](https://www.tipseason.com/ai-tools/submit-free)** `DR 44` `1.3K visits/mo` `Free` `Dofollow`<br>
   TipSeason runs an AI-tools directory alongside prompts and courses.
 - <a href="https://startupbuffer.com/site/submit"><img src="https://www.google.com/s2/favicons?domain=startupbuffer.com&sz=64" width="16" height="16" alt=""></a> **[Startup Buffer](https://startupbuffer.com/site/submit)** `DR 43` `2K visits/mo` `Free` `Dofollow`<br>
   Startup Buffer is a public startup directory organized by market, location, tags, and related products, with founder-submitted profiles that go through review.
 - <a href="https://thataicollection.com/submit/"><img src="https://thataicollection.com/favicon.ico" width="16" height="16" alt=""></a> **[That AI Collection](https://thataicollection.com/submit/)** `DR 43` `1K visits/mo` `Paid` `Dofollow`<br>
   Multilingual discovery directory covering more than 4,000 AI applications across writing, design, development, marketing, audio, video, productivity, and other use cases.
+- <a href="https://thetoolsverse.com/submit-tool"><img src="https://thetoolsverse.com/favicon.ico" width="16" height="16" alt=""></a> **[TheToolsVerse](https://thetoolsverse.com/submit-tool)** `DR 43` `1.4K visits/mo` `Free`<br>
+  An AI tools directory with human-reviewed product pages, pricing details and comparisons.
 - <a href="https://appscribed.com/submit-ai-tool/"><img src="https://www.google.com/s2/favicons?domain=appscribed.com&sz=64" width="16" height="16" alt=""></a> **[Appscribed](https://appscribed.com/submit-ai-tool/)** `DR 42` `1.7K visits/mo` `Paid` `Dofollow`<br>
   Appscribed is an AI tools directory with curated listings, hand-written editorial reviews, and comparisons.
 - <a href="https://bestofai.com/"><img src="https://www.google.com/s2/favicons?domain=bestofai.com&sz=64" width="16" height="16" alt=""></a> **[BestofAI](https://bestofai.com/)** `DR 42` `5.8K visits/mo` `Free` `Dofollow`<br>
@@ -286,40 +344,82 @@ The classic move. Fill a form, wait for an editor, get a listing and usually a l
   Curated dark-website design gallery organized across agency, AI, culture, personal, software, web3, and other visual categories.
 - <a href="https://tailkits.com/submit/"><img src="https://tailkits.com/favicon.png" width="16" height="16" alt=""></a> **[Tailkits](https://tailkits.com/submit/)** `DR 42` `10K visits/mo` `Paid` `Nofollow`<br>
   A developer product directory featuring templates, components, tools and other resources.
+- <a href="https://devresourc.es/submit"><img src="https://devresourc.es/favicon-dr/android-chrome-192x192.png" width="16" height="16" alt=""></a> **[Dev Resources](https://devresourc.es/submit)** `DR 41` `5.5K visits/mo` `Paid` `Nofollow`<br>
+  Collaborative directory of 1,250+ categorized tools and resources for developers, backed by the open-source marcelscruz/dev-resources repository and a 9k-subscriber newsletter.
+- <a href="https://madewithreactjs.com/submit"><img src="https://madewithreactjs.com/mandant/madewithreactjs/favicon/android-icon-192x192.png" width="16" height="16" alt=""></a> **[Made with React.js](https://madewithreactjs.com/submit)** `DR 41` `6.1K visits/mo`<br>
+  A curated gallery of React projects, applications, components and resources. New entries are shared with the community on X and Bluesky.
+- <a href="https://toolfolio.com/boosted-listing#listing-top"><img src="https://toolfolio.com/apple-icon.png" width="16" height="16" alt=""></a> **[Toolfolio](https://toolfolio.com/boosted-listing#listing-top)** `DR 41` `68K visits/mo` `Paid`<br>
+  Toolfolio organizes design, AI, coding and productivity tools alongside curated resources for creators and developers.
 - <a href="https://www.darkmodedesign.com/"><img src="https://www.google.com/s2/favicons?domain=darkmodedesign.com&sz=64" width="16" height="16" alt=""></a> **[Dark Mode Design](https://www.darkmodedesign.com/)** `DR 40` `1.3K visits/mo` `Free` `Dofollow`<br>
   Curated gallery of dark-mode websites and interface inspiration spanning product, portfolio, agency, ecommerce, editorial, and application design.
-- <a href="https://www.llmrelevance.com/submit"><img src="https://www.llmrelevance.com/favicon/android-chrome-192x192.png" width="16" height="16" alt=""></a> **[LLM Relevance](https://www.llmrelevance.com/submit)** `DR 38` `1K visits/mo` `Free` `Dofollow`<br>
+- <a href="https://aivalley.ai/submit-tool/"><img src="https://aivalley.ai/wp-content/uploads/2023/05/cropped-qeqwe332323-192x192.png" width="16" height="16" alt=""></a> **[AI Valley](https://aivalley.ai/submit-tool/)** `DR 39` `11K visits/mo` `Dofollow`<br>
+  A directory of AI tools and prompts organized by task, with individual tool pages and user reviews.
+- <a href="https://www.llmrelevance.com/submit"><img src="https://www.llmrelevance.com/favicon/android-chrome-192x192.png" width="16" height="16" alt=""></a> **[LLM Relevance](https://www.llmrelevance.com/submit)** `DR 38` `1K visits/mo` `Free` `Nofollow`<br>
   AI and SEO tool directory for discovering software, comparing use cases, and browsing free tools for small-business marketing workflows.
 - <a href="https://findmyaitool.com/submit-tool"><img src="https://www.google.com/s2/favicons?domain=findmyaitool.com&sz=64" width="16" height="16" alt=""></a> **[Find My AI tool](https://findmyaitool.com/submit-tool)** `DR 37` `12K visits/mo` `Paid` `Dofollow`<br>
   Find My AI tool is a directory of more than 2,500 AI tools, GPTs, and agents organized by category, industry, and pricing model.
+- <a href="https://agenticskills.io/submit"><img src="https://agenticskills.io/images/logo/favicon.svg" width="16" height="16" alt=""></a> **[AgenticSkills](https://agenticskills.io/submit)** `DR 36` `216K visits/mo` `Free` `Dofollow`<br>
+  A curated directory where developers discover agent skills, MCP servers and workflows for coding assistants and other AI agents.
+- <a href="https://aitoolsclub.com/submit/"><img src="https://aitoolsclub.com/favicon.svg" width="16" height="16" alt=""></a> **[AIToolsClub](https://aitoolsclub.com/submit/)** `DR 36` `3.8K visits/mo` `Nofollow`<br>
+  An AI tool directory that compares product features and prices against vendor pages and accepts requests for corrections.
 - <a href="https://www.obsidianstats.com/about"><img src="https://www.obsidianstats.com/favicon-64.png" width="16" height="16" alt=""></a> **[Obsidian Stats](https://www.obsidianstats.com/about)** `DR 36` `22K visits/mo` `Free` `Dofollow`<br>
   Independent index of Obsidian community plugins with release history, downloads, and links to plugin repositories.
+- <a href="https://www.websurl.com/submit-site"><img src="https://www.websurl.com/public/images/fav.png" width="16" height="16" alt=""></a> **[WebsURL](https://www.websurl.com/submit-site)** `DR 36` `772 visits/mo` `Paid` `Dofollow`<br>
+  A website design gallery organized by category, dominant color, tags and design techniques.
 - <a href="https://aitoolsexplorer.com/submit-ai-tool/"><img src="https://aitoolsexplorer.com/wp-content/uploads/2026/05/AITE-Logo-v2-blue.svg" width="16" height="16" alt=""></a> **[AI Tools Explorer](https://aitoolsexplorer.com/submit-ai-tool/)** `DR 35` `3.6K visits/mo` `Paid` `Nofollow`<br>
   Curated AI-tool directory with human-written lifetime profile pages, category and feature filters, pricing information, target audiences, integrations, models, and editorial completeness scores.
-- <a href="https://aiparabellum.com/submit-your-ai-tool/"><img src="https://www.google.com/s2/favicons?domain=aiparabellum.com&sz=64" width="16" height="16" alt=""></a> **[AI Parabellum](https://aiparabellum.com/submit-your-ai-tool/)** `DR 34` `1.2K visits/mo` `Paid` `Dofollow`<br>
+- <a href="https://aiparabellum.com/submit-your-ai-tool/"><img src="https://www.google.com/s2/favicons?domain=aiparabellum.com&sz=64" width="16" height="16" alt=""></a> **[AI Parabellum](https://aiparabellum.com/submit-your-ai-tool/)** `DR 34` `1.2K visits/mo` `Paid` `Nofollow`<br>
   AI Parabellum is a paid, manually reviewed AI-tools directory that lists approved tools on a dedicated page.
-- <a href="https://whattheai.tech/submit"><img src="https://whattheai.tech/WTAILogo.png" width="16" height="16" alt=""></a> **[WhatTheAI](https://whattheai.tech/submit)** `DR 34` `22K visits/mo` `Free` `Dofollow`<br>
+- <a href="https://whattheai.tech/submit"><img src="https://whattheai.tech/WTAILogo.png" width="16" height="16" alt=""></a> **[WhatTheAI](https://whattheai.tech/submit)** `DR 34` `22K visits/mo` `Free` `Nofollow`<br>
   AI tool directory for discovering and comparing products across categories, platforms, pricing models, and use cases.
-- <a href="https://powerusers.ai/submit-ai-tool/"><img src="https://www.google.com/s2/favicons?domain=powerusers.ai&sz=64" width="16" height="16" alt=""></a> **[Powerusers AI](https://powerusers.ai/submit-ai-tool/)** `DR 33` `2.3K visits/mo` `Paid` `Dofollow`<br>
+- <a href="https://powerusers.ai/submit-ai-tool/"><img src="https://www.google.com/s2/favicons?domain=powerusers.ai&sz=64" width="16" height="16" alt=""></a> **[Powerusers AI](https://powerusers.ai/submit-ai-tool/)** `DR 33` `2.3K visits/mo` `Paid` `Nofollow`<br>
   Powerusers AI is a curated directory of AI tools for business owners and entrepreneurs, with filters, personal lists, and related guides.
 - <a href="https://thestartupinc.com/submit-startup/"><img src="https://thestartupinc.com/wp-content/uploads/2018/03/the-startup-inc.jpg" width="16" height="16" alt=""></a> **[The Startup INC](https://thestartupinc.com/submit-startup/)** `DR 33` `1.8K visits/mo` `Paid` `Nofollow`<br>
   Startup listing website publishing company profiles for discovery by founders, customers, and investors.
+- <a href="https://botdirectory.ai/#contribute"><img src="https://botdirectory.ai/images/brand/apple-touch-icon.png" width="16" height="16" alt=""></a> **[Bot Directory](https://botdirectory.ai/#contribute)** `DR 32` `10K visits/mo`<br>
+  A searchable open-source catalog of reusable prompts for AI agents and recurring workflows, organized by category and integration.
+- <a href="https://theaisurf.com/pricing-plan/"><img src="https://theaisurf.com/wp-content/uploads/2023/11/cropped-Icon-192x192.png" width="16" height="16" alt=""></a> **[The AI Surf](https://theaisurf.com/pricing-plan/)** `DR 32` `2.3K visits/mo` `Paid`<br>
+  An AI tools directory with categories, tool profiles, ratings and an option to claim an existing listing.
+- <a href="https://www.add-page.com/siteadd/add_0_0.php"><img src="https://www.google.com/s2/favicons?domain=add-page.com&sz=64" width="16" height="16" alt=""></a> **[add-page.com](https://www.add-page.com/siteadd/add_0_0.php)** `DR 31` `525 visits/mo` `Free` `Nofollow`<br>
+  A general web directory with topical subcategories for business, software, internet services and other sites.
+- <a href="https://ailib.ru/en/add-ai/free/"><img src="https://ailib.ru/wp-content/uploads/2023/02/favicon.svg" width="16" height="16" alt=""></a> **[Ailib](https://ailib.ru/en/add-ai/free/)** `DR 31` `43K visits/mo` `Free` `Nofollow`<br>
+  A Russian-language directory of AI tools and prompts with an English submission form and filters by task and access model.
+- <a href="https://aladyns.com/"><img src="https://www.google.com/s2/favicons?domain=aladyns.com&sz=64" width="16" height="16" alt=""></a> **[Aladyns](https://aladyns.com/)** `DR 31` `Free`<br>
+  Curated directory of legal AI apps, B2B SaaS products, SEO automation, scraping, proxies, outreach, privacy, and indie growth tools.
+- <a href="https://domore.ai/partners"><img src="https://domore.ai/apple-touch-icon.png" width="16" height="16" alt=""></a> **[domore.ai](https://domore.ai/partners)** `DR 30` `3.4K visits/mo` `Paid`<br>
+  A searchable AI product index with product profiles, workflow details, pricing and integrations for companies evaluating software.
+- <a href="https://www.toolai.io/submit/tool"><img src="https://www.toolai.io/image/apple-touch-icon.png" width="16" height="16" alt=""></a> **[ToolAI.io](https://www.toolai.io/submit/tool)** `DR 30` `51K visits/mo` `Paid`<br>
+  A multilingual AI tools directory with product pages, release listings and a separate channel for publishing articles.
 - <a href="https://toptools.ai/submit"><img src="https://www.google.com/s2/favicons?domain=toptools.ai&sz=64" width="16" height="16" alt=""></a> **[TopTools.ai](https://toptools.ai/submit)** `DR 30` `1.3K visits/mo` `Free` `Dofollow`<br>
   AI tools directory organizing product profiles across thirty categories including agents, chatbots, design, marketing, research, coding, video, audio, and productivity.
+- <a href="https://zearches.com/submit-website-free.php"><img src="https://zearches.com/assets/favicon-header-72.png" width="16" height="16" alt=""></a> **[Zearches](https://zearches.com/submit-website-free.php)** `DR 30` `1.2K visits/mo` `Free` `Nofollow`<br>
+  A categorized website directory covering software, businesses, independent websites and local services.
+- <a href="https://listmyai.net/submit-ai-tools"><img src="https://www.google.com/s2/favicons?domain=listmyai.net&sz=64" width="16" height="16" alt=""></a> **[Listmyai](https://listmyai.net/submit-ai-tools)** `DR 27` `620 visits/mo` `Paid` `Dofollow`<br>
+  An AI tools directory with categories, tool profiles and a separate collection of prompts.
+- <a href="https://www.tools-ai.online/submit-tool"><img src="https://www.tools-ai.online/images/favicon.ico" width="16" height="16" alt=""></a> **[Tools AI Online](https://www.tools-ai.online/submit-tool)** `DR 25` `1.5K visits/mo` `Free` `Nofollow`<br>
+  A browsable AI software directory with product categories, tags and pricing filters.
+- <a href="https://topaitools.com/submit"><img src="https://topaitools.com/favicon.ico" width="16" height="16" alt=""></a> **[Top AI Tools (topaitools.com)](https://topaitools.com/submit)** `DR 24` `1.9K visits/mo` `Paid`<br>
+  An AI tools directory with product reviews, prompts and practical guides organized by task.
+- <a href="https://agentskb.com/submit"><img src="https://agentskb.com/favicon.png" width="16" height="16" alt=""></a> **[AgentsKB](https://agentskb.com/submit)** `DR 21` `Free` `Nofollow`<br>
+  Curated directory of SaaS, AI, and web tools featuring dedicated profile pages, category placement, and public JSON and llms.txt feeds.
+- <a href="https://payonceapps.com/submit"><img src="https://payonceapps.com/apple-touch-icon.png" width="16" height="16" alt=""></a> **[PayOnceApps](https://payonceapps.com/submit)** `DR 21` `968 visits/mo`<br>
+  A curated directory of applications sold for a one-time price, with categories, tags and collections.
 - <a href="https://startupproject.org/submit-startup/"><img src="https://startupproject.org/favicon.ico" width="16" height="16" alt=""></a> **[The Startup Project](https://startupproject.org/submit-startup/)** `DR 21` `1K visits/mo` `Free`<br>
   Founder resource hub with a curated startup directory alongside free templates, tools, guides, learning paths, and investor resources.
-- <a href="https://ai-hunter.io/submit-a-tool/"><img src="https://ai-hunter.io/wp-content/uploads/2024/03/ai-hunter-favicon.png" width="16" height="16" alt=""></a> **[AI-Hunter.io](https://ai-hunter.io/submit-a-tool/)** `DR 20` `1.4K visits/mo` `Free`<br>
-  AI-tool discovery directory covering thousands of products across business, content, development, image, video, productivity, research, and other AI categories.
 - <a href="https://tally.so/r/w4Jb4b"><img src="https://www.google.com/s2/favicons?domain=lachief.io&sz=64" width="16" height="16" alt=""></a> **[Lachief](https://tally.so/r/w4Jb4b)** `DR 20` `11K visits/mo` `Free` `Dofollow`<br>
   AI tool directory for discovering software across writing, productivity, marketing, design, development, and other use cases.
 - <a href="https://www.theainavigator.com/submit-an-ai-tool"><img src="https://www.google.com/s2/favicons?domain=theainavigator.com&sz=64" width="16" height="16" alt=""></a> **[The AI Navigator](https://www.theainavigator.com/submit-an-ai-tool)** `DR 19` `7.5K visits/mo` `Dofollow`<br>
   The AI Navigator is an AI-tools guide and directory with reviewed listings.
+- <a href="https://mcpserverhub.com/submit"><img src="https://mcpserverhub.com/favicon.ico" width="16" height="16" alt=""></a> **[MCP Server Hub](https://mcpserverhub.com/submit)** `DR 16` `2.2K visits/mo` `Dofollow`<br>
+  A Model Context Protocol directory with server profiles, installation commands and categories. It uses metadata from GitHub and the MCP Registry.
+- <a href="https://listedai.co/submit"><img src="https://listedai.co/favicon.svg" width="16" height="16" alt=""></a> **[ListedAI](https://listedai.co/submit)** `DR 15` `1.4K visits/mo` `Free` `Dofollow`<br>
+  An editor-maintained AI software directory with categories, pricing information and a daily newsletter.
 - <a href="https://startupheroes.io/submit/startup/"><img src="https://www.google.com/s2/favicons?domain=startupheroes.io&sz=64" width="16" height="16" alt=""></a> **[Startup Heroes](https://startupheroes.io/submit/startup/)** `DR 14` `1.1K visits/mo` `Paid`<br>
   Manually reviewed startup directory with company profiles organized by industry, technology category, country, region, and founding year.
-- <a href="https://toolspedia.io/submit-tool/"><img src="https://toolspedia.io/wp-content/uploads/2023/01/ToolsPedia-AI-Fevion-image-300x300.png" width="16" height="16" alt=""></a> **[ToolsPedia](https://toolspedia.io/submit-tool/)** `DR 13` `1.4K visits/mo` `Paid` `Dofollow`<br>
-  AI tools directory with thousands of categorized product pages, discovery collections, browser-extension listings, and featured placements.
 - <a href="https://www.brouseai.com/submission/ai"><img src="https://www.google.com/s2/favicons?domain=brouseai.com&sz=64" width="16" height="16" alt=""></a> **[BroUseAI](https://www.brouseai.com/submission/ai)** `DR 10` `38K visits/mo` `Free` `Dofollow`<br>
   AI tool directory for discovering categorized products, featured tools, new releases, pricing models, use cases, and AI terminology.
+- <a href="https://creatortoolslist.com/list-your-tool"><img src="https://www.google.com/s2/favicons?domain=creatortoolslist.com&sz=64" width="16" height="16" alt=""></a> **[CreatorToolsList](https://creatortoolslist.com/list-your-tool)** `DR 10` `795 visits/mo` `Free`<br>
+  A directory where streamers and content creators can discover and compare tools, bots, extensions and overlays by platform.
 - <a href="https://trustopensourcealternative.com/submit"><img src="https://trustopensourcealternative.com/brand/logo-mark.svg" width="16" height="16" alt=""></a> **[TrustOpenSourceAlternative](https://trustopensourcealternative.com/submit)** `Free` `Dofollow`<br>
   Verification-first directory of open-source alternatives. Every repo gets a manual license, paywall, and maintenance check plus an embeddable live SVG README Trust Seal.
 
@@ -327,7 +427,7 @@ The classic move. Fill a form, wait for an editor, get a listing and usually a l
 
 ## <a name="product-launch-sites"></a><a href="https://submitlist.io/catalog?type=product-launch-site"><img src="assets/type-launch.svg" width="30" alt=""></a> Product launch sites
 
-<sub>13 entries · [filter and sort these on submitlist.io](https://submitlist.io/catalog?type=product-launch-site)</sub>
+<sub>27 entries · [filter and sort these on submitlist.io](https://submitlist.io/catalog?type=product-launch-site)</sub>
 
 One day, one shot. Product Hunt is the obvious one and still the biggest. The rest are smaller but easier to win, and a top spot on a small launch site beats page four on a big one.
 
@@ -341,22 +441,50 @@ One day, one shot. Product Hunt is the obvious one and still the biggest. The re
   Uneed is a curated social launchpad and product-discovery directory where makers launch technology products for daily homepage exposure, community upvoting, and rankings.
 - <a href="https://webrazzi.com/en/startup-form/"><img src="https://www.google.com/s2/favicons?domain=webrazzi.com&sz=64" width="16" height="16" alt=""></a> **[Webrazzi](https://webrazzi.com/en/startup-form/)** `DR 74` `16K visits/mo` `Free` `Dofollow`<br>
   Technology publication covering startups, digital business, investments, acquisitions, mobile products, and internet companies, with a strong Turkish audience.
+- <a href="https://www.orynth.dev/projects/submit"><img src="https://www.orynth.dev/logo.png" width="16" height="16" alt=""></a> **[Orynth](https://www.orynth.dev/projects/submit)** `DR 73` `2.2K visits/mo` `Free` `Dofollow`<br>
+  A product discovery board where makers can publish a project page, receive comments and share updates.
 - <a href="https://peerpush.com/"><img src="https://www.google.com/s2/favicons?domain=peerpush.net&sz=64" width="16" height="16" alt=""></a> **[PeerPush](https://peerpush.com/)** `DR 73` `221K visits/mo` `Free` `Dofollow`<br>
   PeerPush is a community-driven product-launch and discovery platform with structured product listings, rankings, and permanent listing pages.
-- <a href="https://www.tinylaunch.com/"><img src="https://www.google.com/s2/favicons?domain=tinylaunch.com&sz=64" width="16" height="16" alt=""></a> **[TinyLaunch](https://www.tinylaunch.com/)** `DR 73` `1.9K visits/mo` `Free` `Dofollow`<br>
+- <a href="https://www.tinylaunch.com/"><img src="https://www.google.com/s2/favicons?domain=tinylaunch.com&sz=64" width="16" height="16" alt=""></a> **[TinyLaunch](https://www.tinylaunch.com/)** `DR 73` `1.9K visits/mo` `Free` `Nofollow`<br>
   TinyLaunch is a product-launch platform for indie projects and startups that offers community voting, badges, and backlinks.
-- <a href="https://auraplusplus.com/projects/submit"><img src="https://www.google.com/s2/favicons?domain=auraplusplus.com&sz=64" width="16" height="16" alt=""></a> **[Aura++](https://auraplusplus.com/projects/submit)** `DR 72` `5.3K visits/mo` `Free` `Dofollow`<br>
+- <a href="https://auraplusplus.com/projects/submit"><img src="https://www.google.com/s2/favicons?domain=auraplusplus.com&sz=64" width="16" height="16" alt=""></a> **[Aura++](https://auraplusplus.com/projects/submit)** `DR 72` `5.3K visits/mo` `Free` `Nofollow`<br>
   Aura++ is a product-launch platform where founders schedule daily launches, collect community upvotes, and receive SEO assets such as structured pages, backlinks, and launch stories.
-- <a href="https://openhunts.com/projects/submit"><img src="https://www.google.com/s2/favicons?domain=openhunts.com&sz=64" width="16" height="16" alt=""></a> **[OpenHunts](https://openhunts.com/projects/submit)** `DR 70` `4.9K visits/mo` `Free` `Dofollow`<br>
+- <a href="https://www.betterlaunch.co/submit"><img src="https://www.betterlaunch.co/img/logos/favicon.png" width="16" height="16" alt=""></a> **[Better Launch](https://www.betterlaunch.co/submit)** `DR 71` `8.2K visits/mo` `Free` `Dofollow`<br>
+  A launch board with permanent product pages, screenshots, maker profiles, votes and feedback from other founders.
+- <a href="https://launchit.fast/submit"><img src="https://launchit.fast/img/apple-touch-icon.png" width="16" height="16" alt=""></a> **[LaunchIt](https://launchit.fast/submit)** `DR 71` `705 visits/mo` `Free` `Dofollow`<br>
+  Startup launch calendar with daily homepage placements, votes, reviews and permanent product pages.
+- <a href="https://openhunts.com/projects/submit"><img src="https://www.google.com/s2/favicons?domain=openhunts.com&sz=64" width="16" height="16" alt=""></a> **[OpenHunts](https://openhunts.com/projects/submit)** `DR 70` `4.9K visits/mo` `Free` `Nofollow`<br>
   OpenHunts is a product launch and discovery platform positioned as an open alternative to Product Hunt for makers and startups.
-- <a href="https://pitchwall.co/submit"><img src="https://www.google.com/s2/favicons?domain=pitchwall.co&sz=64" width="16" height="16" alt=""></a> **[PitchWall](https://pitchwall.co/submit)** `DR 68` `158K visits/mo` `Free` `Dofollow`<br>
+- <a href="https://pitchwall.co/submit"><img src="https://www.google.com/s2/favicons?domain=pitchwall.co&sz=64" width="16" height="16" alt=""></a> **[PitchWall](https://pitchwall.co/submit)** `DR 68` `158K visits/mo` `Free` `Nofollow`<br>
   PitchWall showcases selected startups and digital technology products for discovery and visibility.
-- <a href="https://devhunt.org/"><img src="https://www.google.com/s2/favicons?domain=devhunt.org&sz=64" width="16" height="16" alt=""></a> **[DevHunt](https://devhunt.org/)** `DR 63` `108K visits/mo` `Free` `Dofollow`<br>
+- <a href="https://whatlaunched.today/submit"><img src="https://whatlaunched.today/apple-touch-icon.png" width="16" height="16" alt=""></a> **[What Launched Today](https://whatlaunched.today/submit)** `DR 67` `2.3K visits/mo` `Free` `Dofollow`<br>
+  A daily startup launch board where founders share new products and gather early user feedback.
+- <a href="https://productwatch.io/product/submit"><img src="https://productwatch.io/apple-icon.png" width="16" height="16" alt=""></a> **[Product Watch](https://productwatch.io/product/submit)** `DR 66` `7.6K visits/mo` `Free` `Dofollow`<br>
+  A daily product launch board with maker profiles, product updates, comments and community voting.
+- <a href="https://publishyoursaas.com/dashboard/listings/new"><img src="https://publishyoursaas.com/icon.svg" width="16" height="16" alt=""></a> **[PublishYourSaaS](https://publishyoursaas.com/dashboard/listings/new)** `DR 64` `541 visits/mo` `Free` `Dofollow`<br>
+  A SaaS launch board and product directory with persistent listing pages and a separate option to claim an existing listing.
+- <a href="https://devhunt.org/"><img src="https://www.google.com/s2/favicons?domain=devhunt.org&sz=64" width="16" height="16" alt=""></a> **[DevHunt](https://devhunt.org/)** `DR 63` `108K visits/mo` `Free` `Nofollow`<br>
   DevHunt is an open-source, community-driven Product Hunt-style launchpad focused exclusively on developer tools.
 - <a href="https://www.startupranking.com/startup/create"><img src="https://www.google.com/s2/favicons?domain=startupranking.com&sz=64" width="16" height="16" alt=""></a> **[Startup Ranking](https://www.startupranking.com/startup/create)** `DR 62` `118K visits/mo` `Free` `Dofollow`<br>
   Startup Ranking is a platform that discovers and ranks startups worldwide using an SR Score based on web importance and social influence, with country and state rankings.
-- <a href="https://www.launchvault.dev/projects/submit"><img src="https://www.launchvault.dev/logo.svg" width="16" height="16" alt=""></a> **[Launch Vault](https://www.launchvault.dev/projects/submit)** `DR 55` `1.1K visits/mo` `Paid` `Dofollow`<br>
+- <a href="https://noonlaunch.com/submit"><img src="https://noonlaunch.com/images/brand/noonlaunch-favicon.png" width="16" height="16" alt=""></a> **[Noonlaunch](https://noonlaunch.com/submit)** `DR 61` `7.2K visits/mo` `Free`<br>
+  A weekly board where founders launch products, collect votes and receive comments. Only Standard launches compete for the weekly win.
+- <a href="https://firsto.co/projects/submit"><img src="https://www.google.com/s2/favicons?domain=firsto.co&sz=64" width="16" height="16" alt=""></a> **[Firsto](https://firsto.co/projects/submit)** `DR 58` `5.6K visits/mo` `Free` `Nofollow`<br>
+  A daily product launch board with permanent project pages, community votes and rankings.
+- <a href="https://www.launchvault.dev/projects/submit"><img src="https://www.launchvault.dev/logo.svg" width="16" height="16" alt=""></a> **[Launch Vault](https://www.launchvault.dev/projects/submit)** `DR 55` `1.1K visits/mo` `Paid` `Nofollow`<br>
   Curated daily product-launch platform where makers publish technology products, receive votes, and compete for discovery placements.
+- <a href="https://listmysaas.xyz/submit"><img src="https://www.google.com/s2/favicons?domain=listmysaas.xyz&sz=64" width="16" height="16" alt=""></a> **[ListMySaaS](https://listmysaas.xyz/submit)** `DR 55` `1K visits/mo` `Free`<br>
+  A daily SaaS launch board where visitors vote on products and compare pricing, screenshots and alternatives on individual profiles.
+- <a href="https://www.launchboard.dev/dashboard/submit"><img src="https://www.launchboard.dev/apple-touch-icon.png" width="16" height="16" alt=""></a> **[LaunchBoard](https://www.launchboard.dev/dashboard/submit)** `DR 54` `532 visits/mo` `Free` `Nofollow`<br>
+  A Monday launch board where makers can gather community votes and feedback. Top products can appear on the homepage and in the newsletter.
+- <a href="https://www.aat.ee/projects/submit"><img src="https://www.aat.ee/favicon.ico" width="16" height="16" alt=""></a> **[aat.ee](https://www.aat.ee/projects/submit)** `DR 51` `5.3K visits/mo` `Free`<br>
+  A daily product launch board with community voting, category pages and weekly and monthly winners.
+- <a href="https://launchboosts.com/submit"><img src="https://launchboosts.com/icon.png" width="16" height="16" alt=""></a> **[LaunchBoosts](https://launchboosts.com/submit)** `DR 45` `534 visits/mo` `Free` `Nofollow`<br>
+  A tool directory with weekly and monthly launch competitions where the community votes on new products.
+- <a href="https://www.theailibrary.co/account/tools/new"><img src="https://www.theailibrary.co/favicon.ico" width="16" height="16" alt=""></a> **[The AI Library](https://www.theailibrary.co/account/tools/new)** `DR 30` `4K visits/mo` `Free` `Dofollow`<br>
+  An AI tools directory and launch competition where users vote on products and browse entries by category.
+- <a href="https://aitoolscapital.com/submit-tool/"><img src="https://aitoolscapital.com/favicon.png" width="16" height="16" alt=""></a> **[AI Tools Capital](https://aitoolscapital.com/submit-tool/)** `DR 28` `1.3K visits/mo` `Free` `Dofollow`<br>
+  An AI directory and weekly launch competition. The three highest-voted tools receive a spot on the homepage.
 
 <p align="right"><a href="#contents">back to contents ↑</a></p>
 
@@ -459,7 +587,7 @@ Forums and groups where showing your work is welcome as long as you are a member
   Design community and marketplace where designers and teams share work as "Shots", gain visibility, offer services, and connect with clients for projects.
 - <a href="https://www.quora.com/business/create"><img src="https://www.google.com/s2/favicons?domain=quora.com&sz=64" width="16" height="16" alt=""></a> **[Quora](https://www.quora.com/business/create)** `DR 92` `78M visits/mo` `Free` `Nofollow`<br>
   Quora is a question-and-answer platform where users discuss topics and businesses can create official profiles to participate under their brand name.
-- <a href="https://sourceforge.net/p/add_project"><img src="https://www.google.com/s2/favicons?domain=sourceforge.net&sz=64" width="16" height="16" alt=""></a> **[SourceForge](https://sourceforge.net/p/add_project)** `DR 92` `24M visits/mo` `Free` `Dofollow`<br>
+- <a href="https://sourceforge.net/p/add_project"><img src="https://www.google.com/s2/favicons?domain=sourceforge.net&sz=64" width="16" height="16" alt=""></a> **[SourceForge](https://sourceforge.net/p/add_project)** `DR 92` `24M visits/mo` `Free` `Nofollow`<br>
   Open-source software forge and directory for hosting projects, distributing releases, and building project communities.
 - <a href="https://huggingface.co/new-space"><img src="https://huggingface.co/favicon.ico" width="16" height="16" alt=""></a> **[Hugging Face](https://huggingface.co/new-space)** `DR 91` `1.5M visits/mo` `Free` `Nofollow`<br>
   AI community and hub for publishing models, datasets, and interactive AI applications as Spaces.
@@ -3723,7 +3851,7 @@ Reddit will bury a bad post and its author in about four minutes. Every entry sa
 
 ## <a name="marketplaces"></a><a href="https://submitlist.io/catalog?type=marketplace"><img src="assets/type-marketplace.svg" width="30" alt=""></a> Marketplaces
 
-<sub>70 entries · [filter and sort these on submitlist.io](https://submitlist.io/catalog?type=marketplace)</sub>
+<sub>71 entries · [filter and sort these on submitlist.io](https://submitlist.io/catalog?type=marketplace)</sub>
 
 App, extension, and plugin stores. Listing here is distribution, not PR. Reviews take longer, developer accounts sometimes cost money, and once you are in, the store keeps sending users for years.
 
@@ -3763,6 +3891,8 @@ App, extension, and plugin stores. Listing here is distribution, not PR. Reviews
   OpenAI’s public plugin directory lets users discover and install integrations for ChatGPT and Codex, including MCP servers with optional interactive interfaces and skills.
 - <a href="https://developers.hubspot.com/docs/apps/developer-platform/list-apps/listing-your-app/app-marketplace-listing-requirements"><img src="https://www.google.com/s2/favicons?domain=ecosystem.hubspot.com&sz=64" width="16" height="16" alt=""></a> **[HubSpot App Marketplace](https://developers.hubspot.com/docs/apps/developer-platform/list-apps/listing-your-app/app-marketplace-listing-requirements)** `DR 93` `71K visits/mo` `Free` `Dofollow`<br>
   HubSpot's marketplace for applications and integrations that extend its CRM, marketing, sales, service, content, operations, and commerce products.
+- <a href="https://docs.npmjs.com/creating-and-publishing-unscoped-public-packages/"><img src="https://www.google.com/s2/favicons?domain=npmjs.com&sz=64" width="16" height="16" alt=""></a> **[npm Public Registry](https://docs.npmjs.com/creating-and-publishing-unscoped-public-packages/)** `DR 93` `1.7M visits/mo` `Free` `Nofollow`<br>
+  The npm registry lets developers publish and distribute reusable JavaScript packages. Each public release has a version, package metadata and installation instructions.
 - <a href="https://marketplace.atlassian.com/"><img src="https://www.google.com/s2/favicons?domain=marketplace.atlassian.com&sz=64" width="16" height="16" alt=""></a> **[Atlassian Marketplace](https://marketplace.atlassian.com/)** `DR 92` `101K visits/mo` `Free` `Nofollow`<br>
   Atlassian Marketplace lists third-party apps that integrate with and extend Jira, Confluence, and other Atlassian products.
 - <a href="https://help.figma.com/hc/en-us/articles/360042293394-Publish-classic-plugins-to-the-Figma-Community"><img src="https://www.google.com/s2/favicons?domain=figma.com&sz=64" width="16" height="16" alt=""></a> **[Figma Community](https://help.figma.com/hc/en-us/articles/360042293394-Publish-classic-plugins-to-the-Figma-Community)** `DR 92` `11M visits/mo` `Free`<br>
@@ -3855,7 +3985,7 @@ App, extension, and plugin stores. Listing here is distribution, not PR. Reviews
   HACS is the Home Assistant Community Store for discovering custom integrations, dashboard cards, themes, and other community extensions.
 - <a href="https://www.sideprojectors.com/submit/type"><img src="https://www.google.com/s2/favicons?domain=sideprojectors.com&sz=64" width="16" height="16" alt=""></a> **[SideProjectors](https://www.sideprojectors.com/submit/type)** `DR 70` `162K visits/mo` `Free` `Nofollow`<br>
   Marketplace for buying, selling, promoting, and showcasing digital products and side projects.
-- <a href="https://www.spotsaas.com/get-listed"><img src="https://www.google.com/s2/favicons?domain=spotsaas.com&sz=64" width="16" height="16" alt=""></a> **[Spot SaaS](https://www.spotsaas.com/get-listed)** `DR 67` `25K visits/mo` `Free` `Dofollow`<br>
+- <a href="https://www.spotsaas.com/get-listed"><img src="https://www.google.com/s2/favicons?domain=spotsaas.com&sz=64" width="16" height="16" alt=""></a> **[Spot SaaS](https://www.spotsaas.com/get-listed)** `DR 67` `25K visits/mo` `Free` `Nofollow`<br>
   Spot SaaS is a curated B2B software marketplace and comparison site where buyers research, compare, and shortlist business software products.
 - <a href="https://www.b2bstack.com.br/produto/novo-item"><img src="https://www.google.com/s2/favicons?domain=b2bstack.com.br&sz=64" width="16" height="16" alt=""></a> **[B2B Stack](https://www.b2bstack.com.br/produto/novo-item)** `DR 59` `21K visits/mo` `Free` `Nofollow`<br>
   B2B Stack is a Brazilian B2B software search and review marketplace for product discovery and vendor presence.
@@ -3872,7 +4002,7 @@ App, extension, and plugin stores. Listing here is distribution, not PR. Reviews
 
 ## <a name="citations"></a><a href="https://submitlist.io/catalog?type=citation"><img src="assets/type-citation.svg" width="30" alt=""></a> Citations
 
-<sub>76 entries · [filter and sort these on submitlist.io](https://submitlist.io/catalog?type=citation)</sub>
+<sub>77 entries · [filter and sort these on submitlist.io](https://submitlist.io/catalog?type=citation)</sub>
 
 Places that do not run a directory but mention products inside articles, rankings, and profiles. Nobody accepts a submission here. You earn the mention, and the second line of each entry says what that takes.
 
@@ -4053,6 +4183,9 @@ Places that do not run a directory but mention products inside articles, ranking
 - <a href="https://freebiesupply.com/submit-freebie/"><img src="https://www.google.com/s2/favicons?domain=freebiesupply.com&sz=64" width="16" height="16" alt=""></a> **[Freebie Supply](https://freebiesupply.com/submit-freebie/)** `DR 73` `24K visits/mo` `Free`<br>
   Freebie Supply is a design-resource collection and catalog of free PSD, Sketch, Figma, Illustrator, XD, and related resources shared by designers.<br>
   <sub>How to get in: Contributions must be free design resources created by the submitter and suitable for sharing with the community.</sub>
+- <a href="https://comparecamp.com/request-a-review/"><img src="https://www.google.com/s2/favicons?domain=comparecamp.com&sz=64" width="16" height="16" alt=""></a> **[CompareCamp](https://comparecamp.com/request-a-review/)** `DR 72` `3.1K visits/mo`<br>
+  Business software reviews and comparisons organized by category, including CRM, project management and accounting.<br>
+  <sub>How to get in: Request consideration for a software product. Editors decide whether to cover the submission.</sub>
 - <a href="https://www.ecommercefuel.com/saas-software-partnerships/"><img src="https://www.google.com/s2/favicons?domain=ecommercefuel.com&sz=64" width="16" height="16" alt=""></a> **[eCommerceFuel](https://www.ecommercefuel.com/saas-software-partnerships/)** `DR 72` `1.8K visits/mo` `Free`<br>
   eCommerceFuel is a vetted community for seven- and eight-figure ecommerce owners, with a member-written SaaS and agency review directory and a separate vendor partner program.<br>
   <sub>How to get in: The SaaS partnership program is for software vendors whose products the team believes in; service providers, brokers, coaches, and consultants should not apply.</sub>
@@ -4132,4 +4265,4 @@ Do not send pull requests that edit `README.md` directly. It is generated, and t
 
 [CC0 1.0](LICENSE). The list is public domain. Domain Rating figures are provided by Ahrefs under their [Domain Rating license](http://ahrefs.com/legal/domain-rating-license).
 
-<p align="center"><sub>Maintained by <a href="https://github.com/alvinunreal">Alvin</a> · Built from <a href="https://submitlist.io/catalog">submitlist.io/catalog</a> · Last synced 2026-12-24</sub></p>
+<p align="center"><sub>Maintained by <a href="https://github.com/alvinunreal">Alvin</a> · Built from <a href="https://submitlist.io/catalog">submitlist.io/catalog</a> · Last synced 2026-12-28</sub></p>
