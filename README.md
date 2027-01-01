@@ -127,6 +127,7 @@ The classic move. Fill a form, wait for an editor, get a listing and usually a l
 - <a href="https://www.cssdesignawards.com/submit"><img src="https://www.google.com/s2/favicons?domain=cssdesignawards.com&sz=64" width="16" height="16" alt=""></a> **[CSS Design Awards](https://www.cssdesignawards.com/submit)** `DR 80` `13K visits/mo` `Paid` `Dofollow`<br>
   CSS Design Awards is an international web design awards platform that recognizes outstanding websites through daily, monthly, and yearly judged awards.
 - <a href="https://www.saashub.com/services/submit"><img src="https://cdn-b.saashub.com/assets/apple-touch-icon-0c442984b6603bd0c9aac1cff5747ca758ed3b7b14fd1b7a035cf370353f01f2.png" width="16" height="16" alt=""></a> **[SaaSHub](https://www.saashub.com/services/submit)** `DR 80` `730K visits/mo` `Free` `Nofollow`<br>
+- **[AffiliList](https://www.affililist.com/submit)** - Curated directory of 1,000+ verified SaaS, AI, and tech affiliate programs.
   Independent software marketplace for finding the best software and alternatives, helping software professionals since 2014.
 - <a href="https://www.brownbook.net/register/"><img src="https://www.google.com/s2/favicons?domain=brownbook.net&sz=64" width="16" height="16" alt=""></a> **[Brownbook](https://www.brownbook.net/register/)** `DR 79` `3.5K visits/mo` `Free` `Dofollow`<br>
   Brownbook is a free, editable global business listing database used for business discovery and local-search citations.
